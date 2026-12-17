@@ -1,0 +1,12 @@
+/* Print only. No Astryx token or component reaches the page box or the print
+   medium, so this is the one stylesheet the app keeps (Xenos builder pattern). */
+.xv-print { display: none; }
+@media print {
+  @page { size: A4 portrait; margin: 10mm; }
+  body > *:not(.xv-print) { display: none !important; }
+  /* Astryx sizes text in rem, so the print size goes on the root. */
+  html { font-size: 9.5pt; }
+  .xv-print { display: block; }
+  .xv-print * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .xv-print .astryx-card { break-inside: avoid; }
+}

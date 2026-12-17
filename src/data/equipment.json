@@ -1,0 +1,3193 @@
+{
+  "source": {
+    "book": "XCOM: The Miniatures Game Core Rules (Digital v021m)",
+    "pageNumbering": "printed page numbers (PDF page minus 1)",
+    "boldMarkup": "**...**"
+  },
+  "weaponKey": {
+    "weaponsReferenceTableKey": {
+      "page": 55,
+      "entries": [
+        "**Range:** The maximum range of the weapon in tabletop inches. Targets beyond this range cannot be engaged.",
+        "**Firepower:** How many attacks the weapon can make, when fired.",
+        "**Armor Test:** The result required when rolling to bypass the armor of the target.",
+        "**Hit Modifier:** The adjustment to the attacker’s Combat Skill when rolling to hit.",
+        "**Toughness Modifier:** The adjustment to the roll in a Toughness test.",
+        "**Critical:** Range for causing a Critical hit (usually = 2 hits) on a hit roll.",
+        "**Special Rules:** Additional special rules or conditions are bullets. See the weapon descriptions in the Armory section (page 220) for more."
+      ]
+    },
+    "armoryRatingKey": {
+      "page": 221,
+      "entries": [
+        "**Range:** The maximum range of the weapon in tabletop inches. Targets beyond this range cannot be engaged. Where a weapon has a blast radius, this is also given in parentheses.",
+        "**Firepower:** How many attacks the weapon can make, when fired.",
+        "**Armor Test:** The result required when rolling to bypass the armor of the target.",
+        "**Special Rules:** Many weapons have additional special rules or conditions that apply to them and these are explained for each weapon in detail."
+      ]
+    },
+    "columns": [
+      {
+        "column": "WEAPON",
+        "field": "weapon"
+      },
+      {
+        "column": "RANGE",
+        "field": "range"
+      },
+      {
+        "column": "FIREP.",
+        "field": "firepower"
+      },
+      {
+        "column": "ARMOR TEST",
+        "field": "armorTest"
+      },
+      {
+        "column": "HIT MOD.",
+        "field": "hitMod"
+      },
+      {
+        "column": "TOUGHN. MOD.",
+        "field": "toughnessMod"
+      },
+      {
+        "column": "CRIT.",
+        "field": "crit"
+      }
+    ],
+    "columnsPage": 54,
+    "traits": {
+      "Standard-issue": {
+        "text": "Many of these items are **Standard-issue**, which means they do not have to be manufactured and are instead readily available.",
+        "page": 221
+      },
+      "Single-use": {
+        "text": "Items marked as **Single-use** can be used once per mission but are automatically replenished between missions. Once you have manufactured the item, you do not have to continually do so.",
+        "page": 232
+      },
+      "Explosive": {
+        "text": "Weapons that produce an explosion (i.e. that have the Explosive trait) are targeted a little differently. Instead of targeting a specific enemy figure, they are aimed at a point on the ground. This can be anywhere within sight and range of the attacker. Typically, you want to place it so that it encompasses as many targets as possible, but explosives can also be used to “snipe” targets hiding around corners or even to clear a path through the battlefield.",
+        "page": 58
+      },
+      "Critical Hit": {
+        "text": "**Critical:** Range for causing a Critical hit (usually = 2 hits) on a hit roll.",
+        "page": 55
+      }
+    }
+  },
+  "rules": {
+    "ammoTokenAndDie": {
+      "title": "Ammo Token & Die",
+      "label": "OPTIONAL RULE",
+      "page": 55,
+      "paragraphs": [
+        "This rule is for players who wish to increase the game difficulty or have the impact of ammo on gameplay.",
+        "Roll a **second**, different-colored **D10** each time a character shoots. If the die rolls a **10**, the figure has fired off their remaining ammunition and must spend an action reloading before they can fire again. Place an **Ammo token** beside the figure.",
+        "A figure that needs to reload can take other actions, including firing other weapons or throwing grenades."
+      ]
+    },
+    "blastingAnEntrance": {
+      "title": "BLASTING AN ENTRANCE",
+      "page": 58,
+      "paragraphs": [
+        "If a unit carries a weapon from the High Tech, Alien, or MEC weapon lists, it can blast a hole in a linear terrain feature (like a wall or fence) or building wall (but not UFO or Alien base walls). This requires an **Attack** action, and the figure must be **within 3”** of the location they want to blast.",
+        "No die roll is required. The hole is big enough to allow a single figure to pass through. As with blowing apart Cover, you can remove the hole once the figures move away, though if you want to track it in case the firefight comes back around, you are welcome to do so.",
+        "Aliens do not usually employ this option, but it might be of interest in Alien Commander mode (see page 202).",
+        "SHIV, Cyberdisc, Sectopod, and Mechtoid units require two holes to be blasted next to each other to allow movement through."
+      ]
+    },
+    "explosives": {
+      "title": "EXPLOSIVES",
+      "pages": [
+        58,
+        59
+      ],
+      "paragraphs": [
+        {
+          "text": "Weapons that produce an explosion (i.e. that have the Explosive trait) are targeted a little differently. Instead of targeting a specific enemy figure, they are aimed at a point on the ground. This can be anywhere within sight and range of the attacker. Typically, you want to place it so that it encompasses as many targets as possible, but explosives can also be used to “snipe” targets hiding around corners or even to clear a path through the battlefield.",
+          "page": 58
+        },
+        {
+          "text": "Explosives require a hit roll just like shooting, but are not affected by Cover, higher ground, or point-blank range. A **+2 hit** modifier applies to all Explosive attacks.",
+          "page": 58
+        },
+        {
+          "text": "(Note: Grenades can be thrown over obstacles.)",
+          "page": 58
+        },
+        {
+          "text": "**If the attack roll hits**, it will inflict a hit on **every figure within the blast radius** for the weapon, typically **3”** of the target point. This includes any XCOM Operatives in the area! Resolve the damage normally as for a ranged attack.",
+          "page": 59
+        },
+        {
+          "text": "Terrain features and the walls of buildings within the blast area are destroyed unless they are the debris, walls, or interiors of UFOs, which are unaffected. Note that the Needle, Gas, Smoke, and Flashbang Grenades specifically do not affect terrain features in the blast area.",
+          "page": 59
+        },
+        {
+          "text": "Explosions can do damage to figures that the attacker does not have Line of Sight to. For example, a grenade thrown at the corner of a building might hit figures on the other side of the corner.",
+          "page": 59
+        },
+        {
+          "text": "Unlike regular shots, explosives must end up somewhere. **If the attack roll misses**, determine a random direction and move the impact point **3”** in the indicated direction. If this would cause the projectile to pass through a solid obstacle like a wall, or end up in an impossible location, draw a line from the firer to the end point, then move the impact point back until it is visible to the attacker. This is the impact point. This makes explosive weapons hazardous and unpredictable when used in interior spaces.",
+          "page": 59
+        },
+        {
+          "text": "XCOM trainees are encouraged to pay close attention to the blast radius of Standard-issue Frag Grenades, particularly when engaging in close combat.",
+          "page": 59
+        }
+      ]
+    },
+    "theUltimateSacrifice": {
+      "title": "The Ultimate Sacrifice",
+      "label": "ESSENTIAL DATA",
+      "page": 59,
+      "paragraphs": [
+        "An XCOM Operative that is intending to aim an explosive attack where it would catch one or more other operatives (or themselves) in the area of effect must take a **Morale test**. Roll a **D10**, with a roll equal to or below the **Morale** score allowing the attack to be made; a roll that is higher than the Morale score means the operative is unwilling to do so and must either aim the attack in a different location that does not endanger any friendly units, or perform another action.",
+        "Aliens will not use grenades if it would endanger their own troops.",
+        "Note that this rule does not apply to area attacks that do not cause damage to XCOM Operatives. For example, you can throw a Smoke Grenade at the feet of an ally, if you like.",
+        "An operative deploying an explosive or area attack at their own feet may do so with no roll for accuracy required. The impact point is automatically the center of the figure’s base."
+      ]
+    },
+    "explosionsIndoors": {
+      "title": "EXPLOSIONS INDOORS",
+      "page": 60,
+      "paragraphs": [
+        "If you are fighting inside a facility, an explosion that goes off in a space that is too small is not extended beyond the containing walls; for example, a grenade going off in a corridor only extends 3” in each direction up and down the corridor despite the contained area. However, any explosion in such a contained area will add **+1** to its roll to bypass armor.",
+        "Explosions in indoor spaces do not destroy interior walls but can damage free-standing terrain in the rooms and corridors.",
+        "An Explosive attack that misses will have its random target point determined as normal (3” in a random direction). If this is a location that cannot be reached (usually because it is through a solid wall), move the impact point directly back towards the attacker until it reaches a point that is a possible impact point (usually impacting the wall). It then explodes there. This makes Explosive weapons quite dangerous in interior spaces. XCOM Operatives are encouraged to exercise caution!"
+      ]
+    },
+    "handGrenades": {
+      "title": "HAND GRENADES",
+      "page": 60,
+      "paragraphs": [
+        "Hand grenades can have many functions and are aimed using the Explosives rules, regardless of whether the particular grenade causes Explosive damage or not.",
+        "Grenades have a **range** of **8”**, regardless of type.",
+        "All grenades are **Single-Use** items. An operative can only use a given grenade type once per mission, but if an operative has multiple grenade types, they receive one use of each. Grenades cannot be transferred to another operative or retrieved from casualties."
+      ]
+    },
+    "armorySectionIntros": {
+      "The Armory": {
+        "page": 221,
+        "paragraphs": [
+          "**THIS CHAPTER COVERS THE WEAPONS USED BY XCOM AND ALIEN INVADERS,** providing all required rules and statistics for the battlefield environment. The following chapters detail rules for any armor and gear available, and the section ends with a breakdown of the various Super Heavy Infantry Vehicles (SHIVs) and their weapons. Each weapon below is rated as follows:"
+        ]
+      },
+      "Earth Armory": {
+        "page": 221,
+        "paragraphs": [
+          "This subsection contains the weaponry of the Earth forces at the start of the campaign. These are the best and most effective weapons XCOM can muster using only Earth technology. They will have to be replaced quickly if you are to achieve success against the invading forces.",
+          "Many of these items are **Standard-issue**, which means they do not have to be manufactured and are instead readily available."
+        ]
+      },
+      "High Tech Armory": {
+        "page": 224,
+        "paragraphs": [
+          "The weapons in this subsection are based on research developed during the fights with enemy forces. They represent XCOM adapting Alien technology fragments and procuring new weaponry to solve the tactical challenges that a technologically superior enemy presents.",
+          "All weapons from this subsection can be used to blast holes in terrain, except where specifically prohibited."
+        ]
+      },
+      "Alien Armory": {
+        "page": 226,
+        "paragraphs": [
+          "If you are to secure victory, you will need the ultimate in technology and firepower to prevail... and this is it. This subsection details the tools used by the Alien invaders and which can be turned against their former users.",
+          "All weapons from this subsection can be used to blast holes in terrain."
+        ]
+      },
+      "MEC Armory": {
+        "page": 228,
+        "paragraphs": [
+          "All weapons from this subsection can be used to blast holes in terrain."
+        ]
+      },
+      "Armor": {
+        "page": 230,
+        "paragraphs": [
+          "**ALL ROOKIES ARRIVE WEARING THE STANDARD XCOM BODY ARMOR.** If you are to survive against the furious trauma of Alien plasma weaponry, you will also need to upgrade your gear. However, even the most extensive protective devices cannot overcome tactical shortcomings.",
+          "Any soldier can wear a single suit of armor."
+        ]
+      },
+      "Gear": {
+        "page": 232,
+        "paragraphs": [
+          "**ANY SOLDIER CAN BE OUTFITTED WITH A SINGLE ITEM FROM THIS LIST.** A soldier carrying grenades cannot also be given Gear except for Support Class operatives.",
+          "Items marked as **Single-use** can be used once per mission but are automatically replenished between missions. Once you have manufactured the item, you do not have to continually do so.",
+          "Each manufactured item outfits one soldier. For example, if you want two soldiers with Medikits, you will have to manufacture two Medikits."
+        ]
+      },
+      "SHIV Armory": {
+        "page": 235,
+        "paragraphs": [
+          "SHIVs can mount weapons far too heavy for an ordinary trooper to carry into combat, providing XCOM with invaluable fire support."
+        ]
+      }
+    },
+    "classWeaponOptions": {
+      "page": [
+        96,
+        97
+      ],
+      "note": "Lines as printed; * is the book's own Standard-issue asterisk. Items printed in italics (must be manufactured) are listed in italicItems.",
+      "intro": [
+        "Equipment never “belongs” to a specific operative and can be moved from one operative to another freely between missions. However, you cannot trade or change items during the battle. Once you touch down and deploy your figures on the gaming table, everything is locked in for the duration of that mission. For this reason, make sure you choose carefully, especially when resources are limited and there are only so many things to go around.",
+        "Outfit each squad member before the mission as you see fit, with any weapons and equipment you have available. Standard-issue items can always be selected, while other items must have been previously manufactured to be usable, and you are limited by the quantity manufactured. For example, if you have only two Plasma Rifles you can only issue Plasma Rifles to two operatives.",
+        "Remember that each Class can only use certain weapons and you must obey these rules. For example, a Support Operative cannot be given a Heavy Plasma Gun. The available weapon options are listed below. See page 54 for details of each weapon.",
+        "Items below marked with * are Standard-issue items available at the beginning of the campaign and can always be selected in any number.",
+        "Items in italics must be manufactured in the campaign game before they become available, and you only have as many available as you have manufactured.",
+        "Each operative can wear one suit of armor. At the beginning of the campaign, Body Armor (see page 230) is available to all operatives."
+      ],
+      "classes": {
+        "ROOKIE": {
+          "lines": [
+            "Choice of Assault Rifle*, Laser Rifle, Light Plasma Rifle, Plasma Rifle",
+            "Choice of Pistol*, Laser Pistol, Plasma Pistol",
+            "1 grenade or Gear item"
+          ],
+          "italicItems": [
+            "Laser Rifle",
+            "Light Plasma Rifle",
+            "Plasma Rifle",
+            "Laser Pistol",
+            "Plasma Pistol"
+          ],
+          "page": 96
+        },
+        "SUPPORT": {
+          "lines": [
+            "Choice of Assault Rifle*, Laser Rifle, Light Plasma Rifle, Plasma Rifle",
+            "Choice of Pistol*, Laser Pistol, Plasma Pistol",
+            "1 grenade or Gear item; May carry a Smoke Grenade or Medikit in addition to one item of choice."
+          ],
+          "italicItems": [
+            "Laser Rifle",
+            "Light Plasma Rifle",
+            "Plasma Rifle",
+            "Laser Pistol",
+            "Plasma Pistol"
+          ],
+          "page": 96
+        },
+        "ASSAULT": {
+          "lines": [
+            "Choice of Assault Rifle*, Laser Rifle, Light Plasma Rifle, Plasma Rifle, Shotgun*, Scatter Laser, Alloy Cannon",
+            "Choice of Pistol*, Laser Pistol, Plasma Pistol",
+            "1 grenade or Gear item"
+          ],
+          "italicItems": [
+            "Laser Rifle",
+            "Light Plasma Rifle",
+            "Plasma Rifle",
+            "Scatter Laser",
+            "Alloy Cannon",
+            "Laser Pistol",
+            "Plasma Pistol"
+          ],
+          "page": 96
+        },
+        "HEAVY": {
+          "lines": [
+            "Choice of Light Machine Gun*, Heavy Laser, Heavy Plasma Gun",
+            "Choice of Rocket Launcher*, Blaster Launcher",
+            "1 grenade or Gear item"
+          ],
+          "italicItems": [
+            "Heavy Laser",
+            "Heavy Plasma Gun",
+            "Blaster Launcher"
+          ],
+          "page": 97
+        },
+        "SNIPER": {
+          "lines": [
+            "Choice of Sniper Rifle*, Laser Sniper Rifle, Plasma Sniper Rifle",
+            "Choice of Pistol*, Laser Pistol, Plasma Pistol",
+            "1 grenade or Gear item"
+          ],
+          "italicItems": [
+            "Laser Sniper Rifle",
+            "Plasma Sniper Rifle",
+            "Laser Pistol",
+            "Plasma Pistol"
+          ],
+          "page": 97
+        },
+        "GENE MODDED OPERATIVE": {
+          "lines": [
+            "Gene Modded operatives have the same weapon and gear options as their original Standard Class."
+          ],
+          "italicItems": [],
+          "page": 97
+        },
+        "PSI OPERATIVE": {
+          "lines": [
+            "Psi Operatives have the same weapon and gear options as their original Standard Class."
+          ],
+          "italicItems": [],
+          "page": 97
+        },
+        "MEC TROOPER": {
+          "lines": [
+            "Choice of Minigun*, Railgun, Particle Cannon",
+            "Choice of Kinetic Strike Module, Flamethrower, Grenade Launcher",
+            "May not carry any Gear items"
+          ],
+          "italicItems": [
+            "Minigun",
+            "Railgun",
+            "Particle Cannon",
+            "Kinetic Strike Module",
+            "Flamethrower",
+            "Grenade Launcher"
+          ],
+          "page": 97
+        }
+      },
+      "armor": {
+        "page": 97,
+        "paragraphs": [
+          "Except for the MEC Trooper Class, operatives of any Class can wear any type of armor. If you do not have any manufactured armor types available (such as at the beginning of the campaign), your operatives will wear the standard XCOM Body Armor (page 230).",
+          "An operative can wear only a single suit of armor. MEC Troopers have their armor built into them and cannot be given a separate armor suit."
+        ]
+      }
+    },
+    "versusEquipmentCostsFootnote": {
+      "text": "**Costs includes Minigun. Upgrade to Laser Cannon for +5 points or Plasma Cannon for +10 points.",
+      "page": 205
+    }
+  },
+  "weapons": [
+    {
+      "id": "pistol",
+      "name": "Pistol",
+      "bookName": "PISTOL",
+      "group": "Earth",
+      "armorySection": "Earth Armory",
+      "page": 221,
+      "description": {
+        "text": "A standard-issue handgun, mostly valuable for close-in defense when all else has failed.",
+        "page": 221
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 12” **Firepower:** 1 attack **Armor Test:** 1-3",
+        "range": "12”",
+        "firepower": "1 attack",
+        "armorTest": "1-3",
+        "page": 221
+      },
+      "rules": {
+        "bullets": [
+          "Standard-issue.",
+          "**-1** to overcome **Toughness**.",
+          "Pistols are not subject to the optional Ammo rule."
+        ],
+        "page": 221
+      },
+      "weaponsReference": {
+        "weapon": "Pistol",
+        "range": "12”",
+        "firepower": "1",
+        "armorTest": "1-3",
+        "hitMod": "—",
+        "toughnessMod": "-1",
+        "crit": "—",
+        "specialRules": [
+          "Not subject to ammo."
+        ],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Sniper"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "Free",
+        "costTableName": "Pistol",
+        "costTableGroup": "EARTH WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "assault-rifle",
+      "name": "Assault Rifle",
+      "bookName": "ASSAULT RIFLE",
+      "group": "Earth",
+      "armorySection": "Earth Armory",
+      "page": 221,
+      "description": {
+        "text": "The standard rifle for XCOM Operatives. Dependable and rapid-fire for close-range firefights.",
+        "page": 221
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 24” **Firepower:** 1 attack **Armor Test:** 1-3",
+        "range": "24”",
+        "firepower": "1 attack",
+        "armorTest": "1-3",
+        "page": 221
+      },
+      "rules": {
+        "bullets": [
+          "Standard-issue.",
+          "**Critical Hit:** On a **natural 1** to hit, resolve **2 hits** against the target."
+        ],
+        "page": 221
+      },
+      "weaponsReference": {
+        "weapon": "Assault Rifle",
+        "range": "24”",
+        "firepower": "1",
+        "armorTest": "1-3",
+        "hitMod": "—",
+        "toughnessMod": "—",
+        "crit": "On 1",
+        "specialRules": [],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "Free",
+        "costTableName": "Assault Rifle",
+        "costTableGroup": "EARTH WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "shotgun",
+      "name": "Shotgun",
+      "bookName": "SHOTGUN",
+      "group": "Earth",
+      "armorySection": "Earth Armory",
+      "page": 222,
+      "description": {
+        "text": "Operatives often like keeping these handy for close encounters. A favorite of assault operatives who often see no point in long-range exchanges of fire.",
+        "page": 222
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 12” **Firepower:** 1 attack **Armor Test:** 1-3",
+        "range": "12”",
+        "firepower": "1 attack",
+        "armorTest": "1-3",
+        "page": 222
+      },
+      "rules": {
+        "bullets": [
+          "Standard-issue.",
+          "**+2 to hit**.",
+          "**Critical Hit:** On a **natural 1** to hit, resolve **2 hits** against the target.",
+          "**+1** to overcome **Toughness**."
+        ],
+        "page": 222
+      },
+      "weaponsReference": {
+        "weapon": "Shotgun",
+        "range": "12”",
+        "firepower": "1",
+        "armorTest": "1-3",
+        "hitMod": "+2",
+        "toughnessMod": "+1",
+        "crit": "On 1",
+        "specialRules": [],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Assault"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "Free",
+        "costTableName": "Shotgun",
+        "costTableGroup": "EARTH WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "light-machine-gun",
+      "name": "Light Machine Gun",
+      "bookName": "LIGHT MACHINE GUN",
+      "group": "Earth",
+      "armorySection": "Earth Armory",
+      "page": 222,
+      "description": {
+        "text": "A belt-fed machine gun that is light enough to be carried and fired by a single operative, barely. XCOM Operatives learn to find the rattle of shell casings reassuring because it means that fire support has arrived.",
+        "page": 222
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 24” **Firepower:** 2 attacks **Armor Test:** 1-3",
+        "range": "24”",
+        "firepower": "2 attacks",
+        "armorTest": "1-3",
+        "page": 222
+      },
+      "rules": {
+        "bullets": [
+          "Standard-issue.",
+          "**+1 to hit**.",
+          "Machine guns may either fire 2 attacks versus a single target or fire 1 attack at each of 2 different targets. The targets must be within **6”** of each other."
+        ],
+        "page": 222
+      },
+      "weaponsReference": {
+        "weapon": "Light Machine Gun",
+        "range": "24”",
+        "firepower": "2",
+        "armorTest": "1-3",
+        "hitMod": "+1",
+        "toughnessMod": "—",
+        "crit": "—",
+        "specialRules": [
+          "Can select 2 targets within 6” of each other."
+        ],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Heavy"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+5 points",
+        "costTableName": "Light Machine Gun",
+        "costTableGroup": "EARTH WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "sniper-rifle",
+      "name": "Sniper Rifle",
+      "bookName": "SNIPER RIFLE",
+      "group": "Earth",
+      "armorySection": "Earth Armory",
+      "page": 222,
+      "description": {
+        "text": "A heavy-caliber rifle for long-range attacks. Operatives with these weapons often treat them as an extension of their own body.",
+        "page": 222
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 48” **Firepower:** 1 attack **Armor Test:** 1-3",
+        "range": "48”",
+        "firepower": "1 attack",
+        "armorTest": "1-3",
+        "page": 222
+      },
+      "rules": {
+        "bullets": [
+          "Standard-issue.",
+          "**+2 to hit**.",
+          "**Critical Hit:** On a **natural 1 or 2** to hit, resolve **2 hits** against the target.",
+          "**+1** to overcome **Toughness**.",
+          "Cannot move and fire in the same activation."
+        ],
+        "page": 222
+      },
+      "weaponsReference": {
+        "weapon": "Sniper Rifle",
+        "range": "48”",
+        "firepower": "1",
+        "armorTest": "1-3",
+        "hitMod": "+2",
+        "toughnessMod": "+1",
+        "crit": "On 1-2",
+        "specialRules": [
+          "Cannot move and fire."
+        ],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Sniper"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+2 points",
+        "costTableName": "Sniper Rifle",
+        "costTableGroup": "EARTH WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "frag-grenade",
+      "name": "Frag Grenade",
+      "bookName": "FRAG GRENADE",
+      "group": "Earth",
+      "armorySection": "Earth Armory",
+      "page": 222,
+      "description": {
+        "text": "A standard grenade that combines explosive force and metal fragmentation. Particularly valued for street fighting and when storming buildings.",
+        "page": 222
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 8” (blast radius 3”) **Firepower:** Grenade **Armor Test:** 1-3",
+        "range": "8” (blast radius 3”)",
+        "firepower": "Grenade",
+        "armorTest": "1-3",
+        "page": 222
+      },
+      "rules": {
+        "bullets": [
+          "Standard-issue.",
+          "Single-use.",
+          "Explosive: **+2 to hit** (see page 58). Uses the Hand Grenade rules (page 60).",
+          "A character armed with a grenade cannot carry Gear."
+        ],
+        "page": 222
+      },
+      "weaponsReference": null,
+      "isGrenade": true,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Heavy",
+          "Sniper"
+        ],
+        "source": "Each of ROOKIE, SUPPORT, ASSAULT, HEAVY and SNIPER lists “1 grenade or Gear item”; MEC TROOPER lists no grenade line. Gene Modded and Psi Operatives have the same weapon and gear options as their original Standard Class.",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+1 point",
+        "costTableName": "Frag Grenade",
+        "costTableGroup": "EARTH WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "rocket-launcher",
+      "name": "Rocket Launcher",
+      "bookName": "ROCKET LAUNCHER",
+      "group": "Earth",
+      "armorySection": "Earth Armory",
+      "page": 223,
+      "description": {
+        "text": "A disposable Rocket Launcher. Valuable both against groups of targets or to blow an enemy out of a defensive position.",
+        "page": 223
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 24” (blast radius 3”) **Firepower:** Explosive **Armor Test:** 1-5",
+        "range": "24” (blast radius 3”)",
+        "firepower": "Explosive",
+        "armorTest": "1-5",
+        "page": 223
+      },
+      "rules": {
+        "bullets": [
+          "Standard-issue.",
+          "Single-use.",
+          "Explosive: **+2 to hit** (see page 58)."
+        ],
+        "page": 223
+      },
+      "weaponsReference": {
+        "weapon": "Rocket Launcher",
+        "range": "24”",
+        "firepower": "Explosive",
+        "armorTest": "1-5",
+        "hitMod": "+2",
+        "toughnessMod": "—",
+        "crit": "—",
+        "specialRules": [
+          "*Explosive* / Blast Radius 3” (see page 58)."
+        ],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Heavy"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+2 points",
+        "costTableName": "Rocket Launcher",
+        "costTableGroup": "EARTH WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "flashbang-grenade",
+      "name": "Flashbang Grenade",
+      "bookName": "FLASHBANG GRENADE",
+      "group": "Earth",
+      "armorySection": "Earth Armory",
+      "page": 223,
+      "description": {
+        "text": "A searing flash of light that overloads and confuses Alien units. XCOM Operatives are protected against the effects.",
+        "page": 223
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 8” (blast radius 3”) **Firepower:** Grenade **Armor Test:** None",
+        "range": "8” (blast radius 3”)",
+        "firepower": "Grenade",
+        "armorTest": "None",
+        "page": 223
+      },
+      "rules": {
+        "bullets": [
+          "Single-use.",
+          "Explosive: **+2 to hit** (see page 58). Uses the Hand Grenade rules (page 60).",
+          "A character armed with a grenade cannot carry Gear.",
+          "All Aliens within the **3” blast radius** are **blinded**. When next activated, they take a **-2 hit penalty** and cannot move. XCOM Operatives are unaffected.",
+          "All figures in the blast radius lose Overwatch status.",
+          "Flashbang Grenades do no damage to terrain."
+        ],
+        "page": 223
+      },
+      "weaponsReference": null,
+      "isGrenade": true,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Heavy",
+          "Sniper"
+        ],
+        "source": "Each of ROOKIE, SUPPORT, ASSAULT, HEAVY and SNIPER lists “1 grenade or Gear item”; MEC TROOPER lists no grenade line. Gene Modded and Psi Operatives have the same weapon and gear options as their original Standard Class.",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": null,
+      "versusAvailable": false
+    },
+    {
+      "id": "smoke-grenade",
+      "name": "Smoke Grenade",
+      "bookName": "SMOKE GRENADE",
+      "group": "Earth",
+      "armorySection": "Earth Armory",
+      "page": 223,
+      "description": {
+        "text": "A grenade that emits a thick cloud of smoke. Used to allow XCOM troops to advance or redeploy when faced with heavy enemy firepower.",
+        "page": 223
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 8” (blast radius 3”) **Firepower:** Grenade **Armor Test:** None",
+        "range": "8” (blast radius 3”)",
+        "firepower": "Grenade",
+        "armorTest": "None",
+        "page": 223
+      },
+      "rules": {
+        "bullets": [
+          "Standard-issue.",
+          "Single-use.",
+          "Explosive: **+2 to hit** (see page 58). Uses the Hand Grenade rules (page 60).",
+          "Support Operatives can choose to carry a Smoke Grenade plus one other grenade or Gear item. Other Classes choosing a Smoke Grenade cannot select any other grenades or Gear.",
+          "See the rules on page 51 for smoke clouds.",
+          "Smoke Grenades do no damage to terrain."
+        ],
+        "page": 223
+      },
+      "weaponsReference": null,
+      "isGrenade": true,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Heavy",
+          "Sniper"
+        ],
+        "source": "Each of ROOKIE, SUPPORT, ASSAULT, HEAVY and SNIPER lists “1 grenade or Gear item”; MEC TROOPER lists no grenade line. Gene Modded and Psi Operatives have the same weapon and gear options as their original Standard Class.",
+        "page": [
+          96,
+          97
+        ],
+        "supportExtra": {
+          "text": "1 grenade or Gear item; May carry a Smoke Grenade or Medikit in addition to one item of choice.",
+          "page": 96
+        }
+      },
+      "versusCost": {
+        "cost": "+1 point",
+        "costTableName": "Smoke Grenade",
+        "costTableGroup": "EARTH WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "laser-pistol",
+      "name": "Laser Pistol",
+      "bookName": "LASER PISTOL",
+      "group": "High-Tech",
+      "armorySection": "High Tech Armory",
+      "page": 224,
+      "description": {
+        "text": "Laser technology gives better armor penetration, making the sidearm more effective on the battlefield.",
+        "page": 224
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 15” **Firepower:** 1 attack **Armor Test:** 1-4",
+        "range": "15”",
+        "firepower": "1 attack",
+        "armorTest": "1-4",
+        "page": 224
+      },
+      "rules": {
+        "bullets": [
+          "**-1** to overcome **Toughness**.",
+          "Laser Pistols are not subject to the optional Ammo rule."
+        ],
+        "page": 224
+      },
+      "weaponsReference": {
+        "weapon": "Laser Pistol",
+        "range": "15”",
+        "firepower": "1",
+        "armorTest": "1-4",
+        "hitMod": "—",
+        "toughnessMod": "-1",
+        "crit": "—",
+        "specialRules": [
+          "Not subject to ammo."
+        ],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Sniper"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+1 point",
+        "costTableName": "Laser Pistol",
+        "costTableGroup": "HIGH-TECH WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "laser-rifle",
+      "name": "Laser Rifle",
+      "bookName": "LASER RIFLE",
+      "group": "High-Tech",
+      "armorySection": "High Tech Armory",
+      "page": 224,
+      "description": {
+        "text": "An upgraded rifle that provides excellent firepower in the tactical environment.",
+        "page": 224
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 30” **Firepower:** 1 attack **Armor Test:** 1-4",
+        "range": "30”",
+        "firepower": "1 attack",
+        "armorTest": "1-4",
+        "page": 224
+      },
+      "rules": {
+        "bullets": [
+          "**Critical Hit:** On a **natural 1** to hit, resolve **2 hits** against the target."
+        ],
+        "page": 224
+      },
+      "weaponsReference": {
+        "weapon": "Laser Rifle",
+        "range": "30”",
+        "firepower": "1",
+        "armorTest": "1-4",
+        "hitMod": "—",
+        "toughnessMod": "—",
+        "crit": "On 1",
+        "specialRules": [],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+2 points",
+        "costTableName": "Laser Rifle",
+        "costTableGroup": "HIGH-TECH WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "laser-sniper-rifle",
+      "name": "Laser Sniper Rifle",
+      "bookName": "LASER SNIPER RIFLE",
+      "group": "High-Tech",
+      "armorySection": "High Tech Armory",
+      "page": 224,
+      "description": {
+        "text": "Adapting laser weapon technology to a Sniper Rifle has produced a weapon with unparalleled range and accuracy.",
+        "page": 224
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 54” **Firepower:** 1 attack **Armor Test:** 1-4",
+        "range": "54”",
+        "firepower": "1 attack",
+        "armorTest": "1-4",
+        "page": 224
+      },
+      "rules": {
+        "bullets": [
+          "**+2 to hit**.",
+          "**Critical Hit:** On a **natural 1 or 2** to hit, resolve **2 hits** against the target.",
+          "**+1** to overcome **Toughness**.",
+          "Cannot move and fire in the same activation."
+        ],
+        "page": 224
+      },
+      "weaponsReference": {
+        "weapon": "Laser Sniper Rifle",
+        "range": "54”",
+        "firepower": "1",
+        "armorTest": "1-4",
+        "hitMod": "+2",
+        "toughnessMod": "+1",
+        "crit": "On 1-2",
+        "specialRules": [
+          "Cannot move and fire."
+        ],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Sniper"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+4 points",
+        "costTableName": "Laser Sniper Rifle",
+        "costTableGroup": "HIGH-TECH WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "scatter-laser",
+      "name": "Scatter Laser",
+      "bookName": "SCATTER LASER",
+      "group": "High-Tech",
+      "armorySection": "High Tech Armory",
+      "page": 224,
+      "description": {
+        "text": "An energy-based replacement for the Shotgun, this weapon remains a close-quarters tool but has superior performance against armored targets.",
+        "page": 224
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 12” **Firepower:** 1 attack **Armor Test:** 1-4",
+        "range": "12”",
+        "firepower": "1 attack",
+        "armorTest": "1-4",
+        "page": 224
+      },
+      "rules": {
+        "bullets": [
+          "**+2 to hit**.",
+          "**Critical Hit:** On a **natural 1 or 2** to hit, resolve **2 hits** against the target."
+        ],
+        "page": 224
+      },
+      "weaponsReference": {
+        "weapon": "Scatter Laser",
+        "range": "12”",
+        "firepower": "1",
+        "armorTest": "1-4",
+        "hitMod": "+2",
+        "toughnessMod": "—",
+        "crit": "On 1-2",
+        "specialRules": [],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Assault"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+2 points",
+        "costTableName": "Scatter Laser",
+        "costTableGroup": "HIGH-TECH WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "heavy-laser",
+      "name": "Heavy Laser",
+      "bookName": "HEAVY LASER",
+      "group": "High-Tech",
+      "armorySection": "High Tech Armory",
+      "page": 225,
+      "description": {
+        "text": "A rapidly firing laser weapon ideal for medium- to long-range support of forward elements.",
+        "page": 225
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 30” **Firepower:** 2 attacks **Armor Test:** 1-4",
+        "range": "30”",
+        "firepower": "2 attacks",
+        "armorTest": "1-4",
+        "page": 225
+      },
+      "rules": {
+        "bullets": [
+          "**+1 to hit**.",
+          "Heavy Lasers must direct both shots against the same target."
+        ],
+        "page": 225
+      },
+      "weaponsReference": {
+        "weapon": "Heavy Laser",
+        "range": "30”",
+        "firepower": "2",
+        "armorTest": "1-4",
+        "hitMod": "+1",
+        "toughnessMod": "—",
+        "crit": "—",
+        "specialRules": [
+          "Must fire both shots at the same target."
+        ],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Heavy"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+8 points",
+        "costTableName": "Heavy Laser",
+        "costTableGroup": "HIGH-TECH WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "needle-grenade",
+      "name": "Needle Grenade",
+      "bookName": "NEEDLE GRENADE",
+      "group": "High-Tech",
+      "armorySection": "High Tech Armory",
+      "page": 225,
+      "description": {
+        "text": "This thrown grenade unleashes a hail of razor-sharp needles to saturate the area.",
+        "page": 225
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 8” (blast radius 3”) **Firepower:** Grenade **Armor Test:** 1-3",
+        "range": "8” (blast radius 3”)",
+        "firepower": "Grenade",
+        "armorTest": "1-3",
+        "page": 225
+      },
+      "rules": {
+        "bullets": [
+          "Single-use.",
+          "Explosive: **+2 to hit** (see page 58). Uses the Hand Grenade rules (page 60).",
+          "A character armed with a grenade cannot carry Gear.",
+          "Needle Grenades do no damage to terrain."
+        ],
+        "page": 225
+      },
+      "weaponsReference": null,
+      "isGrenade": true,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Heavy",
+          "Sniper"
+        ],
+        "source": "Each of ROOKIE, SUPPORT, ASSAULT, HEAVY and SNIPER lists “1 grenade or Gear item”; MEC TROOPER lists no grenade line. Gene Modded and Psi Operatives have the same weapon and gear options as their original Standard Class.",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+2 points",
+        "costTableName": "Needle Grenade",
+        "costTableGroup": "HIGH-TECH WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "gas-grenade",
+      "name": "Gas Grenade",
+      "bookName": "GAS GRENADE",
+      "group": "High-Tech",
+      "armorySection": "High Tech Armory",
+      "page": 225,
+      "description": {
+        "text": "Modified from Alien genetic material, this weapon allows XCOM to render parts of the battlefield hostile to the Alien forces.",
+        "page": 225
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 8” (blast radius 3”) **Firepower:** Grenade **Armor Test:** None",
+        "range": "8” (blast radius 3”)",
+        "firepower": "Grenade",
+        "armorTest": "None",
+        "page": 225
+      },
+      "rules": {
+        "bullets": [
+          "Single-use.",
+          "Explosive: **+2 to hit** (see page 58). Uses the Hand Grenade rules (page 60).",
+          "A character armed with a grenade cannot carry Gear.",
+          "Produces a lasting cloud, using the rules for smoke (see page 51) but does not affect visibility or firing.",
+          "Troops that activate within or move through a gas cloud fire at a **-1 hit penalty** during that activation. If the figure is Wounded, roll a **D10** with a roll of **7-10** resulting in them going Down (XCOM) or Dead (Alien).",
+          "Gas Grenades do no damage to terrain."
+        ],
+        "page": 225
+      },
+      "weaponsReference": null,
+      "isGrenade": true,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Heavy",
+          "Sniper"
+        ],
+        "source": "Each of ROOKIE, SUPPORT, ASSAULT, HEAVY and SNIPER lists “1 grenade or Gear item”; MEC TROOPER lists no grenade line. Gene Modded and Psi Operatives have the same weapon and gear options as their original Standard Class.",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+1 point",
+        "costTableName": "Gas Grenade",
+        "costTableGroup": "HIGH-TECH WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "ghost-grenade",
+      "name": "Ghost Grenade",
+      "bookName": "GHOST GRENADE",
+      "group": "High-Tech",
+      "armorySection": "High Tech Armory",
+      "page": 225,
+      "description": {
+        "text": "Creates a short-lived, Elerium-infused fog that allows operatives to engage in stealth tactics during difficult firefights or while advancing on an enemy position.",
+        "page": 225
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 8” (blast radius 3”) **Firepower:** Grenade **Armor Test:** None",
+        "range": "8” (blast radius 3”)",
+        "firepower": "Grenade",
+        "armorTest": "None",
+        "page": 225
+      },
+      "rules": {
+        "bullets": [
+          "Single-use.",
+          "Explosive: **+2 to hit** (see page 58). Uses the Hand Grenade rules (page 60).",
+          "A character armed with a grenade cannot carry Gear.",
+          "XCOM troops within the **3” blast radius** are Stealthy for the rest of the current battle round and all of the next battle round. Stealthy troops cannot be fired upon by Aliens. All attacks made by Stealthy troops receive a **+1 bonus to hit**."
+        ],
+        "page": 225
+      },
+      "weaponsReference": null,
+      "isGrenade": true,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Heavy",
+          "Sniper"
+        ],
+        "source": "Each of ROOKIE, SUPPORT, ASSAULT, HEAVY and SNIPER lists “1 grenade or Gear item”; MEC TROOPER lists no grenade line. Gene Modded and Psi Operatives have the same weapon and gear options as their original Standard Class.",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+4 points",
+        "costTableName": "Ghost Grenade",
+        "costTableGroup": "HIGH-TECH WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "plasma-pistol",
+      "name": "Plasma Pistol",
+      "bookName": "PLASMA PISTOL",
+      "group": "Alien",
+      "armorySection": "Alien Armory",
+      "page": 226,
+      "description": {
+        "text": "The final evolution of the sidearm, the Plasma Pistol can punch through solid armor plate.",
+        "page": 226
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 15” **Firepower:** 1 attack **Armor Test:** 1-5",
+        "range": "15”",
+        "firepower": "1 attack",
+        "armorTest": "1-5",
+        "page": 226
+      },
+      "rules": {
+        "bullets": [
+          "If using the optional Ammo die roll, Pistols are not subject to the rule.",
+          "Note: The Plasma Pistol has no modifier to the Toughness roll, unlike other plasma weapons or pistols."
+        ],
+        "page": 226
+      },
+      "weaponsReference": {
+        "weapon": "Plasma Pistol",
+        "range": "15”",
+        "firepower": "1",
+        "armorTest": "1-5",
+        "hitMod": "—",
+        "toughnessMod": "—",
+        "crit": "—",
+        "specialRules": [
+          "Not subject to ammo."
+        ],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Sniper"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+2 points",
+        "costTableName": "Plasma Pistol",
+        "costTableGroup": "ALIEN WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "light-plasma-rifle",
+      "name": "Light Plasma Rifle",
+      "bookName": "LIGHT PLASMA RIFLE",
+      "group": "Alien",
+      "armorySection": "Alien Armory",
+      "page": 226,
+      "description": {
+        "text": "A more compact Plasma Rifle that is particularly easy to “point and shoot”, though it sacrifices some engagement range.",
+        "page": 226
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 18” **Firepower:** 1 attack **Armor Test:** 1-5",
+        "range": "18”",
+        "firepower": "1 attack",
+        "armorTest": "1-5",
+        "page": 226
+      },
+      "rules": {
+        "bullets": [
+          "**+1 to hit** when the user does not move.",
+          "**Critical Hit:** On a **natural 1** to hit, resolve **2 hits** against the target.",
+          "**+1** to overcome **Toughness**."
+        ],
+        "page": 226
+      },
+      "weaponsReference": {
+        "weapon": "Light Plasma Rifle",
+        "range": "18”",
+        "firepower": "1",
+        "armorTest": "1-5",
+        "hitMod": "(+1)",
+        "toughnessMod": "+1",
+        "crit": "On 1",
+        "specialRules": [
+          "+1 to hit when stationary."
+        ],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+3 points",
+        "costTableName": "Light Plasma Rifle",
+        "costTableGroup": "ALIEN WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "plasma-rifle",
+      "name": "Plasma Rifle",
+      "bookName": "PLASMA RIFLE",
+      "group": "Alien",
+      "armorySection": "Alien Armory",
+      "page": 226,
+      "description": {
+        "text": "Turning the Aliens’ technology against them has given our operatives an outstanding combat implement.",
+        "page": 226
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 24” **Firepower:** 1 attack **Armor Test:** 1-5",
+        "range": "24”",
+        "firepower": "1 attack",
+        "armorTest": "1-5",
+        "page": 226
+      },
+      "rules": {
+        "bullets": [
+          "**Critical Hit:** On a **natural 1** to hit, resolve **2 hits** against the target.",
+          "**+1** to overcome **Toughness**."
+        ],
+        "page": 226
+      },
+      "weaponsReference": {
+        "weapon": "Plasma Rifle",
+        "range": "24”",
+        "firepower": "1",
+        "armorTest": "1-5",
+        "hitMod": "—",
+        "toughnessMod": "+1",
+        "crit": "On 1",
+        "specialRules": [],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+3 points",
+        "costTableName": "Plasma Rifle",
+        "costTableGroup": "ALIEN WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "plasma-sniper-rifle",
+      "name": "Plasma Sniper Rifle",
+      "bookName": "PLASMA SNIPER RIFLE",
+      "group": "Alien",
+      "armorySection": "Alien Armory",
+      "page": 226,
+      "description": {
+        "text": "The ultimate in long-range precision firepower.",
+        "page": 226
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 48” **Firepower:** 1 attack **Armor Test:** 1-5",
+        "range": "48”",
+        "firepower": "1 attack",
+        "armorTest": "1-5",
+        "page": 226
+      },
+      "rules": {
+        "bullets": [
+          "**+2 to hit**.",
+          "**Critical Hit:** On a **natural 1 or 2** to hit, resolve **2 hits** against the target.",
+          "**+2** to overcome **Toughness**.",
+          "Cannot move and fire in the same activation."
+        ],
+        "page": 226
+      },
+      "weaponsReference": {
+        "weapon": "Plasma Sniper Rifle",
+        "range": "48”",
+        "firepower": "1",
+        "armorTest": "1-5",
+        "hitMod": "+2",
+        "toughnessMod": "+2",
+        "crit": "On 1-2",
+        "specialRules": [
+          "Cannot move and fire."
+        ],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Sniper"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+6 points",
+        "costTableName": "Plasma Sniper Rifle",
+        "costTableGroup": "ALIEN WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "alloy-cannon",
+      "name": "Alloy Cannon",
+      "bookName": "ALLOY CANNON",
+      "group": "Alien",
+      "armorySection": "Alien Armory",
+      "page": 227,
+      "description": {
+        "text": "A Shotgun that launches a hail of Alien alloy fragments, capable of slicing through heavy armor plating. The simple answer to many of life’s problems (in fact, all of them, if you ask an assault operative).",
+        "page": 227
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 12” **Firepower:** 1 attack **Armor Test:** 1-5",
+        "range": "12”",
+        "firepower": "1 attack",
+        "armorTest": "1-5",
+        "page": 227
+      },
+      "rules": {
+        "bullets": [
+          "**+2 to hit**.",
+          "**Critical Hit:** On a **natural 1 or 2** to hit, resolve **2 hits** against the target.",
+          "**+1** to overcome **Toughness**."
+        ],
+        "page": 227
+      },
+      "weaponsReference": {
+        "weapon": "Alloy Cannon",
+        "range": "12”",
+        "firepower": "1",
+        "armorTest": "1-5",
+        "hitMod": "+2",
+        "toughnessMod": "+1",
+        "crit": "On 1-2",
+        "specialRules": [],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Assault"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+4 points",
+        "costTableName": "Alloy Cannon",
+        "costTableGroup": "ALIEN WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "heavy-plasma-gun",
+      "name": "Heavy Plasma Gun",
+      "bookName": "HEAVY PLASMA GUN",
+      "group": "Alien",
+      "armorySection": "Alien Armory",
+      "page": 227,
+      "description": {
+        "text": "Volleys of high-intensity plasma that can pin down enemy forces or burn through thick armor plating.",
+        "page": 227
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 24” **Firepower:** 2 attacks **Armor Test:** 1-5",
+        "range": "24”",
+        "firepower": "2 attacks",
+        "armorTest": "1-5",
+        "page": 227
+      },
+      "rules": {
+        "bullets": [
+          "**+1 to hit**.",
+          "**+1** to overcome **Toughness**.",
+          "Heavy Plasma Guns must direct both shots against the same target figure."
+        ],
+        "page": 227
+      },
+      "weaponsReference": {
+        "weapon": "Heavy Plasma",
+        "range": "24”",
+        "firepower": "2",
+        "armorTest": "1-5",
+        "hitMod": "+1",
+        "toughnessMod": "+1",
+        "crit": "—",
+        "specialRules": [
+          "Must fire both shots at the same target."
+        ],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Heavy"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+11 points",
+        "costTableName": "Heavy Plasma Gun",
+        "costTableGroup": "ALIEN WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "blaster-launcher",
+      "name": "Blaster Launcher",
+      "bookName": "BLASTER LAUNCHER",
+      "group": "Alien",
+      "armorySection": "Alien Armory",
+      "page": 227,
+      "description": {
+        "text": "A guided rocket that inflicts terrifying blast damage to where the enemy least expects it. Bringing these babies shows you mean business!",
+        "page": 227
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 24” (blast radius 3”) **Firepower:** Explosive **Armor Test:** 1-5",
+        "range": "24” (blast radius 3”)",
+        "firepower": "Explosive",
+        "armorTest": "1-5",
+        "page": 227
+      },
+      "rules": {
+        "bullets": [
+          "Single-use.",
+          "Explosive: **+2 to hit** (see page 58).",
+          "**+1** to overcome **Toughness**.",
+          "The firer does not need Line of Sight to the target point. You can target any point visible to a member of the squad. All targets within the blast area are hit **twice**.",
+          "When fighting indoors, you must trace the path of the shot, measuring along each corridor until the target is reached. The projectile can move through doors, windows, and holes in walls."
+        ],
+        "page": 227
+      },
+      "weaponsReference": {
+        "weapon": "Blaster Launcher",
+        "range": "24”",
+        "firepower": "Explosive",
+        "armorTest": "1-5",
+        "hitMod": "+2",
+        "toughnessMod": "+1",
+        "crit": "—",
+        "specialRules": [
+          "*Explosive* / Blast Radius 3” (see page 58). Targets in blast are hit twice. Can target a point within any allies’ Line of Sight. Moves down corridors until target reached. Can move through doors, windows, and holes in walls."
+        ],
+        "page": 54
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "Heavy"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+5 points",
+        "costTableName": "Blaster Launcher",
+        "costTableGroup": "ALIEN WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "alien-grenade",
+      "name": "Alien Grenade",
+      "bookName": "ALIEN GRENADE",
+      "group": "Alien",
+      "armorySection": "Alien Armory",
+      "page": 227,
+      "description": {
+        "text": "An Alien tech version of the standard hand grenade featuring improved armor penetration and damage capabilities.",
+        "page": 227
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 8” (blast area 3”) **Firepower:** Grenade **Armor Test:** 1-5",
+        "range": "8” (blast area 3”)",
+        "firepower": "Grenade",
+        "armorTest": "1-5",
+        "page": 227
+      },
+      "rules": {
+        "bullets": [
+          "Single-use.",
+          "Explosive: **+2 to hit** (see page 58). Uses the Hand Grenade rules (page 60).",
+          "A character armed with a grenade cannot carry Gear.",
+          "**+1** to overcome **Toughness**"
+        ],
+        "page": 227
+      },
+      "weaponsReference": null,
+      "isGrenade": true,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Heavy",
+          "Sniper"
+        ],
+        "source": "Each of ROOKIE, SUPPORT, ASSAULT, HEAVY and SNIPER lists “1 grenade or Gear item”; MEC TROOPER lists no grenade line. Gene Modded and Psi Operatives have the same weapon and gear options as their original Standard Class.",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+2 points",
+        "costTableName": "Alien Grenade",
+        "costTableGroup": "ALIEN WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "minigun",
+      "name": "Minigun",
+      "bookName": "MINIGUN",
+      "group": "MEC",
+      "armorySection": "MEC Armory",
+      "page": 228,
+      "description": {
+        "text": "A rotating barrel system prevents overheating when letting off a blaze of gunfire.",
+        "page": 228
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 20” **Firepower:** 3 attacks **Armor Test:** 1-3",
+        "range": "20”",
+        "firepower": "3 attacks",
+        "armorTest": "1-3",
+        "page": 228
+      },
+      "rules": {
+        "bullets": [
+          "Standard-issue for MEC Troopers",
+          "If firing at a target **within 10”**, all shots must be aimed at the same target.",
+          "At ranges **beyond 10”**, two different targets can be selected if they are **within 4” of each other**.",
+          "Targets fired upon by a Minigun are **Suppressed** and take a **-1 hit penalty** to all attacks when they next activate. Use a suitable token to indicate this."
+        ],
+        "page": 228
+      },
+      "weaponsReference": {
+        "weapon": "MEC Minigun",
+        "range": "20”",
+        "firepower": "3",
+        "armorTest": "1-3",
+        "hitMod": "—",
+        "toughnessMod": "—",
+        "crit": "—",
+        "specialRules": [
+          "Must fire all shots at one target if within 10”. Can target two figures within 4” if above 10” range. Targets are suppressed (-1 to hit)."
+        ],
+        "page": 55
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "MEC Trooper"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+5 points",
+        "costTableName": "Minigun",
+        "costTableGroup": "MEC WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "particle-cannon",
+      "name": "Particle Cannon",
+      "bookName": "PARTICLE CANNON",
+      "group": "MEC",
+      "armorySection": "MEC Armory",
+      "page": 228,
+      "description": {
+        "text": "The ultimate in portable weaponry, the Particle Cannon is capable of reducing almost any target to molten slag.",
+        "page": 228
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 24” **Firepower:** 1 **Armor Test:** 1-5",
+        "range": "24”",
+        "firepower": "1",
+        "armorTest": "1-5",
+        "page": 228
+      },
+      "rules": {
+        "bullets": [
+          "**+2** to overcome **Toughness**"
+        ],
+        "page": 228
+      },
+      "weaponsReference": {
+        "weapon": "MEC Particle Cannon",
+        "range": "24”",
+        "firepower": "1",
+        "armorTest": "1-5",
+        "hitMod": "—",
+        "toughnessMod": "+2",
+        "crit": "—",
+        "specialRules": [],
+        "page": 55
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "MEC Trooper"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+12 points",
+        "costTableName": "Particle Cannon",
+        "costTableGroup": "MEC WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "grenade-launcher",
+      "name": "Grenade Launcher",
+      "bookName": "GRENADE LAUNCHER",
+      "group": "MEC",
+      "armorySection": "MEC Armory",
+      "page": 228,
+      "description": {
+        "text": "A medium range support weapon capable for firing a variety of ordnance.",
+        "page": 228
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 15” (blast area as grenade type) **Firepower:** Grenade",
+        "range": "15” (blast area as grenade type)",
+        "firepower": "Grenade",
+        "page": 228
+      },
+      "rules": {
+        "bullets": [
+          "Can be loaded with up to 3 grenades of any type. If using grenades that require manufacturing, you must manufacture each “use” of a grenade type individually. For example, to fire 2 Gas Grenades would require 2 “uses” of Gas Grenades to be manufactured.",
+          "A grenade can be fired instead of firing the unit’s main weapon.",
+          "It has a range of **15”** but otherwise works exactly as a thrown grenade."
+        ],
+        "page": 228
+      },
+      "weaponsReference": null,
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "MEC Trooper"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": null,
+      "versusAvailable": false
+    },
+    {
+      "id": "flamethrower",
+      "name": "Flamethrower",
+      "bookName": "FLAMETHROWER",
+      "group": "MEC",
+      "armorySection": "MEC Armory",
+      "page": 229,
+      "description": {
+        "text": "Can be fired instead of firing the unit main weapon.",
+        "page": 229
+      },
+      "armoryStats": {
+        "statLine": "**Range:** See below **Armor Test:** 1-4",
+        "range": "See below",
+        "armorTest": "1-4",
+        "page": 229
+      },
+      "rules": {
+        "bullets": [
+          "Flamethrowers affect a **triangular area 5” long** and **3” wide** at the far end. All units within the area are hit automatically (including any hapless XCOM Operatives, so mind where you are pointing this thing)."
+        ],
+        "page": 229
+      },
+      "weaponsReference": {
+        "weapon": "MEC Flamethrower",
+        "range": "Special",
+        "firepower": "—",
+        "armorTest": "1-4",
+        "hitMod": "—",
+        "toughnessMod": "—",
+        "crit": "—",
+        "specialRules": [
+          "Triangular template 5” long, 3” wide at end. Hits all units automatically."
+        ],
+        "page": 55
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "MEC Trooper"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": null,
+      "versusAvailable": false
+    },
+    {
+      "id": "kinetic-strike-module",
+      "name": "Kinetic Strike Module",
+      "bookName": "KINETIC STRIKE MODULE",
+      "group": "MEC",
+      "armorySection": "MEC Armory",
+      "page": 229,
+      "description": {
+        "text": "A melee attachment capable of smashing through armored concrete.",
+        "page": 229
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 2” (Close Combat) **Armor Test:** 1-6",
+        "range": "2” (Close Combat)",
+        "armorTest": "1-6",
+        "page": 229
+      },
+      "rules": {
+        "bullets": [
+          "**+1** to overcome **Toughness**.",
+          "A strike can also smash a 2” wide hole in a terrain feature. This hits automatically but precludes firing a weapon that round."
+        ],
+        "page": 229
+      },
+      "weaponsReference": null,
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "MEC Trooper"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": null,
+      "versusAvailable": false
+    },
+    {
+      "id": "railgun",
+      "name": "Railgun",
+      "bookName": "RAILGUN",
+      "group": "MEC",
+      "armorySection": "MEC Armory",
+      "page": 229,
+      "description": {
+        "text": "A magnetic coil weapon launching a solid slug at high velocity, suitable for knocking out heavily armored targets.",
+        "page": 229
+      },
+      "armoryStats": {
+        "statLine": "**Range:** 48” **Firepower:** 1 attack **Armor Test:** 1-5",
+        "range": "48”",
+        "firepower": "1 attack",
+        "armorTest": "1-5",
+        "page": 229
+      },
+      "rules": {
+        "bullets": [],
+        "page": 229
+      },
+      "weaponsReference": {
+        "weapon": "MEC Railgun",
+        "range": "48”",
+        "firepower": "1",
+        "armorTest": "1-5",
+        "hitMod": "—",
+        "toughnessMod": "—",
+        "crit": "—",
+        "specialRules": [],
+        "page": 55
+      },
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "MEC Trooper"
+        ],
+        "source": "Step 7, Lock and Load, class weapon options",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusCost": {
+        "cost": "+8 points",
+        "costTableName": "Railgun",
+        "costTableGroup": "MEC WEAPONS",
+        "page": 205
+      }
+    },
+    {
+      "id": "shiv-minigun",
+      "name": "SHIV Minigun",
+      "bookName": "SHIV MINIGUN",
+      "group": "SHIV",
+      "armorySection": "SHIV Armory",
+      "page": 235,
+      "description": null,
+      "armoryStats": {
+        "statLine": "**Range:** 24” **Firepower:** 2 attacks **Armor Test:** 1-4",
+        "range": "24”",
+        "firepower": "2 attacks",
+        "armorTest": "1-4",
+        "page": 235
+      },
+      "rules": {
+        "bullets": [
+          "The Minigun can fire two shots at the same target or can target two different figures within 6” of each other."
+        ],
+        "page": 235
+      },
+      "weaponsReference": null,
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "SHIV",
+          "Alloy SHIV",
+          "Hover SHIV"
+        ],
+        "source": "SHIV Armory, and Alloy SHIV and Hover SHIV text: “This requires one campaign turn of manufacturing (Minigun variant) and an additional turn to fit either a Laser Cannon or Plasma Cannon.”",
+        "page": 235
+      },
+      "versusCost": {
+        "cost": "Included",
+        "source": "**Costs includes Minigun. Upgrade to Laser Cannon for +5 points or Plasma Cannon for +10 points.",
+        "page": 205
+      }
+    },
+    {
+      "id": "shiv-laser-cannon",
+      "name": "SHIV Laser Cannon",
+      "bookName": "SHIV LASER CANNON",
+      "group": "SHIV",
+      "armorySection": "SHIV Armory",
+      "page": 235,
+      "description": null,
+      "armoryStats": {
+        "statLine": "**Range:** 30” **Firepower:** 1 attack **Armor Test:** 1-4",
+        "range": "30”",
+        "firepower": "1 attack",
+        "armorTest": "1-4",
+        "page": 235
+      },
+      "rules": {
+        "bullets": [
+          "**+1 to hit**."
+        ],
+        "page": 235
+      },
+      "weaponsReference": null,
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "SHIV",
+          "Alloy SHIV",
+          "Hover SHIV"
+        ],
+        "source": "SHIV Armory, and Alloy SHIV and Hover SHIV text: “This requires one campaign turn of manufacturing (Minigun variant) and an additional turn to fit either a Laser Cannon or Plasma Cannon.”",
+        "page": 235
+      },
+      "versusCost": {
+        "cost": "+5 points",
+        "source": "**Costs includes Minigun. Upgrade to Laser Cannon for +5 points or Plasma Cannon for +10 points.",
+        "page": 205
+      }
+    },
+    {
+      "id": "shiv-plasma-cannon",
+      "name": "SHIV Plasma Cannon",
+      "bookName": "SHIV PLASMA CANNON",
+      "group": "SHIV",
+      "armorySection": "SHIV Armory",
+      "page": 235,
+      "description": null,
+      "armoryStats": {
+        "statLine": "**ange:** 24” **Firepower:** 1 attack **Armor Test:** 1-5",
+        "range": "24”",
+        "firepower": "1 attack",
+        "armorTest": "1-5",
+        "page": 235
+      },
+      "rules": {
+        "bullets": [
+          "**+1** to overcome **Toughness**."
+        ],
+        "page": 235
+      },
+      "weaponsReference": null,
+      "isGrenade": false,
+      "usableBy": {
+        "classes": [
+          "SHIV",
+          "Alloy SHIV",
+          "Hover SHIV"
+        ],
+        "source": "SHIV Armory, and Alloy SHIV and Hover SHIV text: “This requires one campaign turn of manufacturing (Minigun variant) and an additional turn to fit either a Laser Cannon or Plasma Cannon.”",
+        "page": 235
+      },
+      "versusCost": {
+        "cost": "+10 points",
+        "source": "**Costs includes Minigun. Upgrade to Laser Cannon for +5 points or Plasma Cannon for +10 points.",
+        "page": 205
+      }
+    }
+  ],
+  "armor": [
+    {
+      "id": "body-armor",
+      "name": "Body Armor",
+      "bookName": "BODY ARMOR",
+      "page": 230,
+      "description": {
+        "text": "This is the standard armor worn by XCOM Operatives when you do not have access to anything better.",
+        "page": 230
+      },
+      "armorRating": 1,
+      "statLine": "**Armor Rating:** 1",
+      "rules": {
+        "bullets": [],
+        "page": 230
+      },
+      "versusCost": {
+        "cost": "Free",
+        "costTableName": "Body Armor",
+        "costTableGroup": "ARMOR",
+        "page": 205
+      },
+      "usableBy": {
+        "text": "Except for the MEC Trooper Class, operatives of any Class can wear any type of armor.",
+        "page": 97
+      }
+    },
+    {
+      "id": "carapace-armor",
+      "name": "Carapace Armor",
+      "bookName": "CARAPACE ARMOR",
+      "page": 230,
+      "description": {
+        "text": "The Alien alloys in this medium armor provide acceptable protection against Alien weaponry.",
+        "page": 230
+      },
+      "armorRating": 2,
+      "statLine": "**Armor Rating:** 2",
+      "rules": {
+        "bullets": [],
+        "page": 230
+      },
+      "versusCost": {
+        "cost": "+2 points",
+        "costTableName": "Carapace Armor",
+        "costTableGroup": "ARMOR",
+        "page": 205
+      },
+      "usableBy": {
+        "text": "Except for the MEC Trooper Class, operatives of any Class can wear any type of armor.",
+        "page": 97
+      }
+    },
+    {
+      "id": "psi-armor",
+      "name": "Psi Armor",
+      "bookName": "PSI ARMOR",
+      "page": 230,
+      "description": {
+        "text": "Specially made suit to boost the performance of psionic operatives.",
+        "page": 230
+      },
+      "armorRating": 2,
+      "statLine": "**Armor Rating:** 2",
+      "rules": {
+        "bullets": [
+          "**+1 to Will**.",
+          "Increases the range of psionic abilities to **18”**."
+        ],
+        "page": 230
+      },
+      "versusCost": {
+        "cost": "+5 points",
+        "costTableName": "Psi Armor",
+        "costTableGroup": "ARMOR",
+        "page": 205
+      },
+      "usableBy": {
+        "text": "Except for the MEC Trooper Class, operatives of any Class can wear any type of armor.",
+        "page": 97
+      }
+    },
+    {
+      "id": "titan-armor",
+      "name": "Titan Armor",
+      "bookName": "TITAN ARMOR",
+      "page": 230,
+      "description": {
+        "text": "Massive armor that provides outstanding protection from weapons fire.",
+        "page": 230
+      },
+      "armorRating": 5,
+      "statLine": "**Armor Rating:** 5",
+      "rules": {
+        "bullets": [],
+        "page": 230
+      },
+      "versusCost": {
+        "cost": "+8 points",
+        "costTableName": "Titan Armor",
+        "costTableGroup": "ARMOR",
+        "page": 205
+      },
+      "usableBy": {
+        "text": "Except for the MEC Trooper Class, operatives of any Class can wear any type of armor.",
+        "page": 97
+      }
+    },
+    {
+      "id": "archangel-armor",
+      "name": "Archangel Armor",
+      "bookName": "ARCHANGEL ARMOR",
+      "page": 230,
+      "description": {
+        "text": "Extensive armor that allows short bursts of flight. Fuel is sufficient for one tactical mission.",
+        "page": 230
+      },
+      "armorRating": 4,
+      "statLine": "**Armor Rating:** 4",
+      "rules": {
+        "bullets": [
+          "The character ignores all terrain penalties and can land on any surface within their movement range.",
+          "Movement when flying is increased to **8”**."
+        ],
+        "page": 230
+      },
+      "versusCost": {
+        "cost": "+8 points",
+        "costTableName": "Archangel Armor",
+        "costTableGroup": "ARMOR",
+        "page": 205
+      },
+      "usableBy": {
+        "text": "Except for the MEC Trooper Class, operatives of any Class can wear any type of armor.",
+        "page": 97
+      }
+    },
+    {
+      "id": "skeleton-suit",
+      "name": "Skeleton Suit",
+      "bookName": "SKELETON SUIT",
+      "page": 231,
+      "description": {
+        "text": "An advanced protective suit that greatly increases battlefield mobility while giving great defensive properties. Particularly suitable for urban combat.",
+        "page": 231
+      },
+      "armorRating": 2,
+      "statLine": "**Armor Rating:** 2",
+      "rules": {
+        "bullets": [
+          "All incoming shots (but not close combat attacks) against the wearer suffer a **-1 hit penalty**.",
+          "Base movement **Speed +1”**.",
+          "The character can reach vantage points above their position by expending a full Move. The vantage point can be **up to 4”** above them."
+        ],
+        "page": 231
+      },
+      "versusCost": {
+        "cost": "+5 points",
+        "costTableName": "Skeleton Suit",
+        "costTableGroup": "ARMOR",
+        "page": 205
+      },
+      "usableBy": {
+        "text": "Except for the MEC Trooper Class, operatives of any Class can wear any type of armor.",
+        "page": 97
+      }
+    },
+    {
+      "id": "ghost-armor",
+      "name": "Ghost Armor",
+      "bookName": "GHOST ARMOR",
+      "page": 231,
+      "description": {
+        "text": "An improvement of the Skeleton Suit, allowing on-demand stealth technology.",
+        "page": 231
+      },
+      "armorRating": 2,
+      "statLine": "**Armor Rating:** 2",
+      "rules": {
+        "bullets": [
+          "All incoming shots (but not close combat attacks) against the wearer suffer a **-1 hit penalty**.",
+          "Base movement **Speed +1”**.",
+          "The character can reach vantage points above their position by expending a full move. The vantage point can be **up to 4”** above them.",
+          "Once per mission, the soldier can become Invisible. This lasts for the current and all of the next battle round and prevents all Alien attacks. The character is still vulnerable to being damaged by explosions that catch them in the blast area. A token or marker should be placed by the figure to indicate that it is currently Invisible."
+        ],
+        "page": 231
+      },
+      "versusCost": {
+        "cost": "+10 points",
+        "costTableName": "Ghost Armor",
+        "costTableGroup": "ARMOR",
+        "page": 205
+      },
+      "usableBy": {
+        "text": "Except for the MEC Trooper Class, operatives of any Class can wear any type of armor.",
+        "page": 97
+      }
+    }
+  ],
+  "gear": [
+    {
+      "id": "arc-thrower",
+      "name": "Arc Thrower",
+      "bookName": "ARC THROWER",
+      "page": 232,
+      "rules": {
+        "bullets": [
+          "Usable if **within 2”** of a Wounded Alien with no remaining Armor.",
+          "Roll a **D10** with a roll of **4-10** knocking out the Alien and capturing it alive. A roll of **1-3** has no effect. Chryssalids, Zombies and all Mechanical Aliens cannot be captured. For Research Point reward purposes (see page 232), Sectoids and Sectoid Commanders count as one type, Mutons, Muton Elites, and Muton Berserkers as one type, and Floaters and Heavy Floaters as one type. These captures can be tracked on the XCOM Campaign Sheet (see page 262).",
+          "Requires the **Use Gear** action to be taken."
+        ],
+        "page": 232
+      },
+      "versusCost": null,
+      "singleUse": false,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Heavy",
+          "Sniper"
+        ],
+        "source": "Each of ROOKIE, SUPPORT, ASSAULT, HEAVY and SNIPER lists “1 grenade or Gear item”; MEC TROOPER: “May not carry any Gear items”. Gene Modded and Psi Operatives have the same weapon and gear options as their original Standard Class.",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusAvailable": false
+    },
+    {
+      "id": "combat-stims",
+      "name": "Combat Stims",
+      "bookName": "COMBAT STIMS",
+      "page": 232,
+      "rules": {
+        "bullets": [
+          "Single-use.",
+          "The soldier immediately takes a bonus Move as a free action.",
+          "Note: Combat Stims are a free action to use, unlike other equipment."
+        ],
+        "page": 232
+      },
+      "versusCost": {
+        "cost": "+1 point",
+        "costTableName": "Combat Stims",
+        "costTableGroup": "GEAR",
+        "page": 205
+      },
+      "singleUse": true,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Heavy",
+          "Sniper"
+        ],
+        "source": "Each of ROOKIE, SUPPORT, ASSAULT, HEAVY and SNIPER lists “1 grenade or Gear item”; MEC TROOPER: “May not carry any Gear items”. Gene Modded and Psi Operatives have the same weapon and gear options as their original Standard Class.",
+        "page": [
+          96,
+          97
+        ]
+      }
+    },
+    {
+      "id": "medikit",
+      "name": "Medikit",
+      "bookName": "MEDIKIT",
+      "page": 232,
+      "rules": {
+        "bullets": [
+          "An operative with a Medikit can provide Aid to a Downed XCOM Operative at a range of **3”** instead of the customary 2”.",
+          "In addition, if in the hands of a Support Class operative, a roll is not required to Aid—the option succeeds automatically!",
+          "Non-Support Class operatives can use the Medikit, but receive only the range bonus, not the dice roll bonus.",
+          "Using a Medikit requires the **Aid** action to be taken."
+        ],
+        "page": 232
+      },
+      "versusCost": {
+        "cost": "+1 point",
+        "costTableName": "Medikit",
+        "costTableGroup": "GEAR",
+        "page": 205
+      },
+      "singleUse": false,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Heavy",
+          "Sniper"
+        ],
+        "source": "Each of ROOKIE, SUPPORT, ASSAULT, HEAVY and SNIPER lists “1 grenade or Gear item”; MEC TROOPER: “May not carry any Gear items”. Gene Modded and Psi Operatives have the same weapon and gear options as their original Standard Class.",
+        "page": [
+          96,
+          97
+        ]
+      }
+    },
+    {
+      "id": "mind-shield",
+      "name": "Mind Shield",
+      "bookName": "MIND SHIELD",
+      "page": 233,
+      "rules": {
+        "bullets": [
+          "**+2 dice bonus** when resisting psionic attacks. This does not have any effect when the operative is using psionic attacks themselves.",
+          "Functions automatically."
+        ],
+        "page": 233
+      },
+      "versusCost": {
+        "cost": "+1 point",
+        "costTableName": "Mind Shield",
+        "costTableGroup": "GEAR",
+        "page": 205
+      },
+      "singleUse": false,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Heavy",
+          "Sniper"
+        ],
+        "source": "Each of ROOKIE, SUPPORT, ASSAULT, HEAVY and SNIPER lists “1 grenade or Gear item”; MEC TROOPER: “May not carry any Gear items”. Gene Modded and Psi Operatives have the same weapon and gear options as their original Standard Class.",
+        "page": [
+          96,
+          97
+        ]
+      }
+    },
+    {
+      "id": "nano-fiber-vest",
+      "name": "Nano Fiber Vest",
+      "bookName": "NANO FIBER VEST",
+      "page": 233,
+      "rules": {
+        "bullets": [
+          "The first instance of being Wounded during the battle is ignored.",
+          "Functions automatically."
+        ],
+        "page": 233
+      },
+      "versusCost": {
+        "cost": "+2 points",
+        "costTableName": "Nano Fiber Vest",
+        "costTableGroup": "GEAR",
+        "page": 205
+      },
+      "singleUse": false,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Heavy",
+          "Sniper"
+        ],
+        "source": "Each of ROOKIE, SUPPORT, ASSAULT, HEAVY and SNIPER lists “1 grenade or Gear item”; MEC TROOPER: “May not carry any Gear items”. Gene Modded and Psi Operatives have the same weapon and gear options as their original Standard Class.",
+        "page": [
+          96,
+          97
+        ]
+      }
+    },
+    {
+      "id": "mimic-beacon",
+      "name": "Mimic Beacon",
+      "bookName": "MIMIC BEACON",
+      "page": 233,
+      "rules": {
+        "bullets": [
+          "Single-use",
+          "Thrown like a grenade. Each Alien that is **within 12”** and which is closer to the beacon than to any visible XCOM Operative must roll a **D10** when activated: On **1-5**, they must move towards the beacon. On **6-10**, they are not affected.",
+          "A randomly selected Alien that has Line of Sight to the beacon will waste its action firing on the beacon.",
+          "The beacon lasts until the end of the following battle round."
+        ],
+        "page": 233
+      },
+      "versusCost": null,
+      "singleUse": true,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Heavy",
+          "Sniper"
+        ],
+        "source": "Each of ROOKIE, SUPPORT, ASSAULT, HEAVY and SNIPER lists “1 grenade or Gear item”; MEC TROOPER: “May not carry any Gear items”. Gene Modded and Psi Operatives have the same weapon and gear options as their original Standard Class.",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusAvailable": false
+    },
+    {
+      "id": "reaper-rounds",
+      "name": "Reaper Rounds",
+      "bookName": "REAPER ROUNDS",
+      "page": 233,
+      "rules": {
+        "bullets": [
+          "Usable with Earth tech weapons only. Add **+1 to Armor test rolls**, but all shots **beyond 8”** are at a **-1 hit penalty**.",
+          "Applies to all weapons carried by the trooper that do not have a blast radius.",
+          "Functions automatically."
+        ],
+        "page": 233
+      },
+      "versusCost": null,
+      "singleUse": false,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Heavy",
+          "Sniper"
+        ],
+        "source": "Each of ROOKIE, SUPPORT, ASSAULT, HEAVY and SNIPER lists “1 grenade or Gear item”; MEC TROOPER: “May not carry any Gear items”. Gene Modded and Psi Operatives have the same weapon and gear options as their original Standard Class.",
+        "page": [
+          96,
+          97
+        ]
+      },
+      "versusAvailable": false
+    },
+    {
+      "id": "scope",
+      "name": "SCOPE",
+      "bookName": "SCOPE",
+      "page": 233,
+      "rules": {
+        "bullets": [
+          "The shooter receives a **+1 bonus to hit** when firing. The SCOPE does not apply to pistols, explosives, and grenades.",
+          "Functions automatically."
+        ],
+        "page": 233
+      },
+      "versusCost": {
+        "cost": "+3 points",
+        "costTableName": "SCOPE",
+        "costTableGroup": "GEAR",
+        "page": 205
+      },
+      "singleUse": false,
+      "usableBy": {
+        "classes": [
+          "Rookie",
+          "Support",
+          "Assault",
+          "Heavy",
+          "Sniper"
+        ],
+        "source": "Each of ROOKIE, SUPPORT, ASSAULT, HEAVY and SNIPER lists “1 grenade or Gear item”; MEC TROOPER: “May not carry any Gear items”. Gene Modded and Psi Operatives have the same weapon and gear options as their original Standard Class.",
+        "page": [
+          96,
+          97
+        ]
+      }
+    }
+  ],
+  "shivs": [
+    {
+      "id": "shiv",
+      "name": "SHIV",
+      "page": 234,
+      "profile": {
+        "Initiative": 5,
+        "Speed": "5”",
+        "Combat": 6,
+        "Toughn.": 6,
+        "Morale": 10,
+        "Will": 6,
+        "Armor": 2
+      },
+      "damageCapacity": 3,
+      "profileText": [
+        "**Damage Capacity:** 3"
+      ],
+      "rulesText": [
+        {
+          "text": "**THE SUPER HEAVY INFANTRY VEHICLE (SHIV) IS A POWERFUL WEAPON** platform capable of supporting XCOM troops in the field with heavy firepower.",
+          "page": 234
+        },
+        {
+          "text": "You can have only a single SHIV of each type (Regular, Alloy, and Hover) on your roster at any given time, but you can end up with all three SHIVs available to you and part of your squad roster. When deploying into battle, a SHIV takes up one slot, limiting you to five XCOM Operatives. You cannot bring more than one SHIV into battle with you.",
+          "page": 234
+        },
+        {
+          "text": "SHIVs are constructed using the manufacturing process (see Step 16, page 185), taking one campaign turn. The default model features a **SHIV Minigun**.",
+          "page": 234
+        },
+        {
+          "text": "When the Heavy Laser becomes available to you, you can upgrade your SHIV with a Laser Cannon. Likewise, when the Heavy Plasma Gun becomes available, you can upgrade your SHIV to a Plasma Cannon. Both upgrades require one campaign turn of manufacturing.",
+          "page": 234
+        },
+        {
+          "text": "Note that SHIVs built after better weapons are already available are still constructed with the Minigun armament and must be upgraded to feature either a Laser or Plasma Cannon, though you are not required to upgrade to the Laser Cannon first. You can choose to go straight to the Plasma Cannon.",
+          "page": 234
+        },
+        {
+          "text": "You are not required to upgrade the SHIV immediately upon better weapons becoming available. You may hold off as long as you like.",
+          "page": 234
+        },
+        {
+          "text": "SHIV weapons can be “downgraded” if you like, requiring one campaign turn of manufacturing. The discarded weapon cannot be kept in any way.",
+          "page": 234
+        }
+      ],
+      "versusCost": {
+        "cost": "25 points",
+        "costTableName": "SHIV",
+        "costTableGroup": "SHIVS**",
+        "page": 205
+      },
+      "weapons": {
+        "default": "shiv-minigun",
+        "options": [
+          {
+            "weapon": "shiv-minigun",
+            "versusCost": "Included"
+          },
+          {
+            "weapon": "shiv-laser-cannon",
+            "versusCost": "+5 points"
+          },
+          {
+            "weapon": "shiv-plasma-cannon",
+            "versusCost": "+10 points"
+          }
+        ],
+        "source": {
+          "text": "**Costs includes Minigun. Upgrade to Laser Cannon for +5 points or Plasma Cannon for +10 points.",
+          "page": 205
+        },
+        "defaultSource": {
+          "text": "The default model features a **SHIV Minigun**.",
+          "page": 234
+        }
+      },
+      "battlefieldRules": {
+        "intro": "Shivs have a few special rules:",
+        "bullets": [
+          "SHIVs are heavy units and have a **Damage Capacity** of **3**. A “**Kill**” result reduces the Damage Capacity by **2 points**; a **Wound** reduces it by **1 point** but does not otherwise penalize the SHIV. When Damage Capacity is reduced to **0 or below**, the SHIV is **destroyed**.",
+          "SHIV units can interact with the battlefield, rescue Civilians, and complete Objectives.",
+          "SHIV units do not provide Cover to soldiers behind them.",
+          "SHIV units are not affected by poisons and cannot be targeted by psionic attacks.",
+          "A Will score has been provided for use in special scenarios.",
+          "In the campaign game, a SHIV cannot gain experience. If it is destroyed in combat, it requires the use of your manufacturing capacity for one campaign turn to repair it. You can put off the repairs if you have more urgent things that require manufacturing."
+        ],
+        "page": 235
+      },
+      "slotRule": {
+        "text": "When deploying into battle, a SHIV takes up one slot, limiting you to five XCOM Operatives. You cannot bring more than one SHIV into battle with you.",
+        "page": 234
+      },
+      "canTakeArmor": false,
+      "canTakeGear": false
+    },
+    {
+      "id": "alloy-shiv",
+      "name": "Alloy SHIV",
+      "page": 236,
+      "profile": {
+        "Initiative": 5,
+        "Speed": "8”",
+        "Combat": 6,
+        "Toughn.": 8,
+        "Morale": 10,
+        "Will": 6,
+        "Armor": 3
+      },
+      "damageCapacity": 3,
+      "profileText": [
+        "**Damage Capacity:** 3",
+        "**Cover:** The Alloy SHIV provides Cover to XCOM Operatives within 1” of the SHIV if the line of fire crosses the SHIV. A shot that would miss only due to the Cover will strike the SHIV instead."
+      ],
+      "rulesText": [
+        {
+          "text": "When the technology becomes available, an Alloy SHIV may be constructed. This requires one campaign turn of manufacturing (Minigun variant) and an additional turn to fit either a Laser Cannon or Plasma Cannon.",
+          "page": 236
+        },
+        {
+          "text": "An Alloy SHIV functions exactly as the regular SHIV but has an upgraded profile. While this is an upgraded fighting system with superior capabilities, it resembles the regular SHIV and can be represented using your existing SHIV model just fine.",
+          "page": 236
+        }
+      ],
+      "versusCost": {
+        "cost": "30 points",
+        "costTableName": "Alloy SHIV",
+        "costTableGroup": "SHIVS**",
+        "page": 205
+      },
+      "weapons": {
+        "default": "shiv-minigun",
+        "options": [
+          {
+            "weapon": "shiv-minigun",
+            "versusCost": "Included"
+          },
+          {
+            "weapon": "shiv-laser-cannon",
+            "versusCost": "+5 points"
+          },
+          {
+            "weapon": "shiv-plasma-cannon",
+            "versusCost": "+10 points"
+          }
+        ],
+        "source": {
+          "text": "**Costs includes Minigun. Upgrade to Laser Cannon for +5 points or Plasma Cannon for +10 points.",
+          "page": 205
+        },
+        "defaultSource": {
+          "text": "The default model features a **SHIV Minigun**.",
+          "page": 234
+        }
+      },
+      "battlefieldRules": {
+        "intro": "Shivs have a few special rules:",
+        "bullets": [
+          "SHIVs are heavy units and have a **Damage Capacity** of **3**. A “**Kill**” result reduces the Damage Capacity by **2 points**; a **Wound** reduces it by **1 point** but does not otherwise penalize the SHIV. When Damage Capacity is reduced to **0 or below**, the SHIV is **destroyed**.",
+          "SHIV units can interact with the battlefield, rescue Civilians, and complete Objectives.",
+          "SHIV units do not provide Cover to soldiers behind them.",
+          "SHIV units are not affected by poisons and cannot be targeted by psionic attacks.",
+          "A Will score has been provided for use in special scenarios.",
+          "In the campaign game, a SHIV cannot gain experience. If it is destroyed in combat, it requires the use of your manufacturing capacity for one campaign turn to repair it. You can put off the repairs if you have more urgent things that require manufacturing."
+        ],
+        "page": 235
+      },
+      "slotRule": {
+        "text": "When deploying into battle, a SHIV takes up one slot, limiting you to five XCOM Operatives. You cannot bring more than one SHIV into battle with you.",
+        "page": 234
+      },
+      "canTakeArmor": false,
+      "canTakeGear": false
+    },
+    {
+      "id": "hover-shiv",
+      "name": "Hover SHIV",
+      "page": 237,
+      "profile": {
+        "Initiative": 5,
+        "Speed": "10”",
+        "Combat": 6,
+        "Toughn.": 8,
+        "Morale": 10,
+        "Will": 6,
+        "Armor": 3
+      },
+      "damageCapacity": 4,
+      "profileText": [
+        "**Damage Capacity:** 4",
+        "**Movement (Hover):** Hover SHIVs move by Hovering."
+      ],
+      "rulesText": [
+        {
+          "text": "When the technology becomes available, a Hover SHIV may be constructed. This requires one campaign turn of manufacturing (Minigun variant) and an additional turn to fit either a Laser Cannon or Plasma Cannon.",
+          "page": 237
+        },
+        {
+          "text": "It functions exactly as the regular SHIV but has an upgraded profile and moves by hovering.",
+          "page": 237
+        }
+      ],
+      "versusCost": {
+        "cost": "35 points",
+        "costTableName": "Hover SHIV",
+        "costTableGroup": "SHIVS**",
+        "page": 205
+      },
+      "weapons": {
+        "default": "shiv-minigun",
+        "options": [
+          {
+            "weapon": "shiv-minigun",
+            "versusCost": "Included"
+          },
+          {
+            "weapon": "shiv-laser-cannon",
+            "versusCost": "+5 points"
+          },
+          {
+            "weapon": "shiv-plasma-cannon",
+            "versusCost": "+10 points"
+          }
+        ],
+        "source": {
+          "text": "**Costs includes Minigun. Upgrade to Laser Cannon for +5 points or Plasma Cannon for +10 points.",
+          "page": 205
+        },
+        "defaultSource": {
+          "text": "The default model features a **SHIV Minigun**.",
+          "page": 234
+        }
+      },
+      "battlefieldRules": {
+        "intro": "Shivs have a few special rules:",
+        "bullets": [
+          "SHIVs are heavy units and have a **Damage Capacity** of **3**. A “**Kill**” result reduces the Damage Capacity by **2 points**; a **Wound** reduces it by **1 point** but does not otherwise penalize the SHIV. When Damage Capacity is reduced to **0 or below**, the SHIV is **destroyed**.",
+          "SHIV units can interact with the battlefield, rescue Civilians, and complete Objectives.",
+          "SHIV units do not provide Cover to soldiers behind them.",
+          "SHIV units are not affected by poisons and cannot be targeted by psionic attacks.",
+          "A Will score has been provided for use in special scenarios.",
+          "In the campaign game, a SHIV cannot gain experience. If it is destroyed in combat, it requires the use of your manufacturing capacity for one campaign turn to repair it. You can put off the repairs if you have more urgent things that require manufacturing."
+        ],
+        "page": 235
+      },
+      "slotRule": {
+        "text": "When deploying into battle, a SHIV takes up one slot, limiting you to five XCOM Operatives. You cannot bring more than one SHIV into battle with you.",
+        "page": 234
+      },
+      "canTakeArmor": false,
+      "canTakeGear": false
+    }
+  ],
+  "openQuestions": [
+    {
+      "id": "flashbang-no-versus-cost",
+      "question": "Flashbang Grenade has an armory entry but no versus cost.",
+      "evidence": [
+        {
+          "text": "FLASHBANG GRENADE ... Range: 8” (blast radius 3”) Firepower: Grenade Armor Test: None",
+          "page": 223
+        },
+        {
+          "text": "EARTH WEAPONS: Pistol, Assault Rifle, Shotgun, Light Machine Gun, Sniper Rifle, Frag Grenade, Rocket Launcher, Smoke Grenade (no Flashbang Grenade listed)",
+          "page": 205
+        }
+      ],
+      "status": "settled",
+      "ruling": "No versus cost, so not available in versus. In the campaign these are manufactured (pp186-187); in versus items are bought with points (p204).",
+      "settledBy": "Book re-read, see notes/RULINGS.md"
+    },
+    {
+      "id": "mec-secondary-weapons-no-versus-cost",
+      "question": "Grenade Launcher, Flamethrower and Kinetic Strike Module have armory entries and are MEC Trooper options, but the MEC WEAPONS cost list prices only Minigun, Railgun and Particle Cannon. A MEC Trooper's second weapon has no versus cost.",
+      "evidence": [
+        {
+          "text": "Choice of Kinetic Strike Module, Flamethrower, Grenade Launcher",
+          "page": 97
+        },
+        {
+          "text": "Weapon 2: Kinetic Strike Module, Flamethrower, or Grenade Launcher.",
+          "page": 36
+        },
+        {
+          "text": "MEC WEAPONS: Minigun +5 points, Railgun +8 points, Particle Cannon +12 points",
+          "page": 205
+        }
+      ],
+      "status": "settled",
+      "ruling": "No versus cost, so not available in versus. In the campaign these are manufactured (pp186-187); in versus items are bought with points (p204).",
+      "settledBy": "Book re-read, see notes/RULINGS.md"
+    },
+    {
+      "id": "gear-no-versus-cost",
+      "question": "Arc Thrower, Mimic Beacon and Reaper Rounds are in the Gear chapter but the GEAR cost list prices only Combat Stims, Medikit, Mind Shield, Nano Fiber Vest and SCOPE.",
+      "evidence": [
+        {
+          "text": "ARC THROWER",
+          "page": 232
+        },
+        {
+          "text": "MIMIC BEACON",
+          "page": 233
+        },
+        {
+          "text": "REAPER ROUNDS",
+          "page": 233
+        },
+        {
+          "text": "GEAR: Combat Stims +1 point, Medikit +1 point, Mind Shield +1 point, Nano Fiber Vest +2 points, SCOPE +3 points",
+          "page": 205
+        }
+      ],
+      "status": "settled",
+      "ruling": "No versus cost, so not available in versus. In the campaign these are manufactured (pp186-187); in versus items are bought with points (p204).",
+      "settledBy": "Book re-read, see notes/RULINGS.md"
+    },
+    {
+      "id": "minigun-standard-issue-but-costed",
+      "question": "The Minigun is Standard-issue for MEC Troopers and starred on the class list, yet it costs +5 points in versus. The book does not say whether the MEC Trooper upgrade (+10 points) includes it.",
+      "evidence": [
+        {
+          "text": "Standard-issue for MEC Troopers",
+          "page": 228
+        },
+        {
+          "text": "Choice of Minigun*, Railgun, Particle Cannon",
+          "page": 97
+        },
+        {
+          "text": "Minigun +5 points",
+          "page": 205
+        },
+        {
+          "text": "MEC Trooper +10 points",
+          "page": 205
+        }
+      ],
+      "status": "settled",
+      "ruling": "Standard-issue is not free in versus; the Minigun costs +5 (p205).",
+      "settledBy": "Book re-read, see notes/RULINGS.md"
+    },
+    {
+      "id": "grenade-launcher-loads",
+      "question": "The Grenade Launcher is loaded with up to 3 grenades of any type. Versus mode does not say whether those grenades are paid for at their grenade cost, or whether they count against the 1 grenade or Gear item allowance.",
+      "evidence": [
+        {
+          "text": "Can be loaded with up to 3 grenades of any type. If using grenades that require manufacturing, you must manufacture each “use” of a grenade type individually.",
+          "page": 228
+        }
+      ],
+      "status": "settled",
+      "ruling": "No versus cost, so not available in versus. In the campaign these are manufactured (pp186-187); in versus items are bought with points (p204).",
+      "settledBy": "Book re-read, see notes/RULINGS.md"
+    },
+    {
+      "id": "shiv-plasma-cannon-ange",
+      "question": "The SHIV Plasma Cannon stat line is printed with the label “ange:” (the R is missing). Transcribed as printed; read as Range.",
+      "evidence": [
+        {
+          "text": "ange: 24”          Firepower: 1 attack          Armor Test: 1-5",
+          "page": 235
+        }
+      ]
+    },
+    {
+      "id": "hover-shiv-damage-capacity",
+      "question": "SHIVs on the Battlefield says SHIVs have a Damage Capacity of 3, but the Hover SHIV profile says Damage Capacity 4. Profile value transcribed; which wins is not stated.",
+      "evidence": [
+        {
+          "text": "SHIVs are heavy units and have a **Damage Capacity** of **3**.",
+          "page": 235
+        },
+        {
+          "text": "Hover SHIV ... **Damage Capacity:** 4",
+          "page": 237
+        },
+        {
+          "text": "It functions exactly as the regular SHIV but has an upgraded profile and moves by hovering.",
+          "page": 237
+        }
+      ],
+      "status": "settled",
+      "ruling": "Hover SHIV Damage Capacity is 4.",
+      "settledBy": "Jet, 2026-12-17"
+    },
+    {
+      "id": "explosive-hit-mod-double",
+      "question": "The Weapons Reference gives Rocket Launcher and Blaster Launcher a Hit Mod. of +2, and the Explosives rule gives +2 to all Explosive attacks. The book does not say outright whether these are the same +2 or stack.",
+      "evidence": [
+        {
+          "text": "Rocket Launcher 24” Explosive 1-5 +2 — —",
+          "page": 54
+        },
+        {
+          "text": "A **+2 hit** modifier applies to all Explosive attacks.",
+          "page": 58
+        },
+        {
+          "text": "Explosive: **+2 to hit** (see page 58).",
+          "page": 223
+        }
+      ]
+    },
+    {
+      "id": "support-grenade-and-gear",
+      "question": "Three passages state Support's extra item differently: Gear says Support may carry grenades and Gear; the class list says a Smoke Grenade or Medikit in addition to one item; the Smoke Grenade entry says Support can carry a Smoke Grenade plus one other grenade or Gear item.",
+      "evidence": [
+        {
+          "text": "A soldier carrying grenades cannot also be given Gear except for Support Class operatives.",
+          "page": 232
+        },
+        {
+          "text": "1 grenade or Gear item; May carry a Smoke Grenade or Medikit in addition to one item of choice.",
+          "page": 96
+        },
+        {
+          "text": "**Special Ability:** Support Class can carry either a Smoke Grenade or Medikit in addition to one item of choice.",
+          "page": 32
+        },
+        {
+          "text": "Support Operatives can choose to carry a Smoke Grenade plus one other grenade or Gear item. Other Classes choosing a Smoke Grenade cannot select any other grenades or Gear.",
+          "page": 223
+        }
+      ]
+    },
+    {
+      "id": "heavy-launcher-and-pistol",
+      "question": "The Heavy class page and the Lock and Load list word the Heavy's launcher differently, and only the class page says the Heavy has no pistol.",
+      "evidence": [
+        {
+          "text": "Launcher: A single shot with a Rocket Launcher* or Blaster Launcher.",
+          "page": 35
+        },
+        {
+          "text": "Pistol: None.",
+          "page": 35
+        },
+        {
+          "text": "Choice of Rocket Launcher*, Blaster Launcher",
+          "page": 97
+        }
+      ]
+    },
+    {
+      "id": "mec-minigun-asterisk",
+      "question": "The Lock and Load list stars the Minigun (Standard-issue) while also printing it in italics (must be manufactured); the MEC Trooper class page prints it in italics with no star.",
+      "evidence": [
+        {
+          "text": "Choice of Minigun*, Railgun, Particle Cannon (all italic, with *)",
+          "page": 97
+        },
+        {
+          "text": "Weapon 1: Minigun, Railgun, or Particle Cannon; plus (italic, no *)",
+          "page": 36
+        }
+      ],
+      "status": "settled",
+      "ruling": "Standard-issue is not free in versus; the Minigun costs +5 (p205).",
+      "settledBy": "Book re-read, see notes/RULINGS.md"
+    },
+    {
+      "id": "shiv-armor-gear",
+      "question": "The book does not say whether a SHIV can be given armor or Gear, or pay for them in versus; the SHIV cost table only offers the weapon upgrades.",
+      "evidence": [
+        {
+          "text": "**Costs includes Minigun. Upgrade to Laser Cannon for +5 points or Plasma Cannon for +10 points.",
+          "page": 205
+        }
+      ],
+      "status": "settled",
+      "ruling": "SHIVs cannot take armor or Gear.",
+      "settledBy": "Jet, 2026-12-17"
+    },
+    {
+      "id": "shiv-slot-versus",
+      "question": "The SHIV slot rule is written for the campaign squad (five XCOM Operatives plus one SHIV). Versus mode on page 204 does not restate it; whether a versus list is limited to one SHIV and five operatives is not stated there.",
+      "evidence": [
+        {
+          "text": "When deploying into battle, a SHIV takes up one slot, limiting you to five XCOM Operatives. You cannot bring more than one SHIV into battle with you.",
+          "page": 234
+        },
+        {
+          "text": "You can have only a single SHIV of each type (Regular, Alloy, and Hover) on your roster at any given time",
+          "page": 234
+        }
+      ]
+    },
+    {
+      "id": "weapons-reference-names",
+      "question": "The Weapons Reference table names differ from the armory names: Heavy Plasma (armory HEAVY PLASMA GUN), MEC Minigun (MINIGUN), MEC Railgun (RAILGUN), MEC Particle Cannon (PARTICLE CANNON), MEC Flamethrower (FLAMETHROWER). Matched by name; recorded in weaponsReference.weapon.",
+      "evidence": [
+        {
+          "text": "Heavy Plasma 24” 2 1-5 +1 +1 —",
+          "page": 54
+        },
+        {
+          "text": "HEAVY PLASMA GUN",
+          "page": 227
+        }
+      ]
+    },
+    {
+      "id": "weapons-reference-missing-items",
+      "question": "The Weapons Reference table has no rows for any grenade, the Grenade Launcher, the Kinetic Strike Module or the SHIV weapons, so those have no Hit Mod., Toughn. Mod. or Crit. column values. Their armory bullets are the only source.",
+      "evidence": [
+        {
+          "text": "WEAPONS REFERENCE and WEAPONS REFERENCE [CONT’D...]",
+          "page": 54
+        },
+        {
+          "text": "WEAPONS REFERENCE [CONT’D...]",
+          "page": 55
+        }
+      ]
+    },
+    {
+      "id": "particle-cannon-firepower-wording",
+      "question": "Particle Cannon firepower is printed “1” in the armory, where every other single-shot weapon reads “1 attack”. Transcribed as printed.",
+      "evidence": [
+        {
+          "text": "Range: 24”          Firepower: 1          Armor Test: 1-5",
+          "page": 228
+        }
+      ]
+    },
+    {
+      "id": "flamethrower-ksm-firepower",
+      "question": "Flamethrower and Kinetic Strike Module stat lines have no Firepower entry. The table gives the MEC Flamethrower FIREP. as “—”; the Kinetic Strike Module has no table row.",
+      "evidence": [
+        {
+          "text": "Range: See below          Armor Test: 1-4",
+          "page": 229
+        },
+        {
+          "text": "Range: 2” (Close Combat)          Armor Test: 1-6",
+          "page": 229
+        }
+      ]
+    },
+    {
+      "id": "armory-page-ref",
+      "question": "The Weapons Reference Table Key points to the Armory section on page 220; page 220 is the Section 8 title page and THE ARMORY starts on page 221.",
+      "evidence": [
+        {
+          "text": "See the weapon descriptions in the Armory section (page 220) for more.",
+          "page": 55
+        }
+      ]
+    },
+    {
+      "id": "arc-thrower-page-ref",
+      "question": "The Arc Thrower cites page 232 for Research Point rewards, but page 232 is the Gear page itself.",
+      "evidence": [
+        {
+          "text": "For Research Point reward purposes (see page 232)",
+          "page": 232
+        }
+      ]
+    },
+    {
+      "id": "grenade-classes",
+      "question": "Grenade usableBy is taken from each Standard Class line “1 grenade or Gear item”. The MEC Trooper list has no grenade line and says it may not carry any Gear items; it does not say outright whether a MEC Trooper may carry a hand grenade.",
+      "evidence": [
+        {
+          "text": "May not carry any Gear items",
+          "page": 97
+        }
+      ]
+    }
+  ]
+}

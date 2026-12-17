@@ -1,0 +1,11 @@
+{
+  "recipe": "astryx-oklch-v2",
+  "families": [
+    {"id": "teal", "name": "XCOM Teal", "seed": "#67B7C0", "anchors": [{"mode": "light", "stop": 70, "color": "#67B7C0", "policy": "flexible"}]},
+    {"id": "red", "name": "Alert Red", "seed": "#E5252A"},
+    {"id": "green", "name": "Advice Green", "seed": "#45AD53"},
+    {"id": "purple", "name": "Psi Purple", "seed": "#A09CCD"},
+    {"id": "yellow", "name": "Essential Yellow", "seed": "#F9B125"},
+    {"id": "navy", "name": "Navy", "seed": "#304167"}
+  ]
+}

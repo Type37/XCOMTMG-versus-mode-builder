@@ -1,0 +1,17 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vite
+npm-debug.log*
+
+# Editor and agent tooling state: kept on disk, never pushed.
+.claude/
+AGENTS.md
+GEMINI.md
+
+# Rulebook PDFs and other reference files stay on disk only.
+*.pdf
+*.docx
+*.zip

@@ -1,0 +1,30 @@
+{
+  "name": "xcom-versus",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "An unofficial versus mode list builder for XCOM: The Miniatures Game (Modiphius).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test \"src/rules/*.test.js\"",
+    "theme": "astryx theme build src/theme/theme.js --out src/theme/built/xcom.css --icons-specifier ../icons.js && astryx theme build src/theme/sheet.js --out src/theme/built/xcom-sheet.css --icons-specifier ../icons.js"
+  },
+  "astryx": {
+    "theme": "@astryxdesign/theme-neutral"
+  },
+  "dependencies": {
+    "@astryxdesign/cli": "^0.7.27",
+    "@astryxdesign/core": "^0.7.27",
+    "@astryxdesign/theme-neutral": "^0.7.27",
+    "@fontsource/pt-sans": "^5.3.1",
+    "@fontsource/pt-sans-narrow": "^5.3.1",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}

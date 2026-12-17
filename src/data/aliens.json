@@ -1,0 +1,1734 @@
+{
+  "source": {
+    "book": "XCOM The Miniatures Game Core Rules Digital_v021m.pdf",
+    "pageNumbering": "printed page numbers (PDF page minus 1)",
+    "section": "SECTION 9: THE ENEMY",
+    "pages": "238-257",
+    "markup": "**bold**, *italic*, paragraphs split by blank lines, bullet lists with '- '"
+  },
+  "statOrder": [
+    "speed",
+    "combat",
+    "toughness",
+    "morale",
+    "will",
+    "armor"
+  ],
+  "sectionIntro": {
+    "text": "**EACH ALIEN HAS A PROFILE, SIMILAR TO XCOM OPERATIVES.** This does not include an Initiative score (they activate in the Enemy Phase) but does include an Armor rating as Aliens have their armor built into their bodies, rather than deriving it from a suit of protective gear.\n\nEach entry also lists any special abilities, unique rules, and the armaments a particular Alien carries into battle. Some Aliens are armed with built-in weapons which are treated as similar to a regular weapon in combat. Any modifications to the normal weapon profile will be listed in the rules for the Alien type. Note: Whether built-in or hand-held, Alien weapons are not usable by XCOM operatives, becoming inoperable when the Alien is killed.",
+    "page": 239
+  },
+  "profiles": [
+    {
+      "id": "sectoid",
+      "name": "Sectoid",
+      "page": 239,
+      "flavor": "*The rank and file of the enemy forces, the Sectoid is the foot trooper of the invasion.*",
+      "stats": {
+        "speed": "5”",
+        "combat": 4,
+        "toughness": 3,
+        "morale": 5,
+        "will": 3,
+        "armor": 0
+      },
+      "weaponsCarried": [
+        "Plasma Pistol"
+      ],
+      "movementType": null,
+      "damagePoints": null,
+      "rules": [
+        {
+          "name": "Weapons",
+          "text": "Sectoids are armed with Plasma Pistols.",
+          "page": 239
+        },
+        {
+          "name": "Alien Ability—Mind Merge",
+          "text": "Sectoids will only check for this ability if there are other Sectoids or Mechtoids **within 8”** when the unit activates. If activated, the closest Sectoid or Mechtoid is targeted. The targeted Sectoid unit adds **+1** to **Speed**, **Combat Skill**, **Toughness**, and **Morale** until after it has activated next, at which point the profile returns to normal. Place a **“+1” Inspiration token** next to the target Sectoid for the duration of the effect. If the Sectoid that initiated the Mind Merge is killed, the boosted Sectoid is *Wounded*. If a Sectoid targets a Mechtoid with Mind Merge, the Mechtoid receives only a **+1 Toughness** bonus. If the transmitting unit is killed, the Mechtoid **loses 1 Damage Point**.",
+          "page": 239
+        }
+      ],
+      "weaponProfilesOnPage": [
+        {
+          "name": "PLASMA PISTOL",
+          "range": "15”",
+          "firepower": "1 attack",
+          "armorTest": "1-5",
+          "notes": [
+            "Note: Unlike other plasma weapons or pistols, the Plasma Pistol does not modify the Toughness roll."
+          ],
+          "page": 239
+        }
+      ]
+    },
+    {
+      "id": "sectoid-commander",
+      "name": "Sectoid Commander",
+      "page": 240,
+      "flavor": "*An improved Sectoid with powerful psionic abilities and superior equipment.*",
+      "stats": {
+        "speed": "5”",
+        "combat": 5,
+        "toughness": 4,
+        "morale": 6,
+        "will": 6,
+        "armor": 0
+      },
+      "weaponsCarried": [
+        "Plasma Pistol",
+        "Alien Grenade"
+      ],
+      "movementType": null,
+      "damagePoints": null,
+      "psionic": true,
+      "rules": [
+        {
+          "name": "Weapons",
+          "text": "Each Sectoid Commander is armed with a **Plasma Pistol**, and a **single Alien Grenade**. If the Sectoid Commander activates within grenade range of any targets, the grenade is thrown instead of firing on a **D10** roll of **1-5**.",
+          "page": 240
+        },
+        {
+          "name": "Movement",
+          "text": "The Sectoid Commander will not move closer to XCOM forces than any Alien troops or Blips currently on the table. If there are forces or Blips further away, the commander will remain in place or move to Cover but will not advance.",
+          "page": 240
+        },
+        {
+          "name": "Actions",
+          "text": "The Commander will use their psionic attack as well as perform a normal action each time they activate. Psionics are used first.",
+          "page": 240
+        },
+        {
+          "name": "Alien Ability—Psionic",
+          "text": "Sectoid Commanders follow the rules for psionic Alien Units (see page 67).",
+          "page": 240
+        }
+      ],
+      "weaponProfilesOnPage": [
+        {
+          "name": "PLASMA PISTOL",
+          "range": "15”",
+          "firepower": "1 attack",
+          "armorTest": "1-5",
+          "notes": [
+            "Note: The Plasma Pistol has no modifier to the Toughness roll, unlike other plasma weapons or pistols."
+          ],
+          "page": 240
+        },
+        {
+          "name": "ALIEN GRENADE",
+          "range": "8” (blast area 3”)",
+          "firepower": "Grenade",
+          "armorTest": "1-5",
+          "notes": [
+            "*Single-use*.",
+            "*Explosive*: **+2 to hit** (see page 58).\nUses the Hand Grenade rules (page 60).",
+            "**+1** to overcome **Toughness**."
+          ],
+          "page": 240
+        }
+      ]
+    },
+    {
+      "id": "mechtoid",
+      "name": "Mechtoid",
+      "page": 241,
+      "flavor": "*A mechanical-biological powersuit worn by a particularly angry Sectoid.*\n*A heavy assault unit that can provide terrifying firepower in a heated engagement.*",
+      "stats": {
+        "speed": "6”",
+        "combat": 6,
+        "toughness": 6,
+        "morale": 8,
+        "will": 6,
+        "armor": 3
+      },
+      "weaponsCarried": [
+        "Mechtoid Cannon"
+      ],
+      "movementType": null,
+      "damagePoints": 3,
+      "rules": [
+        {
+          "name": "Weapons",
+          "text": "The Mechtoid has a built-in cannon which has **2 shots per action**. Both shots are usually aimed at the same target figure, but if two targets are within 2” of each other, one shot will be fired at each.",
+          "page": 241
+        },
+        {
+          "name": "Heavy Combat Unit",
+          "text": "Mechtoids do not receive Wounds or Kills in the normal fashion. Instead, they have **3 Damage Points**: A “Kill” reduces the Damage Points by 2, a Wound by 1. When the Mechtoid is reduced to **0 Damage Points**, it is **destroyed**.",
+          "page": 241
+        },
+        {
+          "name": "Drone Repair",
+          "text": "Drones can restore Armor Points but not Damage Points to a Mechtoid.",
+          "page": 241
+        },
+        {
+          "name": "Partially Mechanical",
+          "text": "Mechtoids are not affected by gas, poison attacks, or hazards. However, unlike other Mechanical units, they can be targeted by psionic abilities.",
+          "page": 241
+        }
+      ],
+      "weaponProfilesOnPage": [
+        {
+          "name": "MECHTOID CANNON",
+          "range": "24”",
+          "firepower": "2 attacks",
+          "armorTest": "1-5",
+          "notes": [
+            "**Critical Hit:** On a **natural 1** to hit, resolve **2 hits** against the target.",
+            "**+1** to overcome **Toughness**."
+          ],
+          "page": 241
+        }
+      ]
+    },
+    {
+      "id": "outsider",
+      "name": "Outsider",
+      "page": 242,
+      "flavor": "*A strange creature of energy, usually associated with UFO crash sites.*",
+      "stats": {
+        "speed": "5”",
+        "combat": 7,
+        "toughness": 4,
+        "morale": 10,
+        "will": 6,
+        "armor": 1
+      },
+      "weaponsCarried": [
+        "Light Plasma Rifle"
+      ],
+      "movementType": null,
+      "damagePoints": null,
+      "rules": [
+        {
+          "name": "Weapons",
+          "text": "The Outsider is armed with a **Light Plasma Rifle**.",
+          "page": 242
+        },
+        {
+          "name": "Morale",
+          "text": "Their Morale of 10 makes them immune to *Panic*.",
+          "page": 242
+        }
+      ],
+      "weaponProfilesOnPage": [
+        {
+          "name": "LIGHT PLASMA RIFLE",
+          "range": "18”",
+          "firepower": "1 attack",
+          "armorTest": "1-5",
+          "notes": [
+            "**+1 bonus to hit** when the user does not move.",
+            "**Critical Hit:** On a **natural 1** to hit, resolve **2 hits** against the target.",
+            "**+1** to overcome **Toughness**."
+          ],
+          "page": 242
+        }
+      ]
+    },
+    {
+      "id": "thin-man",
+      "name": "Thin Man",
+      "page": 243,
+      "flavor": "*Ostensibly an infiltration unit for carrying out covert operations.*\n*They resemble a tall humanoid in a black suit and move with considerable agility.*",
+      "stats": {
+        "speed": "6”",
+        "combat": 5,
+        "toughness": 3,
+        "morale": 5,
+        "will": 4,
+        "armor": 0
+      },
+      "weaponsCarried": [
+        "Light Plasma Rifle"
+      ],
+      "movementType": null,
+      "damagePoints": null,
+      "rules": [
+        {
+          "name": "Weapons",
+          "text": "Thin Men are armed with **Light Plasma Rifles**.",
+          "page": 243
+        },
+        {
+          "name": "Activation",
+          "text": "A Thin Man that activates while being unable to see any XCOM troopers will look for a position of higher ground within 8” where they would have a shot at an XCOM trooper. The Thin Man jumps to this location and enters Overwatch, foregoing all other actions and priorities.",
+          "page": 243
+        },
+        {
+          "name": "Alien Ability—Poison Spit",
+          "text": "Thin Men will activate this ability if within 8” and Line of Sight of an enemy when the Thin Man activates. If the ability is used, the closest target and every XCOM trooper within 2” is automatically *Poisoned*. No hit roll is required. When the poisoned unit activates next, it can Move *or* take an action but cannot do both.\n\nWhen a Thin Man dies, a cloud of poison spews out of their body. Any XCOM Operative within 3” of the killed Thin Man is *Poisoned* in the same manner as explained above. This has no effect on Aliens. After poisoning the operatives in the area, the cloud dissipates immediately.\n\nThe effect lasts only for one activation, and multiple simultaneous poisonings do not have any additional effect. Aliens are never affected by the poison.",
+          "page": 243
+        }
+      ],
+      "weaponProfilesOnPage": [
+        {
+          "name": "LIGHT PLASMA RIFLE",
+          "range": "18”",
+          "firepower": "1 attack",
+          "armorTest": "1-5",
+          "notes": [
+            "**+1 bonus to hit** when the user does not move.",
+            "**Critical Hit:** On a **natural 1** to hit, resolve **2 hits** against the target.",
+            "**+1** to overcome **Toughness**."
+          ],
+          "page": 243
+        }
+      ]
+    },
+    {
+      "id": "floater",
+      "name": "Floater",
+      "page": 244,
+      "flavor": "*A tough combat unit employed by the Aliens in a frontline role.*",
+      "stats": {
+        "speed": "8”",
+        "combat": 5,
+        "toughness": 5,
+        "morale": 7,
+        "will": 5,
+        "armor": 0
+      },
+      "weaponsCarried": [
+        "Light Plasma Rifle"
+      ],
+      "movementType": "Fly",
+      "damagePoints": null,
+      "rules": [
+        {
+          "name": "Weapons",
+          "text": "Floaters are armed with **Light Plasma Rifles**.",
+          "page": 244
+        },
+        {
+          "name": "Movement (Fly)",
+          "text": "Floaters are considered flying units for combat and movement purposes (page 113).",
+          "page": 244
+        }
+      ],
+      "weaponProfilesOnPage": [
+        {
+          "name": "LIGHT PLASMA RIFLE",
+          "range": "18”",
+          "firepower": "1 attack",
+          "armorTest": "1-5",
+          "notes": [
+            "**+1 bonus to hit** when the user does not move.",
+            "**Critical Hit:** On a **natural 1** to hit, resolve **2 hits** against the target.",
+            "**+1** to overcome **Toughness**."
+          ],
+          "page": 244
+        }
+      ]
+    },
+    {
+      "id": "heavy-floater",
+      "name": "Heavy Floater",
+      "page": 245,
+      "flavor": "*The heavy version of the Floater has additional protection built in*\n*and carries heavier weaponry.*",
+      "stats": {
+        "speed": "6”",
+        "combat": 5,
+        "toughness": 5,
+        "morale": 8,
+        "will": 5,
+        "armor": 1
+      },
+      "weaponsCarried": [
+        "Plasma Rifle",
+        "Alien Grenade"
+      ],
+      "movementType": "Fly",
+      "damagePoints": null,
+      "rules": [
+        {
+          "name": "Weapons",
+          "text": "Each Heavy Floater is armed with a **Plasma Rifle** and a single **Alien Grenade**. If they activate within grenade range of any targets, the grenade is thrown instead of firing on a **D10** roll of **1-4**. Only one Heavy Floater will throw a grenade per battle round. Once a grenade has been thrown, no more checks are made this round.",
+          "page": 245
+        },
+        {
+          "name": "Movement (Fly)",
+          "text": "Heavy Floaters are considered flying units for combat and movement purposes (page 113).",
+          "page": 245
+        }
+      ],
+      "weaponProfilesOnPage": [
+        {
+          "name": "PLASMA RIFLE",
+          "range": "24”",
+          "firepower": "1 attack",
+          "armorTest": "1-5",
+          "notes": [
+            "**Critical Hit:** On a **natural 1** to hit, resolve **2 hits** against the target.",
+            "**+1** to overcome **Toughness**."
+          ],
+          "page": 245
+        },
+        {
+          "name": "ALIEN GRENADE",
+          "range": "8” (blast area 3”)",
+          "firepower": "Grenade",
+          "armorTest": "1-5",
+          "notes": [
+            "*Single-use*.",
+            "*Explosive*: **+2 to hit** (see page 58). Uses the Hand Grenade rules (page 60).",
+            "**+1** to overcome **Toughness**."
+          ],
+          "page": 245
+        }
+      ]
+    },
+    {
+      "id": "cyberdisc",
+      "name": "Cyberdisc",
+      "page": 246,
+      "flavor": "*A supreme weapons platform, this cybernetic design is a major threat*\n*to XCOM troops.*",
+      "stats": {
+        "speed": "4”",
+        "combat": 6,
+        "toughness": 6,
+        "morale": 10,
+        "will": 6,
+        "armor": 7
+      },
+      "weaponsCarried": [
+        "Cyberdisc Cannon"
+      ],
+      "movementType": "Hover",
+      "damagePoints": 3,
+      "rules": [
+        {
+          "name": "Weapons",
+          "text": "The Cyberdisc is armed with a cannon that has unlimited range.",
+          "page": 246
+        },
+        {
+          "name": "Movement (Hover)",
+          "text": "Cyberdiscs move by hovering.",
+          "page": 246
+        },
+        {
+          "name": "Morale",
+          "text": "Note that since Cyberdiscs have a Morale of 10, they pass all Morale tests automatically.",
+          "page": 246
+        },
+        {
+          "name": "Will",
+          "text": "Cyberdiscs are immune to psionic attack. A Will score has been assigned for use in special scenarios.",
+          "page": 246
+        },
+        {
+          "name": "Heavy Combat Unit",
+          "text": "Cyberdiscs do not receive Wounds or Kills in the normal fashion. Instead, they have **3 Damage Points**: A “Kill” reduces the Damage Points by 2, a Wound by 1. When the Cyberdisk is reduced to **0 Damage Points**, it is **destroyed**.",
+          "page": 246
+        },
+        {
+          "name": "Drone Repair",
+          "text": "Drones can restore Armor Points but not Damage Points to a Cyberdisc.",
+          "page": 246
+        },
+        {
+          "name": "Mechanical",
+          "text": "Cyberdiscs cannot be targeted by psionic abilities and are not affected by gas, poison attacks, or hazards.",
+          "page": 246
+        }
+      ],
+      "weaponProfilesOnPage": [
+        {
+          "name": "CYBERDISC CANNON",
+          "range": "Unlimited",
+          "firepower": "1 attack",
+          "armorTest": "1-5",
+          "notes": [
+            "**Critical Hit:** On a **natural 1** to hit, resolve **2 hits** against the target.",
+            "**+1** to overcome **Toughness**."
+          ],
+          "page": 246
+        }
+      ]
+    },
+    {
+      "id": "drone",
+      "name": "Drone",
+      "page": 247,
+      "flavor": "*A small support unit deployed to provide assistance and*\n*keep heavy weapons platforms in the fight.*",
+      "stats": {
+        "speed": "5”",
+        "combat": 4,
+        "toughness": 4,
+        "morale": 10,
+        "will": 4,
+        "armor": 0
+      },
+      "weaponsCarried": [
+        "Drone Plasma Weapon"
+      ],
+      "movementType": "Hover",
+      "damagePoints": null,
+      "rules": [
+        {
+          "name": "Weapons",
+          "text": "Drones can fire **up to 4”** with a plasma weapon. No damage bonus is applied to the Toughness test.",
+          "page": 247
+        },
+        {
+          "name": "Morale",
+          "text": "Note that since Drones have a Morale of 10, they pass all Morale tests automatically.",
+          "page": 247
+        },
+        {
+          "name": "Will",
+          "text": "Drones are immune to psionic attack. A Will score has been assigned for use in special scenarios.",
+          "page": 247
+        },
+        {
+          "name": "Movement (Hover)",
+          "text": "Drones will always move to remain **within 4”** of a Sectopod or Cyberdisc. Drones move by Hovering.",
+          "page": 247
+        },
+        {
+          "name": "Wounds",
+          "text": "Drones ignore Wounds.",
+          "page": 247
+        },
+        {
+          "name": "Mechanical",
+          "text": "Drones cannot be targeted by certain psionic abilities and are not affected by gas, poison attacks, or hazards.",
+          "page": 247
+        },
+        {
+          "name": "Alien Ability—Repair",
+          "text": "This ability can only be activated if the Drone is **within 6”** *and* Line of Sight of a Sectopod, Cyberdisc, or Mechtoid that has lost Armor points. If activated, the drone remains in place and restores 1 point of lost Armor to a target Sectopod, Cyberdisc, or Mechtoid. The Drone does not shoot when using the Repair ability.",
+          "page": 247
+        }
+      ],
+      "weaponProfilesOnPage": [
+        {
+          "name": "DRONE PLASMA WEAPON",
+          "range": "4”",
+          "firepower": "1 attack",
+          "armorTest": "1-5",
+          "notes": [],
+          "page": 247
+        }
+      ]
+    },
+    {
+      "id": "muton",
+      "name": "Muton",
+      "page": 248,
+      "flavor": "*The elite of the Alien invasion forces, Mutons are powerful, well-trained,*\n*and genetically superior to humans in many regards.*",
+      "stats": {
+        "speed": "5”",
+        "combat": 5,
+        "toughness": 6,
+        "morale": 6,
+        "will": 5,
+        "armor": 2
+      },
+      "weaponsCarried": [
+        "Light Plasma Rifle (Plasma Rifle from Month 5 of the campaign onwards)",
+        "Alien Grenade"
+      ],
+      "movementType": null,
+      "damagePoints": null,
+      "rules": [
+        {
+          "name": "Weapons",
+          "text": "Mutons are initially armed with **Light Plasma Rifles**; from Month 5 of the campaign onwards, Mutons are armed with **Plasma Rifles**. Each Muton also carries a **single Alien Grenade**. If it activates in grenade range, it will throw the grenade on a **D10** roll of **1-3**, or **1-4** if there are two or more targets in the potential blast area. Only one Muton (or Muton Elite) will throw a grenade per battle round. Once a grenade has been thrown, make no more checks that round.",
+          "page": 248
+        }
+      ],
+      "weaponProfilesOnPage": [
+        {
+          "name": "LIGHT PLASMA RIFLE / PLASMA RIFLE",
+          "range": "18” / 24”",
+          "firepower": "1 attack",
+          "armorTest": "1-5",
+          "notes": [
+            "**+1 to hit** when the user does not move (Light Plasma Rifle only).",
+            "**Critical Hit:** On a **natural 1** to hit, resolve **2 hits** against the target.",
+            "**+1** to overcome **Toughness**."
+          ],
+          "page": 248
+        },
+        {
+          "name": "ALIEN GRENADE",
+          "range": "8” (blast area 3”)",
+          "firepower": "Grenade",
+          "armorTest": "1-5",
+          "notes": [
+            "*Single-use*.",
+            "*Explosive*: **+2 to hit** (see page 58). Uses the Hand Grenade rules (page 60).",
+            "**+1** to overcome **Toughness**."
+          ],
+          "page": 248
+        }
+      ]
+    },
+    {
+      "id": "muton-elite",
+      "name": "Muton Elite",
+      "page": 249,
+      "flavor": "*Similar in appearance to a standard Muton, the Elite has a higher intellectual*\n*capacity than other variants and serves a more defined role in the invasion.*",
+      "stats": {
+        "speed": "5”",
+        "combat": 5,
+        "toughness": 6,
+        "morale": 6,
+        "will": 5,
+        "armor": 3
+      },
+      "weaponsCarried": [
+        "Heavy Plasma Gun",
+        "Alien Grenade"
+      ],
+      "movementType": null,
+      "damagePoints": null,
+      "rules": [
+        {
+          "name": "Weapons",
+          "text": "Muton Elites use a **Heavy Plasma Gun** (below) and carry a **single Alien Grenade** (see the Muton entry above for Muton granade activation rules).",
+          "page": 249
+        }
+      ],
+      "weaponProfilesOnPage": [
+        {
+          "name": "HEAVY PLASMA GUN",
+          "range": "24”",
+          "firepower": "2 attacks",
+          "armorTest": "1-5",
+          "notes": [
+            "**+1 to hit**.",
+            "**+1** to overcome **Toughness**.",
+            "Heavy Plasma Guns must direct both shots against the same target figure."
+          ],
+          "page": 249
+        }
+      ]
+    },
+    {
+      "id": "muton-berserker",
+      "name": "Muton Berserker",
+      "page": 249,
+      "flavor": "*A particularly powerful Muton, operating in a state of near-perpetual rage.*",
+      "stats": {
+        "speed": "5”",
+        "combat": 8,
+        "toughness": 6,
+        "morale": 8,
+        "will": 6,
+        "armor": 3
+      },
+      "weaponsCarried": [],
+      "closeCombatOnly": true,
+      "movementType": null,
+      "damagePoints": null,
+      "rules": [
+        {
+          "name": "Melee Unit",
+          "text": "When a Berserker is activated, if outflanked, it will move to try to engage the outflanking unit if able to reach the position in a single activation. If not, it will continue operating as per normal enemy instructions.",
+          "page": 249
+        },
+        {
+          "name": "Weapons",
+          "text": "Berserkers attack only by making close combat strikes. If a berserker is **more than 5”** from a target when it activates, check if it **Charges**: This occurs if an enemy is **visible**, **within 10”**, and can be reached by moving in a **straight line**. If so, Move the Berserker into contact and make **two close combat strikes**. This is automatic and is not counted as an Alien Ability.",
+          "page": 249
+        },
+        {
+          "name": "Movement",
+          "text": "When charging, the Berserker breaks through minor obstacles such as fences, hedgerows, doors and barricades between it and the target. This does not reduce the movement range.",
+          "page": 249
+        }
+      ],
+      "weaponProfilesOnPage": []
+    },
+    {
+      "id": "chryssalid",
+      "name": "Chryssalid",
+      "page": 250,
+      "flavor": "*One of the most horrifying Alien creatures,*\n*the Chryssalid is a terror weapon without peer.*",
+      "stats": {
+        "speed": "6”",
+        "combat": 8,
+        "toughness": 6,
+        "morale": 8,
+        "will": 8,
+        "armor": 1
+      },
+      "weaponsCarried": [],
+      "closeCombatOnly": true,
+      "movementType": null,
+      "damagePoints": null,
+      "rules": [
+        {
+          "name": "Melee Unit",
+          "text": "When a Chryssalid is activated, if outflanked, it will move to try to engage the outflanking unit if able to reach the position in a single activation. If not, it will continue operating as per normal enemy instructions.",
+          "page": 250
+        },
+        {
+          "name": "Weapons",
+          "text": "Chryssalids attack only by using **close combat**.",
+          "page": 250
+        },
+        {
+          "name": "Movement",
+          "text": "Chryssalids do not suffer terrain penalties while moving.",
+          "page": 250
+        },
+        {
+          "name": "Zombie-spawning",
+          "text": "A Civilian killed by a Chryssalid is replaced with a Zombie immediately (see next page). The new Zombie *does not* activate in the same battle round when it was placed.",
+          "page": 250
+        }
+      ],
+      "weaponProfilesOnPage": []
+    },
+    {
+      "id": "zombie",
+      "name": "Zombie",
+      "page": 251,
+      "flavor": "*The result of Chryssalid infection, this horror shambles towards its targets before*\n*eventually morphing into a fully-fledged Chryssalid.*",
+      "stats": {
+        "speed": "4”",
+        "combat": 5,
+        "toughness": 4,
+        "morale": 10,
+        "will": 5,
+        "armor": 0
+      },
+      "weaponsCarried": [],
+      "closeCombatOnly": true,
+      "movementType": null,
+      "damagePoints": null,
+      "rules": [
+        {
+          "name": "Melee Unit",
+          "text": "When a Zombie is activated, if outflanked, it will move to try to engage the outflanking unit if able to reach the position in a single activation. If not, it will continue operating as per normal enemy instructions.",
+          "page": 251
+        },
+        {
+          "name": "Weapons",
+          "text": "Zombies only make **close combat** attacks. When resolving their close combat damage, they strike as XCOM Operatives, not Aliens.",
+          "page": 251
+        },
+        {
+          "name": "Morale",
+          "text": "Note that since Zombies have a Morale of 10, they pass all Morale tests automatically. Zombies are never placed in a state of Panic, even due to psionic attack.",
+          "page": 251
+        },
+        {
+          "name": "Movement",
+          "text": "Zombies only ever move directly towards the nearest visible target. If none are visible, they move towards the nearest target overall. They always move in the most direct line possible.",
+          "page": 251
+        },
+        {
+          "name": "Zombie-spawning",
+          "text": "Any Civilian killed by a Zombie is replaced with a Zombie. XCOM Operatives are *not* replaced.",
+          "page": 251
+        },
+        {
+          "name": "Chryssalid-spawning",
+          "text": "At the end of each battle round, roll a **D10** and count along the number of Zombie figures, starting from the opposing table edge. The indicated Zombie is replaced with a **Chryssalid**. If the roll is higher than the number of Zombies on the table, nothing happens.",
+          "page": 251
+        }
+      ],
+      "markerOnPage": {
+        "label": "Zombie",
+        "page": 251
+      },
+      "weaponProfilesOnPage": []
+    },
+    {
+      "id": "ethereal",
+      "name": "Ethereal",
+      "page": 252,
+      "flavor": "*The mysterious Ethereals appear to act as leaders and coordinators for the lesser*\n*Aliens around them. Their iron will grants them powerful psionic abilities.*",
+      "stats": {
+        "speed": "4”",
+        "combat": 5,
+        "toughness": 5,
+        "morale": 10,
+        "will": 8,
+        "armor": 0
+      },
+      "weaponsCarried": [],
+      "movementType": null,
+      "damagePoints": null,
+      "psionic": true,
+      "rules": [
+        {
+          "name": "Weapons",
+          "text": "Ethereals do not carry physical weapons (such devices no doubt being beneath their highly evolved nature). A Combat Skill score has been included in the event a scenario rule ends up requiring it.",
+          "page": 252
+        },
+        {
+          "name": "Morale",
+          "text": "With Morale 10, Ethereals automatically pass any Morale test.",
+          "page": 252
+        },
+        {
+          "name": "Static Movement",
+          "text": "Ethereals will move only to allow the use of psionic attack and will not otherwise intentionally move into close contact with XCOM forces.",
+          "page": 252
+        },
+        {
+          "name": "Alien Ability—Psionics",
+          "text": "Ethereals follow the rules for psionic Alien Units (page 67).",
+          "page": 252
+        }
+      ],
+      "weaponProfilesOnPage": []
+    },
+    {
+      "id": "uber-ethereal",
+      "name": "Uber Ethereal",
+      "page": 252,
+      "flavor": "*The leader of the Alien forces, a foe of such Alien cruelty and*\n*willpower that it is difficult to comprehend.*",
+      "stats": {
+        "speed": "4”",
+        "combat": 6,
+        "toughness": 6,
+        "morale": 10,
+        "will": 10,
+        "armor": 0
+      },
+      "weaponsCarried": [],
+      "movementType": null,
+      "damagePoints": null,
+      "psionic": true,
+      "rules": [
+        {
+          "name": "Weapons",
+          "text": "Ethereals do not carry physical weapons (such devices no doubt being beneath their highly evolved nature). A Combat Skill score has been included in the event a scenario rule ends up requiring it.",
+          "page": 252
+        },
+        {
+          "name": "Immune to Panic",
+          "text": "The Uber Ethereal cannot enter a state of Panic under any circumstances and is immune to all psionic attacks.",
+          "page": 252
+        },
+        {
+          "name": "Static Movement",
+          "text": "The Uber Ethereal will not move from its initial location.",
+          "page": 252
+        },
+        {
+          "name": "Resistance to Wounds",
+          "text": "If the Uber Ethereal receives **1-2 Wounds** in a **single battle round**, they are **ignored** and have no effect. However, if **3 Wounds** are inflicted in the same battle round, the Uber Ethereal is *Dead*.",
+          "page": 252
+        },
+        {
+          "name": "Alien Ability—Psionics",
+          "text": "Ethereals follow the rules for psionic Alien units (page 67). Unlike other Alien Psionics, the Uber Ethereal always uses a psionic ability of unlimited range each activation.",
+          "page": 252
+        }
+      ],
+      "weaponProfilesOnPage": []
+    },
+    {
+      "id": "sectopod",
+      "name": "Sectopod",
+      "page": 254,
+      "flavor": "*A powerful combat walker with extensive firepower built in.*",
+      "stats": {
+        "speed": "4”",
+        "combat": 6,
+        "toughness": 6,
+        "morale": 10,
+        "will": 6,
+        "armor": 4
+      },
+      "weaponsCarried": [
+        "Sectopod Cannon (counts as a Heavy Plasma Gun with unlimited range)"
+      ],
+      "movementType": null,
+      "damagePoints": 3,
+      "rules": [
+        {
+          "name": "Weapons",
+          "text": "The Sectopod’s cannon counts as a Heavy Plasma Gun with unlimited range.",
+          "page": 254
+        },
+        {
+          "name": "Morale",
+          "text": "Having a Morale of 10, Sectopods automatically pass any Morale test.",
+          "page": 254
+        },
+        {
+          "name": "Will",
+          "text": "Sectopods are immune to psionic attack. A Will score has been assigned for use in special scenarios.",
+          "page": 254
+        },
+        {
+          "name": "Heavy Combat Unit",
+          "text": "Instead of receiving Wounds or Kills, Sectopods have **3 Damage Points**: A “Kill” reduces them by 2, a Wound by 1. When reduced to **0 Damage Points**, the Sectopod is **destroyed**.",
+          "page": 254
+        },
+        {
+          "name": "Mechanical",
+          "text": "Sectopods cannot be targeted by certain psionic abilities and are not affected by gas, poison attacks, or hazards.",
+          "page": 254
+        },
+        {
+          "name": "Drone Repair",
+          "text": "Drones can restore Armor Points but not Damage Points to a Sectopod.",
+          "page": 254
+        },
+        {
+          "name": "Alien Ability—Combat-alert Firing",
+          "text": "This ability is only checked if the Sectopod has a Line of Sight to one or more targets when it is activated. If so, the Sectopod remains in place, fires normally and then enters Overwatch.",
+          "page": 254
+        }
+      ],
+      "weaponProfilesOnPage": [
+        {
+          "name": "SECTOPOD CANNON",
+          "range": "Unlimited",
+          "firepower": "2 attacks",
+          "armorTest": "1-5",
+          "notes": [
+            "**+1 to hit**.",
+            "**+1** to overcome **Toughness**.",
+            "This cannon must direct both shots against the same target figure."
+          ],
+          "page": 254
+        }
+      ]
+    },
+    {
+      "id": "seeker",
+      "name": "Seeker",
+      "page": 255,
+      "flavor": "*A squid-like robot that attacks by entangling targets in its mechanical tentacles.*\n*Capable of moving stealthily even under direct observation.*",
+      "stats": {
+        "speed": "6”",
+        "combat": 5,
+        "toughness": 4,
+        "morale": 10,
+        "will": 5,
+        "armor": 0
+      },
+      "weaponsCarried": [
+        "Seeker Plasma Weapon",
+        "close combat (tentacles, up to 2”)"
+      ],
+      "movementType": "Hover",
+      "damagePoints": null,
+      "rules": [
+        {
+          "name": "Weapons",
+          "text": "Seekers are armed with the Plasma Weapon listed below. They can also perform **close combat** attacks by lashing with their tentacles and strangling humans. Seekers can attack in **close combat at up to 2” distance** and will *always* do so in preference to firing their Plasma weapon.",
+          "page": 255
+        },
+        {
+          "name": "Morale",
+          "text": "Having a Morale of 10, Seekers automatically pass any Morale test.",
+          "page": 255
+        },
+        {
+          "name": "Will",
+          "text": "Seekers are immune to psionic attack. A Will score has been assigned for use in special scenarios.",
+          "page": 255
+        },
+        {
+          "name": "Movement (Hover)",
+          "text": "Seekers move by hovering.",
+          "page": 255
+        },
+        {
+          "name": "Mechanical",
+          "text": "Seekers cannot be targeted by certain psionic abilities and are not affected by gas or poison attacks or hazards.",
+          "page": 255
+        },
+        {
+          "name": "Alien Ability—Stealth",
+          "text": "When activated, the Seeker becomes *Invisible*: Mark the figure with an Invisible marker. When next activated, the Seeker will move normally, remaining *Invisible* until it comes **within 2”** of an enemy, at which point it becomes visible until the ability is activated again. Entering Stealth mode does *not* require an action. A Seeker that activates in Patrol mode (page 73) always enters Stealth mode.\n\nWhile *Invisible*, the Seeker *cannot* be attacked in any way, although it is affected by explosions normally. The AI is treated as a close combat unit while *Invisible*.",
+          "page": 255
+        }
+      ],
+      "weaponProfilesOnPage": [
+        {
+          "name": "SEEKER PLASMA WEAPON",
+          "range": "12”",
+          "firepower": "1 attack",
+          "armorTest": "1-5",
+          "notes": [
+            "This weapon has no modifier to the Toughness roll."
+          ],
+          "page": 255
+        }
+      ]
+    },
+    {
+      "id": "exalt-operative",
+      "name": "EXALT Operative",
+      "page": 256,
+      "flavor": "*EXALT are the Enemy Within, a paramilitary society attempting*\n*to seize power on Earth using Alien technology.*",
+      "stats": {
+        "speed": "5”",
+        "combat": 4,
+        "toughness": 5,
+        "morale": 5,
+        "will": 4,
+        "armor": 0
+      },
+      "weaponsCarried": [
+        "Laser Rifle (first and second)",
+        "Scatter Laser (third)",
+        "Laser Sniper Rifle (fourth)",
+        "Heavy Laser (fifth)"
+      ],
+      "movementType": null,
+      "damagePoints": null,
+      "rules": [
+        {
+          "name": "Profile",
+          "text": "All EXALT Operatives use this profile regardless of their battlefield role.",
+          "page": 256
+        },
+        {
+          "name": "Weapons",
+          "text": "EXALT Operatives are armed with laser weapons as follows:\n- The *first* and *second* EXALT Operatives encountered in a mission always carry **Laser Rifles**.\n- The *third* carries a **Scatter Laser**.\n- The *fourth* carries a **Laser Sniper Rifle**.\n- The *fifth* carries a **Heavy Laser**.\n- If more EXALT Operatives are encountered, begin the sequence over again.",
+          "page": 256
+        },
+        {
+          "name": "Capture",
+          "text": "EXALT Operatives cannot be captured alive. Any attempt to do so will trigger a suicide device, killing them instantaneously. In a really bad situation, you *can* trigger this intentionally by using the Arc Thrower on a *Wounded* EXALT Operative.",
+          "page": 256
+        },
+        {
+          "name": "Alien Ability—Squad Tactics",
+          "text": "This ability is only checked when an EXALT Operative is **within 6” of another EXALT Operative** at the point of activation. If the ability is used, the EXALT Operative in question Moves but does not perform an action. The closest EXALT Operative then fires (if in sight of an enemy) or Moves (if not) as a free action. This does not prevent the second EXALT Operative activating normally during the same phase. Remember that only one figure can activate an Alien Ability during one phase (see page 71).",
+          "page": 256
+        }
+      ],
+      "weaponProfilesOnPage": [
+        {
+          "name": "LASER RIFLE",
+          "range": "30”",
+          "firepower": "1 attack",
+          "armorTest": "1-4",
+          "notes": [
+            "**Critical Hit:** On a **natural 1** to hit, resolve **2 hits** against the target."
+          ],
+          "page": 257
+        },
+        {
+          "name": "SCATTER LASER",
+          "range": "12”",
+          "firepower": "1 attack",
+          "armorTest": "1-4",
+          "notes": [
+            "**+1 to hit**.",
+            "**Critical Hit:** On a **natural 1** to hit, resolve **2 hits** against the target."
+          ],
+          "page": 257
+        },
+        {
+          "name": "LASER SNIPER RIFLE",
+          "range": "54”",
+          "firepower": "1 attack",
+          "armorTest": "1-4",
+          "notes": [
+            "**+2 to hit**.",
+            "**Critical Hit:** On a **natural 1 or 2** to hit, resolve **2 hits** against the target.",
+            "**+1** to overcome **Toughness**.",
+            "Cannot move and fire in the same activation."
+          ],
+          "page": 257
+        },
+        {
+          "name": "HEAVY LASER",
+          "range": "30”",
+          "firepower": "2 attacks",
+          "armorTest": "1-4",
+          "notes": [
+            "**+1 to hit**.",
+            "Heavy Lasers must direct both shots against the same target."
+          ],
+          "page": 257
+        }
+      ]
+    }
+  ],
+  "versus": {
+    "costTable": {
+      "title": "ALIEN FORCES COSTS",
+      "page": 206,
+      "soldiers": [
+        {
+          "label": "Sectoid with Plasma Pistol",
+          "profileId": "sectoid",
+          "weaponsAsListed": [
+            "Plasma Pistol"
+          ],
+          "points": 10,
+          "page": 206
+        },
+        {
+          "label": "Thin Man with Light Plasma Rifle",
+          "profileId": "thin-man",
+          "weaponsAsListed": [
+            "Light Plasma Rifle"
+          ],
+          "points": 11,
+          "page": 206
+        },
+        {
+          "label": "Floater with Light Plasma Rifle",
+          "profileId": "floater",
+          "weaponsAsListed": [
+            "Light Plasma Rifle"
+          ],
+          "points": 18,
+          "page": 206
+        },
+        {
+          "label": "Heavy Floater with Plasma Rifle and Alien Grenade",
+          "profileId": "heavy-floater",
+          "weaponsAsListed": [
+            "Plasma Rifle",
+            "Alien Grenade"
+          ],
+          "points": 20,
+          "page": 206
+        },
+        {
+          "label": "Muton with Light Plasma Rifle and Alien Grenade",
+          "profileId": "muton",
+          "weaponsAsListed": [
+            "Light Plasma Rifle",
+            "Alien Grenade"
+          ],
+          "points": 22,
+          "page": 206
+        },
+        {
+          "label": "Muton Elite with Heavy Plasma Gun",
+          "profileId": "muton-elite",
+          "weaponsAsListed": [
+            "Heavy Plasma Gun"
+          ],
+          "points": 30,
+          "page": 206
+        },
+        {
+          "label": "Muton Berserker",
+          "profileId": "muton-berserker",
+          "weaponsAsListed": [],
+          "points": 30,
+          "page": 206
+        },
+        {
+          "label": "Chryssalid (a figure slain by a Chryssalid in PvP becomes a Zombie)",
+          "profileId": "chryssalid",
+          "weaponsAsListed": [],
+          "points": 20,
+          "page": 206,
+          "note": "(a figure slain by a Chryssalid in PvP becomes a Zombie)"
+        }
+      ],
+      "specialFigures": [
+        {
+          "label": "Sectoid Commander with Plasma Pistol and Alien Grenade",
+          "profileId": "sectoid-commander",
+          "weaponsAsListed": [
+            "Plasma Pistol",
+            "Alien Grenade"
+          ],
+          "points": 24,
+          "page": 206
+        },
+        {
+          "label": "Ethereal",
+          "profileId": "ethereal",
+          "weaponsAsListed": [],
+          "points": 30,
+          "page": 206
+        }
+      ],
+      "assaultFigures": [
+        {
+          "label": "Cyberdisc",
+          "profileId": "cyberdisc",
+          "weaponsAsListed": [],
+          "points": 45,
+          "page": 206
+        },
+        {
+          "label": "Sectopod",
+          "profileId": "sectopod",
+          "weaponsAsListed": [],
+          "points": 55,
+          "page": 206
+        },
+        {
+          "label": "Mechtoid",
+          "profileId": "mechtoid",
+          "weaponsAsListed": [],
+          "points": 50,
+          "page": 206
+        }
+      ]
+    },
+    "selectionRules": {
+      "title": "Alien Force Selection in PvP Mode",
+      "page": 207,
+      "text": "Alien forces are divided into **soldiers**, **special figures**, and **assault figures**.\n\nYou can select as many soldiers as you like. You may take no more than **1 special figure** and **1 assault figure**. If you do not use an assault figure, you may take a second special figure.\n\nEach Alien comes with the weapons listed in its profile. Note that not all Alien units are available in PvP battles.",
+      "limits": {
+        "soldiers": null,
+        "specialFigures": 1,
+        "assaultFigures": 1,
+        "specialFiguresIfNoAssault": 2
+      }
+    },
+    "alienInterrupt": {
+      "title": "The Alien Interrupt",
+      "page": 207,
+      "box": "ESSENTIAL DATA",
+      "text": "When fighting XCOM vs Aliens, the Alien player rolls a **D10** each battle round. A result of **1-4** allows a single Alien figure to act *before* the Quick Actions Phase. Any figure can be selected, but it cannot act again in the normal Enemy Phase."
+    },
+    "turnSequence": {
+      "title": "The Turn Sequence",
+      "page": 207,
+      "text": "The battle round sequence functions normally, with the Alien player acting in the Enemy Actions Phase.\n\nIn an XCOM vs XCOM or Alien vs Alien battle, randomly determine which side acts as the Enemies. Aliens are given an Initiative score of 4, if required.\n\nThere are no Blips or other unknown movement. All troops are on the table."
+    },
+    "rulesModifications": {
+      "title": "PvP Rules Modifications",
+      "page": 207,
+      "text": "Try these options if you want to vary the PvP gameplay:",
+      "options": [
+        "Aliens are commanded using the Alien Commander rules (see page 202).",
+        "XCOM is limited to placing only one figure on Overwatch each battle round."
+      ]
+    },
+    "notInVersusList": [
+      {
+        "profileId": "outsider",
+        "note": "Not named in ALIEN FORCES COSTS (p206)."
+      },
+      {
+        "profileId": "drone",
+        "note": "Not named in ALIEN FORCES COSTS (p206)."
+      },
+      {
+        "profileId": "zombie",
+        "note": "Not named in ALIEN FORCES COSTS (p206); appears in that table only in the Chryssalid entry: “(a figure slain by a Chryssalid in PvP becomes a Zombie)”."
+      },
+      {
+        "profileId": "uber-ethereal",
+        "note": "Not named in ALIEN FORCES COSTS (p206)."
+      },
+      {
+        "profileId": "seeker",
+        "note": "Not named in ALIEN FORCES COSTS (p206)."
+      },
+      {
+        "profileId": "exalt-operative",
+        "note": "Not named in ALIEN FORCES COSTS (p206)."
+      }
+    ]
+  },
+  "alienCommander": {
+    "title": "ALIEN COMMANDER",
+    "pages": [
+      202,
+      203
+    ],
+    "sections": [
+      {
+        "title": null,
+        "page": 202,
+        "text": "**ALIEN COMMANDER MODE IS A DIFFERENT APPROACH TO THE GAME.** Instead of using the game’s “AI” systems to control the enemies, a human player (or Alien player, should an intergalactic visitor decide to swing by your house to play some *XCOM: The Miniatures Game*) takes control of the Alien forces during the tactical battles.\n\nThis does not change the core structure of the campaign game. For example, you still use the normal random tables to generate missions. Only the aspects indicated in this chapter change.\n\nUsually, an entire campaign would be played out in this fashion, but there is no reason you could not have some campaign turns run in Alien Commander mode and others using the normal AI system.\n\nOften, players will gravitate towards a particular role, but you can switch roles whenever you like. A common approach is to swap each campaign turn, so you take a turn as the XCOM player and then a turn as the Alien Commander."
+      },
+      {
+        "title": "Alien Activations",
+        "page": 202,
+        "text": "The Aliens activate in the Enemy Phase as normal but can be activated in any order the Alien Commander chooses, and can perform actions freely.\n\nAliens can move and fire freely, instead of being restricted by the normal AI system rules."
+      },
+      {
+        "title": "PATROLLING",
+        "page": 202,
+        "text": "Aliens that meet the normal requirements for Patrol movement (no humans within 12”, no humans within Line of Sight) can opt to use the Patrol movement rules (see page 73), but are not required to do so.\n\nThe Alien must Patrol to a random terrain feature exactly as when using the normal Patrol rules—the player does not choose where the Alien patrols to.\n\nIf the Alien enters a terrain feature in a single move, the roll to spawn a Blip can be made as normal."
+      },
+      {
+        "title": "OVERWATCH",
+        "page": 202,
+        "text": "Overwatch is not rolled for. However, you are limited to one Alien unit on Overwatch per battle round."
+      },
+      {
+        "title": "ALIEN ABILITIES",
+        "page": 202,
+        "text": "You do not have to roll to use Alien Abilities—they can be activated at will—but only one Alien can use an ability in any single battle round. Note that this is a little different from the normal random roll, where different Alien types can activate abilities in one round, but balances out with the fact that the ability use is now guaranteed."
+      },
+      {
+        "title": "PSIONIC ABILITIES",
+        "page": 203,
+        "text": "If psionic Aliens are present, only one may use a psionic ability per battle round. This can be in addition to another Alien using a non-psionic ability in the same battle round."
+      },
+      {
+        "title": "Rules of Engagement",
+        "page": 203,
+        "text": "The normal game rules otherwise still apply. For example, the Alien Commander cannot decide to have the Aliens start building a doomsday weapon or setting a building on fire.\n\nAs the Alien Commander, you are here to give the humans a tough fight, but you should still strive to make the game fair and interesting. Tactics that do not make the game interesting and exciting to play should be avoided in favor of keeping the game moving and the action high. For example, having the Aliens all hole up in the corners of the table while waiting for as many Aliens to spawn in as possible is not particularly fun."
+      }
+    ]
+  },
+  "psionics": {
+    "title": "PSIONIC ABILITIES",
+    "pages": [
+      67,
+      68,
+      69
+    ],
+    "sections": [
+      {
+        "title": null,
+        "page": 67,
+        "text": "**THE BATTLE AGAINST THE ALIENS IS WAGED NOT ONLY BY PLASMA CANNONS** and Laser Rifles, but also by mind and willpower. **Psionics** are a potent battlefield weapon and will be employed both against and, with time, *by* XCOM to gain the upper hand.\n\nIf an XCOM figure has psionic abilities, they are activated through the **Use Ability** action. Alien Psionics automatically **use their psionic ability as well as performing a normal action** during their activation. A Psionic can target any enemy they can see (even if there are intervening models) as well as any enemy visible to another member of the squad. There is otherwise no limit to the range of psionic attacks, and they are not affected by any intervening terrain, as long as the target is valid as per the above conditions."
+      },
+      {
+        "title": "Will Score",
+        "page": 67,
+        "text": "Psionics are governed by a special ability score known as **Will**. Will is a measure of the ability to both focus offensively and to fight off Alien intrusions into your mind.\n\nThe Will of a soldier is not generated until they either undergo Psionic Testing in the campaign game (see page 194) or the first time they are targeted by a psionic attack. When either event occurs, roll a **D10** immediately on the table opposite to determine the Will score of the soldier.\n\nRecord their Will score on the roster sheet.",
+        "table": {
+          "title": "WILL SCORE",
+          "columns": [
+            "D10 RESULT",
+            "SCORE"
+          ],
+          "rows": [
+            [
+              "1-6",
+              "3"
+            ],
+            [
+              "7-9",
+              "4"
+            ],
+            [
+              "10",
+              "5"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Resisting Psionics",
+        "page": 67,
+        "text": "Any figure struck by a psionic attack may attempt to resist it. This does not cost an action and does not affect or otherwise prevent the figure acting.\n\nAttacker and defender each roll a **D10**, adding their **Will** to their die roll. If the attacker’s score is **equal to or greater** than the defender’s, the psionic attack is effective. If the attacker’s score is lower than the defenders, the attack has failed with no effect.\n\nTargets that are *Panicked* must apply a **-1 penalty** to their roll, making them more susceptible to attacks. This penalty only applies if the target is *Panicked* at the time the psionic attack occurs, not if they were *Panicked* earlier in the battle round but currently have recovered. Wounds do not affect Will.\n\nPsionics cannot target an XCOM Operative that is *Down* and neither can *Downed* Operatives use psionics."
+      },
+      {
+        "title": "Psionic Abilities",
+        "page": 68,
+        "text": "Psi Operatives have access to each of the following psionic abilities and can choose which one they want to use each activation. However, the same ability cannot be used in two consecutive battle rounds.",
+        "abilities": [
+          {
+            "name": "PSI INSPIRATION",
+            "page": 68,
+            "text": "This removes *Panic* from the target figure. For the rest of the current and all of the following battle round, the target figure has a **+1 modifier** to their **Will and Morale** scores. Place an **Inspiration token** by the figure to help remind you."
+          },
+          {
+            "name": "PSI PANIC",
+            "page": 68,
+            "text": "The target figure enters *Panic*. This has no effect on mechanical foes. This has no effect if the target is already *Panicked*.\n\nNote that this ability *does* affect figures with a Morale score of 10 or above. Such a figure normally passes all Morale tests automatically, but as this ability is not a Morale test, it applies normally."
+          },
+          {
+            "name": "MIND CONTROL",
+            "page": 68,
+            "text": "**This attack has a -1 difficulty modifier** to the effective Will score (XCOM only) when using the power.\n\nIf the target fails to resist, it falls under the mental control of the Psionic exactly as if the mind controlled figure is on the same side as the Psionic. The target can immediately activate as directed by the Psionic, moving and firing, but not using Squad and Alien Abilities. The target is then marked as *Panicked*."
+          }
+        ]
+      },
+      {
+        "title": "Psionics and Mechanical Targets",
+        "page": 69,
+        "box": "ESSENTIAL DATA",
+        "text": "Psionic abilities have no effect on purely mechanical targets, including the SHIV, Cyberdisc, Drone, Seeker, Sectopod, and Mechtoid."
+      },
+      {
+        "title": "Alien Psionic Use",
+        "page": 69,
+        "text": "Ethereals will use the Psionics *automatically* while Sectoid Commanders will use Psionics on a **D10** roll of **1-7**, when activated. They will select a random target from those available to them. Remember that this includes every figure visible to any member of the Alien force. Psionic Aliens with no target visible to fire on will *always* use a psionic ability.\n\nAliens that use their psionic ability also roll a **D10** to determine *which* ability they use. Aliens do *not* suffer the difficulty modifier listed above as Psionics are natural to them.",
+        "table": {
+          "title": "ALIEN PSIONIC ACTIONS",
+          "columns": [
+            "D10 RESULT",
+            "ALIEN PSIONICS"
+          ],
+          "rows": [
+            [
+              "1-3",
+              "Psi Inspiration if a friendly unit is *Panicked*; otherwise Psi Panic on an enemy unit."
+            ],
+            [
+              "4-7",
+              "Psi Panic on an enemy unit."
+            ],
+            [
+              "8-10",
+              "Mind Control on an enemy unit."
+            ]
+          ]
+        }
+      },
+      {
+        "title": "ALIEN-CONTROLLED XCOMS",
+        "page": 69,
+        "text": "Alien-controlled XCOM Operatives must fire on the closest visible XCOM Operative and will move to get a clear shot regardless of concerns for personal safety."
+      }
+    ]
+  },
+  "weaponNames": {
+    "note": "Weapon stats are transcribed by another file. Names of the alien weapons as the Alien Armory (pp 226-227) and Weapons Reference (p 54) print them.",
+    "alienArmory": [
+      {
+        "name": "PLASMA PISTOL",
+        "page": 226
+      },
+      {
+        "name": "LIGHT PLASMA RIFLE",
+        "page": 226
+      },
+      {
+        "name": "PLASMA RIFLE",
+        "page": 226
+      },
+      {
+        "name": "PLASMA SNIPER RIFLE",
+        "page": 226
+      },
+      {
+        "name": "ALLOY CANNON",
+        "page": 227
+      },
+      {
+        "name": "HEAVY PLASMA GUN",
+        "page": 227
+      },
+      {
+        "name": "BLASTER LAUNCHER",
+        "page": 227
+      },
+      {
+        "name": "ALIEN GRENADE",
+        "page": 227
+      }
+    ],
+    "weaponsReference": [
+      {
+        "name": "Plasma Pistol",
+        "page": 54
+      },
+      {
+        "name": "Light Plasma Rifle",
+        "page": 54
+      },
+      {
+        "name": "Plasma Rifle",
+        "page": 54
+      },
+      {
+        "name": "Plasma Sniper Rifle",
+        "page": 54
+      },
+      {
+        "name": "Alloy Cannon",
+        "page": 54
+      },
+      {
+        "name": "Heavy Plasma",
+        "page": 54
+      },
+      {
+        "name": "Blaster Launcher",
+        "page": 54
+      }
+    ]
+  },
+  "openQuestions": [
+    {
+      "id": "pvp-ai-rules",
+      "pages": [
+        207,
+        240,
+        245,
+        248,
+        69
+      ],
+      "question": "Whether the AI-style rolls written into profiles apply when a player controls the Aliens in PvP without the optional Alien Commander rules.",
+      "text": [
+        {
+          "page": 207,
+          "quote": "The battle round sequence functions normally, with the Alien player acting in the Enemy Actions Phase."
+        },
+        {
+          "page": 207,
+          "quote": "Aliens are commanded using the Alien Commander rules (see page 202)."
+        },
+        {
+          "page": 240,
+          "quote": "the grenade is thrown instead of firing on a **D10** roll of **1-5**."
+        },
+        {
+          "page": 69,
+          "quote": "Sectoid Commanders will use Psionics on a **D10** roll of **1-7**, when activated."
+        }
+      ],
+      "note": "Alien Commander is listed as an option (p207), so the book does not say what governs grenade rolls, psionic rolls, Melee Unit, Static Movement, Activation and Alien Ability checks when it is not used."
+    },
+    {
+      "id": "muton-weapon",
+      "pages": [
+        206,
+        248
+      ],
+      "question": "PvP Muton loadout versus the profile's Month 5 rule.",
+      "text": [
+        {
+          "page": 206,
+          "quote": "Muton with Light Plasma Rifle and Alien Grenade"
+        },
+        {
+          "page": 248,
+          "quote": "Mutons are initially armed with **Light Plasma Rifles**; from Month 5 of the campaign onwards, Mutons are armed with **Plasma Rifles**."
+        }
+      ],
+      "note": "The PvP table names only the Light Plasma Rifle Muton; no PvP price is printed for a Plasma Rifle Muton."
+    },
+    {
+      "id": "muton-elite-grenade",
+      "pages": [
+        206,
+        249
+      ],
+      "question": "Whether the PvP Muton Elite carries its Alien Grenade.",
+      "text": [
+        {
+          "page": 206,
+          "quote": "Muton Elite with Heavy Plasma Gun"
+        },
+        {
+          "page": 249,
+          "quote": "Muton Elites use a **Heavy Plasma Gun** (below) and carry a **single Alien Grenade**"
+        },
+        {
+          "page": 207,
+          "quote": "Each Alien comes with the weapons listed in its profile."
+        }
+      ],
+      "note": "The cost line omits the grenade the profile gives it."
+    },
+    {
+      "id": "zombie-pvp",
+      "pages": [
+        206,
+        250,
+        251
+      ],
+      "question": "How Zombies work in PvP.",
+      "text": [
+        {
+          "page": 206,
+          "quote": "Chryssalid (a figure slain by a Chryssalid in PvP becomes a Zombie)"
+        },
+        {
+          "page": 250,
+          "quote": "A Civilian killed by a Chryssalid is replaced with a Zombie immediately (see next page)."
+        },
+        {
+          "page": 251,
+          "quote": "Any Civilian killed by a Zombie is replaced with a Zombie. XCOM Operatives are *not* replaced."
+        },
+        {
+          "page": 251,
+          "quote": "The indicated Zombie is replaced with a **Chryssalid**."
+        }
+      ],
+      "note": "Zombie has no PvP cost and can only enter play through a Chryssalid. Unclear: which side controls the new Zombie, whether it counts toward points or victory, whether Zombie-spawning and Chryssalid-spawning also apply in PvP, and whether Alien figures slain by a Chryssalid also become Zombies (“a figure”)."
+    },
+    {
+      "id": "mechtoid-psionics",
+      "pages": [
+        69,
+        241
+      ],
+      "question": "Can psionics target a Mechtoid?",
+      "text": [
+        {
+          "page": 69,
+          "quote": "Psionic abilities have no effect on purely mechanical targets, including the SHIV, Cyberdisc, Drone, Seeker, Sectopod, and Mechtoid."
+        },
+        {
+          "page": 241,
+          "quote": "However, unlike other Mechanical units, they can be targeted by psionic abilities."
+        }
+      ],
+      "note": "The two pages contradict each other."
+    },
+    {
+      "id": "mechanical-psionics-wording",
+      "pages": [
+        69,
+        246,
+        247,
+        254,
+        255
+      ],
+      "question": "“certain psionic abilities” versus all psionics for mechanical units.",
+      "text": [
+        {
+          "page": 246,
+          "quote": "Cyberdiscs cannot be targeted by psionic abilities"
+        },
+        {
+          "page": 254,
+          "quote": "Sectopods cannot be targeted by certain psionic abilities"
+        },
+        {
+          "page": 254,
+          "quote": "Sectopods are immune to psionic attack."
+        },
+        {
+          "page": 69,
+          "quote": "Psionic abilities have no effect on purely mechanical targets"
+        }
+      ],
+      "note": "Drone, Sectopod and Seeker say “certain” in Mechanical but “immune to psionic attack” in Will; the book does not name which abilities. In PvP this matters for an XCOM Psi Operative using Psi Inspiration or Mind Control."
+    },
+    {
+      "id": "drone-repair-pvp",
+      "pages": [
+        241,
+        246,
+        254,
+        247
+      ],
+      "question": "Drone Repair on assault figures in PvP.",
+      "text": [
+        {
+          "page": 246,
+          "quote": "Drones can restore Armor Points but not Damage Points to a Cyberdisc."
+        }
+      ],
+      "note": "Cyberdisc, Sectopod and Mechtoid all carry Drone Repair, but Drones are not in the PvP cost list, so the rule has no use in PvP unless Drones can be fielded some other way."
+    },
+    {
+      "id": "sectoid-mind-merge-mechtoid",
+      "pages": [
+        206,
+        239
+      ],
+      "question": "Mind Merge into a Mechtoid in PvP.",
+      "text": [
+        {
+          "page": 239,
+          "quote": "If a Sectoid targets a Mechtoid with Mind Merge, the Mechtoid receives only a **+1 Toughness** bonus. If the transmitting unit is killed, the Mechtoid **loses 1 Damage Point**."
+        }
+      ],
+      "note": "Not unclear in itself; recorded because both are PvP-legal so the builder should show the interaction. Also unclear whether a player chooses the target in PvP or “the closest Sectoid or Mechtoid is targeted” still applies."
+    },
+    {
+      "id": "alien-ability-limit",
+      "pages": [
+        71,
+        202,
+        256
+      ],
+      "question": "One Alien Ability per phase versus per battle round.",
+      "text": [
+        {
+          "page": 256,
+          "quote": "Remember that only one figure can activate an Alien Ability during one phase (see page 71)."
+        },
+        {
+          "page": 202,
+          "quote": "only one Alien can use an ability in any single battle round."
+        }
+      ],
+      "note": "Page 71 was not in this transcription's scope and was not read."
+    },
+    {
+      "id": "uber-ethereal-weapons-text",
+      "pages": [
+        252
+      ],
+      "question": "Uber Ethereal Weapons rule says “Ethereals”.",
+      "text": [
+        {
+          "page": 252,
+          "quote": "Ethereals do not carry physical weapons"
+        }
+      ],
+      "note": "Printed identically under both profiles; transcribed as printed."
+    },
+    {
+      "id": "uber-ethereal-psionic-range",
+      "pages": [
+        67,
+        252
+      ],
+      "question": "Uber Ethereal “unlimited range”.",
+      "text": [
+        {
+          "page": 252,
+          "quote": "the Uber Ethereal always uses a psionic ability of unlimited range each activation."
+        },
+        {
+          "page": 67,
+          "quote": "There is otherwise no limit to the range of psionic attacks"
+        }
+      ],
+      "note": "Psionics already have no range limit (p67) apart from the visibility condition; unclear whether the Uber Ethereal ignores visibility. Not PvP-legal, so low priority."
+    },
+    {
+      "id": "ethereal-combat",
+      "pages": [
+        252
+      ],
+      "question": "Ethereal attacks in PvP.",
+      "text": [
+        {
+          "page": 252,
+          "quote": "Ethereals do not carry physical weapons (such devices no doubt being beneath their highly evolved nature). A Combat Skill score has been included in the event a scenario rule ends up requiring it."
+        }
+      ],
+      "note": "The PvP Ethereal (30 points) has no weapon; whether it can make close combat attacks is not stated."
+    },
+    {
+      "id": "seeker-cyberdisc-weapon-in-reference",
+      "pages": [
+        54,
+        246,
+        247,
+        241,
+        254,
+        255
+      ],
+      "question": "Built-in alien weapons missing from the Weapons Reference.",
+      "text": [],
+      "note": "Mechtoid Cannon, Cyberdisc Cannon, Drone Plasma Weapon, Sectopod Cannon and Seeker Plasma Weapon appear only on their profile pages, not in the Weapons Reference (p54) or the Alien Armory (pp 226-227). Their boxes are transcribed here under weaponProfilesOnPage."
+    },
+    {
+      "id": "typos-kept",
+      "pages": [
+        246,
+        249
+      ],
+      "question": "Printed typos kept as printed.",
+      "text": [
+        {
+          "page": 246,
+          "quote": "When the Cyberdisk is reduced to **0 Damage Points**"
+        },
+        {
+          "page": 249,
+          "quote": "Muton granade activation rules"
+        }
+      ],
+      "note": "Kept verbatim."
+    }
+  ]
+}

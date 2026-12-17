@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "recipe": "astryx-oklch-v2",
+  "generatorVersion": "palette-generator-v1",
+  "candidateFormatVersion": "palette-typescript-v1",
+  "candidateSha256": "4836dcaf379fce768ae2eff247f68b15591670b7994c5c876125942c6fff5f07",
+  "request": {
+    "recipe": "astryx-oklch-v2",
+    "vibrancy": 50,
+    "neutralProfile": "neutral-v1",
+    "modeStrategy": "light-and-dark",
+    "stops": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100
+    ],
+    "families": [
+      {
+        "id": "teal",
+        "name": "XCOM Teal",
+        "seed": "#67b7c0",
+        "kind": "chromatic",
+        "anchors": [
+          {
+            "mode": "light",
+            "stop": 70,
+            "color": "#67b7c0",
+            "policy": "flexible"
+          }
+        ]
+      },
+      {
+        "id": "red",
+        "name": "Alert Red",
+        "seed": "#e5252a",
+        "kind": "chromatic",
+        "anchors": []
+      },
+      {
+        "id": "green",
+        "name": "Advice Green",
+        "seed": "#45ad53",
+        "kind": "chromatic",
+        "anchors": []
+      },
+      {
+        "id": "purple",
+        "name": "Psi Purple",
+        "seed": "#a09ccd",
+        "kind": "chromatic",
+        "anchors": []
+      },
+      {
+        "id": "yellow",
+        "name": "Essential Yellow",
+        "seed": "#f9b125",
+        "kind": "chromatic",
+        "anchors": []
+      },
+      {
+        "id": "navy",
+        "name": "Navy",
+        "seed": "#304167",
+        "kind": "chromatic",
+        "anchors": []
+      }
+    ]
+  },
+  "diagnostics": {
+    "families": {
+      "teal": {
+        "light": {
+          "monotonic": true,
+          "minimumAdjacentDeltaE": 4.208178760815899,
+          "maximumAdjacentDeltaE": 18.14096851241298,
+          "maximumHueDrift": 1.6583374194378848,
+          "hueIdentityRisk": null,
+          "gamutMappedStops": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ],
+          "anchors": [
+            {
+              "mode": "light",
+              "stop": 70,
+              "color": "#67b7c0",
+              "policy": "flexible",
+              "generatedColor": "#52bcc7",
+              "deltaE": 1.928343631696121
+            }
+          ]
+        },
+        "dark": {
+          "monotonic": true,
+          "minimumAdjacentDeltaE": 4.208178760815899,
+          "maximumAdjacentDeltaE": 18.14096851241298,
+          "maximumHueDrift": 1.6583374194378848,
+          "hueIdentityRisk": null,
+          "gamutMappedStops": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ],
+          "anchors": []
+        }
+      },
+      "red": {
+        "light": {
+          "monotonic": true,
+          "minimumAdjacentDeltaE": 4.124920605159643,
+          "maximumAdjacentDeltaE": 19.896679473359143,
+          "maximumHueDrift": 2.660931972798778,
+          "hueIdentityRisk": null,
+          "gamutMappedStops": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35
+          ],
+          "anchors": []
+        },
+        "dark": {
+          "monotonic": true,
+          "minimumAdjacentDeltaE": 4.2167617859264475,
+          "maximumAdjacentDeltaE": 19.896679473359143,
+          "maximumHueDrift": 2.4302080377908055,
+          "hueIdentityRisk": null,
+          "gamutMappedStops": [
+            5,
+            10,
+            15,
+            20
+          ],
+          "anchors": []
+        }
+      },
+      "green": {
+        "light": {
+          "monotonic": true,
+          "minimumAdjacentDeltaE": 4.243055032500091,
+          "maximumAdjacentDeltaE": 19.13154978272725,
+          "maximumHueDrift": 3.5426838044516558,
+          "hueIdentityRisk": null,
+          "gamutMappedStops": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "anchors": []
+        },
+        "dark": {
+          "monotonic": true,
+          "minimumAdjacentDeltaE": 4.217134230766577,
+          "maximumAdjacentDeltaE": 18.639066757439643,
+          "maximumHueDrift": 0.9409451006285963,
+          "hueIdentityRisk": null,
+          "gamutMappedStops": [],
+          "anchors": []
+        }
+      },
+      "purple": {
+        "light": {
+          "monotonic": true,
+          "minimumAdjacentDeltaE": 4.184324160403057,
+          "maximumAdjacentDeltaE": 18.804302803575112,
+          "maximumHueDrift": 0.761993425517403,
+          "hueIdentityRisk": null,
+          "gamutMappedStops": [],
+          "anchors": []
+        },
+        "dark": {
+          "monotonic": true,
+          "minimumAdjacentDeltaE": 4.184324160403057,
+          "maximumAdjacentDeltaE": 18.508186408773657,
+          "maximumHueDrift": 2.2422403736444494,
+          "hueIdentityRisk": null,
+          "gamutMappedStops": [],
+          "anchors": []
+        }
+      },
+      "yellow": {
+        "light": {
+          "monotonic": true,
+          "minimumAdjacentDeltaE": 4.2460390284546605,
+          "maximumAdjacentDeltaE": 18.136211777104993,
+          "maximumHueDrift": 9.238747646745594,
+          "hueIdentityRisk": null,
+          "gamutMappedStops": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ],
+          "anchors": []
+        },
+        "dark": {
+          "monotonic": true,
+          "minimumAdjacentDeltaE": 4.2460390284546605,
+          "maximumAdjacentDeltaE": 18.136211777104993,
+          "maximumHueDrift": 9.238747646745594,
+          "hueIdentityRisk": null,
+          "gamutMappedStops": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50
+          ],
+          "anchors": []
+        }
+      },
+      "navy": {
+        "light": {
+          "monotonic": true,
+          "minimumAdjacentDeltaE": 4.134921407747428,
+          "maximumAdjacentDeltaE": 18.99013115397212,
+          "maximumHueDrift": 2.2997255713618188,
+          "hueIdentityRisk": null,
+          "gamutMappedStops": [],
+          "anchors": []
+        },
+        "dark": {
+          "monotonic": true,
+          "minimumAdjacentDeltaE": 4.197155858017982,
+          "maximumAdjacentDeltaE": 18.658650297042513,
+          "maximumHueDrift": 1.8237545516395812,
+          "hueIdentityRisk": null,
+          "gamutMappedStops": [],
+          "anchors": []
+        }
+      }
+    },
+    "coordination": [
+      {
+        "mode": "light",
+        "stop": 50,
+        "closestFamilies": [
+          "Psi Purple",
+          "Navy"
+        ],
+        "minimumFamilyDeltaE": 5.625054214783061,
+        "strongestFamily": "Alert Red",
+        "weakestFamily": "XCOM Teal",
+        "chromaRatio": 2.0247321086266536
+      },
+      {
+        "mode": "dark",
+        "stop": 50,
+        "closestFamilies": [
+          "Psi Purple",
+          "Navy"
+        ],
+        "minimumFamilyDeltaE": 4.754211257590218,
+        "strongestFamily": "Alert Red",
+        "weakestFamily": "XCOM Teal",
+        "chromaRatio": 1.7079137681872876
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+/* AF Carplates Medium, the book's face for headings, box titles and table
+   heads (Checked in the PDF). Jet's purchased copy, converted to WOFF2/WOFF. */
+@font-face {
+  font-family: "AF Carplates";
+  src: url("./af-carplates-medium.woff2") format("woff2"), url("./af-carplates-medium.woff") format("woff");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,1604 @@
+{
+  "source": "XCOM: The Miniatures Game Core Rules (Modiphius), digital v021m",
+  "pageNote": "All page numbers are printed page numbers (PDF page minus 1).",
+  "terminology": {
+    "page": 12,
+    "text": [
+      "We use the terms “**character**”, “**figure**”, and “**unit**” interchangeably to refer to a single combatant. Such a figure can be an XCOM soldier, Alien, or Civilian.",
+      "When a rule refers to an “**XCOM figure**”, it means one of the figures controlled by the player. “**Alien**” always means the opposing forces, which may be the Alien invaders or EXALT.",
+      "When the rules say “**enemy**”, they mean an enemy relative to the figure in question. For the Aliens, both XCOM and Civilians are enemies, while, for XCOM, the Aliens are the enemies."
+    ]
+  },
+  "characterProfileSummary": {
+    "page": 14,
+    "text": "Each figure in the game has a profile which includes **Initiative**, **Speed**, **Combat Skill**, **Toughness**, **Morale**, **Will**, and **Armor**, all of which you will track on your squad’s roster sheet (see page 260)."
+  },
+  "statusEffects": [
+    {
+      "name": "Wounded",
+      "page": 14,
+      "text": "**Wounded:** Minor damage results in the figure being Wounded. This is the only status that can apply to a figure multiple times. Some players prefer to mark the number of wounds with a token or small die, showing the number of Wounds sustained, or it can be tracked on the roster sheet."
+    },
+    {
+      "name": "Down",
+      "page": 14,
+      "text": "**Down:** A figure goes Down when it takes a serious injury in battle. Place the figure prone (but be careful and gentle, so you don’t scuff your paint job)."
+    },
+    {
+      "name": "Panicked",
+      "page": 14,
+      "text": "**Panicked:** A figure Panics when it fails a Morale test (see page 65). You could avoid using a token by turning the figure to face away from the battle or by marking XCOM figures as Panicked on the roster sheet."
+    },
+    {
+      "name": "Dead",
+      "page": 14,
+      "text": "**Dead:** An Alien figure that has been removed from play due to damage is considered Dead. It takes no further part in the mission. Track how many Aliens are killed during a mission—either on the campaign sheet or by placing a suitable die on your roster sheet—as this often affects victory conditions."
+    },
+    {
+      "name": "In Good Order",
+      "page": 14,
+      "text": "**In Good Order:** A figure is In Good Order if it is on the table and not Down or Panicked. This is important for some Initiative purposes. Being Wounded does not prevent being In Good Order, neither do any other status effects applied during combat. Being the default state, a token is not required."
+    },
+    {
+      "name": "Casualty",
+      "page": 14,
+      "text": "**Casualty:** XCOM Operatives that are removed from play (and the table) due to enemy attacks are Casualties. Casualties are checked after the battle to determine their fate. In a campaign game, you may wish to keep a track of the names of XCOM Operatives lost in action during the campaign game so that you can reflect on your losses when the campaign is over."
+    }
+  ],
+  "profileStats": [
+    {
+      "key": "initiative",
+      "name": "Initiative",
+      "columnLabel": "Initiative",
+      "page": 21,
+      "text": "**Initiative:** Used to determine when a character acts during the current battle round. Only player-controlled figures have an Initiative score; the Aliens do not. For a typical XCOM recruit, they will have an Initiative rating of **4**."
+    },
+    {
+      "key": "speed",
+      "name": "Speed",
+      "columnLabel": "Speed",
+      "page": 21,
+      "text": "**Speed:** Agility and movement ability. This is the movement range in tabletop inches. A recruit has a Speed of **5”**."
+    },
+    {
+      "key": "combatSkill",
+      "name": "Combat Skill",
+      "columnLabel": "Combat",
+      "page": 21,
+      "text": "**Combat Skill:** Weapons training and cold killer instinct. You must roll this number or below to hit a target. For a recruit, this is a **5**."
+    },
+    {
+      "key": "toughness",
+      "name": "Toughness",
+      "columnLabel": "Toughn.",
+      "page": 21,
+      "text": "**Toughness:** Physical endurance, health, and ability to withstand pain and shock. You must roll this number or less to pass a Toughness test. New recruits have a Toughness of **4**."
+    },
+    {
+      "key": "morale",
+      "name": "Morale",
+      "columnLabel": "Morale",
+      "page": 21,
+      "text": "**Morale:** Discipline, courage, and self-sacrifice. You must roll this number or less to pass a Morale test. For new recruits, their initial Morale score is **5**."
+    },
+    {
+      "key": "will",
+      "name": "Will",
+      "columnLabel": "Will",
+      "page": 21,
+      "text": "**Will:** Determination, mental fortitude, and a bit of esoteric talent. This score is used when using and resisting psionics. At the start of the campaign, the Will score is not set for your operatives. This is instead determined as the game unfolds."
+    },
+    {
+      "key": "armor",
+      "name": "Armor",
+      "columnLabel": "Armor",
+      "page": 21,
+      "text": "**Armor:** Armored figures can attempt to deflect incoming attacks. Not all figures have Armor. For player figures, it depends on the equipment issued, while, for Aliens, it is part of their profile. Armor is tracked on the squad roster. You may also track it on the game table using the Armor Breach tokens included on the token sheet (also downloadable from the Modiphius website), adding one each time an Armor point is lost."
+    }
+  ],
+  "baseProfile": {
+    "page": 21,
+    "heading": "Base Operative Profile",
+    "text": "Each recruit begins with the following profile.",
+    "stats": {
+      "initiative": 4,
+      "speed": "5”",
+      "speedInches": 5,
+      "combatSkill": 5,
+      "toughness": 4,
+      "morale": 5,
+      "will": "—",
+      "armor": 1
+    },
+    "versusText": {
+      "page": 206,
+      "text": "All XCOM Operatives come with the basic starting troop profile."
+    },
+    "versusWill": {
+      "page": 206,
+      "heading": "WILL Scores",
+      "text": "For XCOM Operatives, **Will** is **4**. For Psi Operatives, **5**.",
+      "operative": 4,
+      "psiOperative": 5
+    },
+    "armorNote": {
+      "page": 96,
+      "text": "Each operative can wear one suit of armor. At the beginning of the campaign, Body Armor (see page 230) is available to all operatives."
+    },
+    "versusBaseStats": {
+      "initiative": 4,
+      "speedInches": 5,
+      "combatSkill": 5,
+      "toughness": 4,
+      "morale": 5,
+      "will": 4,
+      "armor": 1
+    },
+    "derivation": "Base Operative Profile (p21) gives Initiative 4, Speed 5”, Combat 5, Toughn. 4, Morale 5, Will —, Armor 1. Versus Will is set to 4 by the WILL Scores box (p206). Armor 1 is the base profile value; p96 says Body Armor is the default suit and p205 lists Body Armor as Free. Other armor suits change Armor and come from the armor data, not from this file."
+  },
+  "squadLeaderRules": [
+    {
+      "page": 40,
+      "heading": "Squad Leader",
+      "text": "One of your soldiers will be designated as a Squad Leader. If they are on the table and In Good Order, you may **roll one additional die** when rolling for Initiative."
+    },
+    {
+      "page": 40,
+      "text": "If your Squad Leader goes Down or becomes a Casualty, the command order is disrupted:"
+    },
+    {
+      "page": 40,
+      "text": "You do not receive a bonus Initiative die for the rest of the battle."
+    },
+    {
+      "page": 40,
+      "text": "Also, in the next battle round, you will receive **one fewer Initiative dice** than you normally would."
+    },
+    {
+      "page": 40,
+      "text": "**EXAMPLE:** In a squad of 6 operatives, you would receive 7 Initiative dice while your Squad Leader is present. If the first casualty was your Squad Leader, you would be reduced to 4 Initiative in the following battle round, and then 5 dice going forward (being further reduced as casualties occur)."
+    },
+    {
+      "page": 40,
+      "heading": "Look Out",
+      "text": "You can receive a bonus die both from Look Out and from Squad Leader presence, to a maximum of 2 additional dice for a regular Squad Leader. This bonus can increase as you get Squad Leaders of higher rank."
+    },
+    {
+      "page": 66,
+      "heading": "SQUAD LEADER",
+      "text": "XCOM Operatives are bolstered by the presence of their officers. If a figure testing Morale is **within 6”** of their **Squad Leader**, they count their Morale as being **1 point higher** than their profile states. This ability is increased in **both range and bonus awarded**, depending on the rank of the Squad Leader (see page 180)."
+    },
+    {
+      "page": 66,
+      "text": "The Squad Leader must be on the table and not Down or themselves Panicked to provide this bonus. Should the Squad Leader go Down, the ensuing Morale test is done at a **-1 penalty** (regardless of the rank of the Squad Leader)."
+    },
+    {
+      "page": 66,
+      "heading": "The Responsibility of Rank",
+      "text": "The Squad Leader benefits from their own Squad Leader bonus when In Good Order."
+    },
+    {
+      "page": 95,
+      "heading": "6.  Determine the Squad Leader",
+      "text": "Select any one of your operatives to be your Squad Leader for the mission. This affects the Initiative rolls and Morale tests during the battle."
+    },
+    {
+      "page": 95,
+      "text": "This must be the highest-ranking operative you are bringing along on the mission (see page 179), though you may choose if there are multiple operatives with the same rank. In that case, you can use any criteria you like, such as a favorite miniature or a particular battle history."
+    },
+    {
+      "page": 95,
+      "text": "When the Squad Leader becomes a Casualty, the next highest rank takes over but does not apply their benefits until the following round. If there are multiple operatives eligible due to having the same rank, you can select who takes over."
+    },
+    {
+      "page": 178,
+      "text": "To gain the advantage of improved Squad Leader range, the Squad Leader must be able to see the operative in question. Otherwise, the range is limited to 6” regardless of ranks, though the full bonus is always applied."
+    }
+  ],
+  "ranks": [
+    {
+      "id": "squaddie",
+      "name": "Squaddie",
+      "versusCost": 10,
+      "versusCostText": "10 points",
+      "versusStarred": false,
+      "promotionScore": "6+",
+      "squadLeaderRange": "6”",
+      "squadLeaderRangeInches": 6,
+      "squadLeaderMoraleBonus": 1,
+      "abilityCap": 6,
+      "notes": [
+        {
+          "page": 179,
+          "text": "Starting rank."
+        }
+      ],
+      "initiativeGainOnReaching": 0,
+      "page": 179,
+      "versusCostPage": 205,
+      "abilityCapFootnote": {
+        "page": 179,
+        "text": "*Gene Modded/MEC Trooper ability caps are one higher than their rank’s limit."
+      },
+      "stats": {
+        "initiative": 4,
+        "speedInches": 5,
+        "combatSkill": 5,
+        "toughness": 4,
+        "morale": 5,
+        "will": 4,
+        "armor": 1
+      },
+      "initiativeDiceAsSquadLeader": 1,
+      "initiativeDiceAsSquadLeaderPage": 40,
+      "derivation": "Squaddie: base profile (p21) with versus Will 4 (p206). Promotion table (p179) says Squaddie is the Starting rank and grants nothing else. Stats: Initiative 4, Speed 5, Combat 5, Toughness 4, Morale 5, Will 4, Armor 1."
+    },
+    {
+      "id": "corporal",
+      "name": "Corporal",
+      "versusCost": 12,
+      "versusCostText": "12 points",
+      "versusStarred": false,
+      "promotionScore": "7+",
+      "squadLeaderRange": "6”",
+      "squadLeaderRangeInches": 6,
+      "squadLeaderMoraleBonus": 1,
+      "abilityCap": 6,
+      "notes": [
+        {
+          "page": 179,
+          "text": "Upon reaching this rank, the operative increases their **Initiative** by **+1**."
+        }
+      ],
+      "initiativeGainOnReaching": 1,
+      "page": 179,
+      "versusCostPage": 205,
+      "abilityCapFootnote": {
+        "page": 179,
+        "text": "*Gene Modded/MEC Trooper ability caps are one higher than their rank’s limit."
+      },
+      "stats": {
+        "initiative": 5,
+        "speedInches": 5,
+        "combatSkill": 5,
+        "toughness": 4,
+        "morale": 5,
+        "will": 4,
+        "armor": 1
+      },
+      "initiativeDiceAsSquadLeader": 1,
+      "initiativeDiceAsSquadLeaderPage": 40,
+      "derivation": "Corporal: Squaddie stats plus the Corporal row of the Operative Promotion table (p179), ‘Upon reaching this rank, the operative increases their Initiative by +1.’ Applied because p206 says operatives selected at a higher rank receive any ability score improvements that would be awarded by reaching this rank. Initiative 4 + 1 = 5."
+    },
+    {
+      "id": "sergeant",
+      "name": "Sergeant",
+      "versusCost": 14,
+      "versusCostText": "14 points",
+      "versusStarred": false,
+      "promotionScore": "7+",
+      "squadLeaderRange": "8”",
+      "squadLeaderRangeInches": 8,
+      "squadLeaderMoraleBonus": 1,
+      "abilityCap": 6,
+      "notes": [],
+      "initiativeGainOnReaching": 0,
+      "page": 179,
+      "versusCostPage": 205,
+      "abilityCapFootnote": {
+        "page": 179,
+        "text": "*Gene Modded/MEC Trooper ability caps are one higher than their rank’s limit."
+      },
+      "stats": {
+        "initiative": 5,
+        "speedInches": 5,
+        "combatSkill": 5,
+        "toughness": 4,
+        "morale": 5,
+        "will": 4,
+        "armor": 1
+      },
+      "initiativeDiceAsSquadLeader": 1,
+      "initiativeDiceAsSquadLeaderPage": 40,
+      "derivation": "Sergeant: Corporal stats; the Sergeant row (p179) has no stat line. Initiative stays 5."
+    },
+    {
+      "id": "lieutenant",
+      "name": "Lieutenant",
+      "versusCost": 16,
+      "versusCostText": "16 points",
+      "versusStarred": true,
+      "promotionScore": "8+",
+      "squadLeaderRange": "10”",
+      "squadLeaderRangeInches": 10,
+      "squadLeaderMoraleBonus": 1,
+      "abilityCap": 7,
+      "notes": [
+        {
+          "page": 179,
+          "text": "Upon reaching this rank, the operative increases their **Initiative** by **+1**."
+        }
+      ],
+      "initiativeGainOnReaching": 1,
+      "page": 179,
+      "versusCostPage": 205,
+      "abilityCapFootnote": {
+        "page": 179,
+        "text": "*Gene Modded/MEC Trooper ability caps are one higher than their rank’s limit."
+      },
+      "versusStarFootnote": {
+        "page": 205,
+        "text": "*Maximum of one allowed."
+      },
+      "stats": {
+        "initiative": 6,
+        "speedInches": 5,
+        "combatSkill": 5,
+        "toughness": 4,
+        "morale": 5,
+        "will": 4,
+        "armor": 1
+      },
+      "initiativeDiceAsSquadLeader": 1,
+      "initiativeDiceAsSquadLeaderPage": 40,
+      "derivation": "Lieutenant: Sergeant stats plus the Lieutenant row (p179), Initiative +1. Initiative 5 + 1 = 6."
+    },
+    {
+      "id": "captain",
+      "name": "Captain",
+      "versusCost": 20,
+      "versusCostText": "20 points",
+      "versusStarred": true,
+      "promotionScore": "9+",
+      "squadLeaderRange": "10”",
+      "squadLeaderRangeInches": 10,
+      "squadLeaderMoraleBonus": 2,
+      "abilityCap": 7,
+      "notes": [
+        {
+          "page": 179,
+          "text": "No operative can be promoted past this rank unless you have constructed an Officer Training School."
+        }
+      ],
+      "initiativeGainOnReaching": 0,
+      "page": 179,
+      "versusCostPage": 205,
+      "abilityCapFootnote": {
+        "page": 179,
+        "text": "*Gene Modded/MEC Trooper ability caps are one higher than their rank’s limit."
+      },
+      "versusStarFootnote": {
+        "page": 205,
+        "text": "*Maximum of one allowed."
+      },
+      "stats": {
+        "initiative": 6,
+        "speedInches": 5,
+        "combatSkill": 5,
+        "toughness": 4,
+        "morale": 5,
+        "will": 4,
+        "armor": 1
+      },
+      "initiativeDiceAsSquadLeader": 1,
+      "initiativeDiceAsSquadLeaderPage": 40,
+      "derivation": "Captain: Lieutenant stats; the Captain row (p179) has no stat line, only the Officer Training School note. Initiative stays 6. No Step 8 Ability Score Increases (p180) are applied at any rank: those are post-mission rewards, not awarded by reaching a rank (see open questions)."
+    }
+  ],
+  "classes": [
+    {
+      "id": "rookie",
+      "name": "ROOKIE",
+      "type": "standard",
+      "page": 31,
+      "versusSelectable": false,
+      "description": {
+        "page": 31,
+        "text": "All XCOM Operatives begin the game as Rookies. The default loadout for Rookies is the Assault Rifle, Pistol, and Frag Grenade, but they may be allocated the following weapons as the squad gains access to them:"
+      },
+      "weaponText": [
+        {
+          "page": 31,
+          "text": "**Rifle:** Assault Rifle*, Laser Rifle, Light Plasma Rifle, or Plasma Rifle; plus"
+        },
+        {
+          "page": 31,
+          "text": "**Pistol:** Pistol*, Laser Pistol, or Plasma Pistol."
+        }
+      ],
+      "squadAbilities": [
+        {
+          "name": null,
+          "page": 31,
+          "text": "**Squad Ability:** Rookies do not receive a Squad Ability. They do not yet have the specialized training to take advantage of these."
+        }
+      ],
+      "classAbilities": [],
+      "rookieClassGear": {
+        "page": 22,
+        "heading": "Rookie Class Gear",
+        "text": "When taking to the field for the first time, each Rookie is armed with an **Assault Rifle**, **Pistol**, and one **Frag Grenade**. Later in the campaign, rookies can substitute their rifle and pistol for different weapons. You can then switch out the model used for the right gear. They can also substitute their grenade for an item from the Gear list as explained in **Lock and Load** (page 96)."
+      },
+      "lockAndLoad": {
+        "page": 96,
+        "lines": [
+          "Choice of Assault Rifle*, Laser Rifle, Light Plasma Rifle, Plasma Rifle",
+          "Choice of Pistol*, Laser Pistol, Plasma Pistol",
+          "1 grenade or Gear item"
+        ]
+      },
+      "loadout": {
+        "slots": [
+          {
+            "slot": "Rifle",
+            "choices": [
+              {
+                "name": "Assault Rifle",
+                "standardIssue": true
+              },
+              {
+                "name": "Laser Rifle",
+                "standardIssue": false
+              },
+              {
+                "name": "Light Plasma Rifle",
+                "standardIssue": false
+              },
+              {
+                "name": "Plasma Rifle",
+                "standardIssue": false
+              }
+            ]
+          },
+          {
+            "slot": "Pistol",
+            "choices": [
+              {
+                "name": "Pistol",
+                "standardIssue": true
+              },
+              {
+                "name": "Laser Pistol",
+                "standardIssue": false
+              },
+              {
+                "name": "Plasma Pistol",
+                "standardIssue": false
+              }
+            ]
+          },
+          {
+            "slot": "Grenade or Gear",
+            "text": {
+              "page": 96,
+              "text": "1 grenade or Gear item"
+            }
+          }
+        ]
+      },
+      "armor": {
+        "page": 97,
+        "text": "Except for the MEC Trooper Class, operatives of any Class can wear any type of armor. If you do not have any manufactured armor types available (such as at the beginning of the campaign), your operatives will wear the standard XCOM Body Armor (page 230)."
+      },
+      "statChanges": [],
+      "will": 4,
+      "willPage": 206
+    },
+    {
+      "id": "support",
+      "name": "SUPPORT",
+      "type": "standard",
+      "page": 32,
+      "versusSelectable": true,
+      "description": {
+        "page": 32,
+        "text": "The Support Operative manages the health of the squad and assists the rest of the squad in completing their mission tasks. They may be allocated the following weapons as the squad gains access to them:"
+      },
+      "weaponText": [
+        {
+          "page": 32,
+          "text": "**Rifle:** Assault Rifle*, Laser Rifle, Light Plasma Rifle, or Plasma Rifle; plus"
+        },
+        {
+          "page": 32,
+          "text": "**Pistol:** Pistol*, Laser Pistol, or Plasma Pistol."
+        }
+      ],
+      "squadAbilities": [
+        {
+          "name": "Sprint",
+          "page": 32,
+          "text": "**Squad Ability:** **Sprint**. The operative Moves an **additional 3”**."
+        }
+      ],
+      "classAbilities": [
+        {
+          "name": "Special Ability",
+          "page": 32,
+          "text": "**Special Ability:** When providing aid to XCOM Operatives who are Down due to combat injuries, Support Operatives succeed on a roll of **1-5** instead of the normal 1-3. Additionally, a Support Operative with a Medikit succeeds automatically with no roll required!"
+        },
+        {
+          "name": "Special Ability",
+          "page": 32,
+          "text": "**Special Ability:** Support Class can carry either a Smoke Grenade or Medikit in addition to one item of choice."
+        }
+      ],
+      "lockAndLoad": {
+        "page": 96,
+        "lines": [
+          "Choice of Assault Rifle*, Laser Rifle, Light Plasma Rifle, Plasma Rifle",
+          "Choice of Pistol*, Laser Pistol, Plasma Pistol",
+          "1 grenade or Gear item; May carry a Smoke Grenade or Medikit in addition to one item of choice."
+        ]
+      },
+      "loadout": {
+        "slots": [
+          {
+            "slot": "Rifle",
+            "choices": [
+              {
+                "name": "Assault Rifle",
+                "standardIssue": true
+              },
+              {
+                "name": "Laser Rifle",
+                "standardIssue": false
+              },
+              {
+                "name": "Light Plasma Rifle",
+                "standardIssue": false
+              },
+              {
+                "name": "Plasma Rifle",
+                "standardIssue": false
+              }
+            ]
+          },
+          {
+            "slot": "Pistol",
+            "choices": [
+              {
+                "name": "Pistol",
+                "standardIssue": true
+              },
+              {
+                "name": "Laser Pistol",
+                "standardIssue": false
+              },
+              {
+                "name": "Plasma Pistol",
+                "standardIssue": false
+              }
+            ]
+          },
+          {
+            "slot": "Grenade or Gear",
+            "text": {
+              "page": 96,
+              "text": "1 grenade or Gear item"
+            }
+          },
+          {
+            "slot": "Support extra",
+            "choices": [
+              {
+                "name": "Smoke Grenade"
+              },
+              {
+                "name": "Medikit"
+              }
+            ],
+            "text": {
+              "page": 96,
+              "text": "May carry a Smoke Grenade or Medikit in addition to one item of choice."
+            }
+          }
+        ]
+      },
+      "armor": {
+        "page": 97,
+        "text": "Except for the MEC Trooper Class, operatives of any Class can wear any type of armor. If you do not have any manufactured armor types available (such as at the beginning of the campaign), your operatives will wear the standard XCOM Body Armor (page 230)."
+      },
+      "statChanges": [],
+      "will": 4,
+      "willPage": 206
+    },
+    {
+      "id": "assault",
+      "name": "ASSAULT",
+      "type": "standard",
+      "page": 33,
+      "versusSelectable": true,
+      "description": {
+        "page": 33,
+        "text": "Assault Operatives prefer close range combat and often take the spearhead role during a fight. They may be allocated the following weapons as the squad gains access to them:"
+      },
+      "weaponText": [
+        {
+          "page": 33,
+          "text": "**Rifle:** Assault Rifle*, Shotgun*, Laser Rifle, Scatter Laser, Alloy Cannon, Light Plasma Rifle, or Plasma Rifle; plus"
+        },
+        {
+          "page": 33,
+          "text": "**Pistol:** Pistol*, Laser Pistol, or Plasma Pistol."
+        }
+      ],
+      "squadAbilities": [
+        {
+          "name": "Close Combat Specialist",
+          "page": 33,
+          "text": "**Squad Ability:** **Close Combat Specialist.** If an enemy is **within 4”**, you can **shoot twice** for one action."
+        },
+        {
+          "name": "Run and Gun",
+          "page": 33,
+          "text": "**Squad Ability:** **Run and Gun.** The Assault Class can Dash and then fire a weapon."
+        }
+      ],
+      "squadAbilityNote": {
+        "page": 33,
+        "text": "**NOTE:** The Assault Class has two squad abilities. You can activate only one per round."
+      },
+      "classAbilities": [],
+      "lockAndLoad": {
+        "page": 96,
+        "lines": [
+          "Choice of Assault Rifle*, Laser Rifle, Light Plasma Rifle, Plasma Rifle, Shotgun*, Scatter Laser, Alloy Cannon",
+          "Choice of Pistol*, Laser Pistol, Plasma Pistol",
+          "1 grenade or Gear item"
+        ]
+      },
+      "loadout": {
+        "slots": [
+          {
+            "slot": "Rifle",
+            "choices": [
+              {
+                "name": "Assault Rifle",
+                "standardIssue": true
+              },
+              {
+                "name": "Shotgun",
+                "standardIssue": true
+              },
+              {
+                "name": "Laser Rifle",
+                "standardIssue": false
+              },
+              {
+                "name": "Scatter Laser",
+                "standardIssue": false
+              },
+              {
+                "name": "Alloy Cannon",
+                "standardIssue": false
+              },
+              {
+                "name": "Light Plasma Rifle",
+                "standardIssue": false
+              },
+              {
+                "name": "Plasma Rifle",
+                "standardIssue": false
+              }
+            ]
+          },
+          {
+            "slot": "Pistol",
+            "choices": [
+              {
+                "name": "Pistol",
+                "standardIssue": true
+              },
+              {
+                "name": "Laser Pistol",
+                "standardIssue": false
+              },
+              {
+                "name": "Plasma Pistol",
+                "standardIssue": false
+              }
+            ]
+          },
+          {
+            "slot": "Grenade or Gear",
+            "text": {
+              "page": 96,
+              "text": "1 grenade or Gear item"
+            }
+          }
+        ]
+      },
+      "armor": {
+        "page": 97,
+        "text": "Except for the MEC Trooper Class, operatives of any Class can wear any type of armor. If you do not have any manufactured armor types available (such as at the beginning of the campaign), your operatives will wear the standard XCOM Body Armor (page 230)."
+      },
+      "statChanges": [],
+      "will": 4,
+      "willPage": 206
+    },
+    {
+      "id": "sniper",
+      "name": "SNIPER",
+      "type": "standard",
+      "page": 34,
+      "versusSelectable": true,
+      "description": {
+        "page": 34,
+        "text": "Snipers engage the enemy at long range, picking off priority targets that the rest of the squad has identified. They may be allocated the following weapons as the squad gains access to them:"
+      },
+      "weaponText": [
+        {
+          "page": 34,
+          "text": "**Rifle:** Sniper Rifle*, Laser Sniper Rifle, or Plasma Sniper Rifle; plus"
+        },
+        {
+          "page": 34,
+          "text": "**Pistol:** Pistol*, Laser Pistol, or Plasma Pistol."
+        }
+      ],
+      "squadAbilities": [
+        {
+          "name": "Snapshot",
+          "page": 34,
+          "text": "**Squad Ability:** **Snapshot.** When activated the Sniper can move and fire a Sniper Rifle, Laser Sniper Rifle or Plasma Sniper Rifle but do not receive any hit bonuses from the weapon."
+        }
+      ],
+      "classAbilities": [],
+      "lockAndLoad": {
+        "page": 97,
+        "lines": [
+          "Choice of Sniper Rifle*, Laser Sniper Rifle, Plasma Sniper Rifle",
+          "Choice of Pistol*, Laser Pistol, Plasma Pistol",
+          "1 grenade or Gear item"
+        ]
+      },
+      "loadout": {
+        "slots": [
+          {
+            "slot": "Rifle",
+            "choices": [
+              {
+                "name": "Sniper Rifle",
+                "standardIssue": true
+              },
+              {
+                "name": "Laser Sniper Rifle",
+                "standardIssue": false
+              },
+              {
+                "name": "Plasma Sniper Rifle",
+                "standardIssue": false
+              }
+            ]
+          },
+          {
+            "slot": "Pistol",
+            "choices": [
+              {
+                "name": "Pistol",
+                "standardIssue": true
+              },
+              {
+                "name": "Laser Pistol",
+                "standardIssue": false
+              },
+              {
+                "name": "Plasma Pistol",
+                "standardIssue": false
+              }
+            ]
+          },
+          {
+            "slot": "Grenade or Gear",
+            "text": {
+              "page": 96,
+              "text": "1 grenade or Gear item"
+            }
+          }
+        ]
+      },
+      "armor": {
+        "page": 97,
+        "text": "Except for the MEC Trooper Class, operatives of any Class can wear any type of armor. If you do not have any manufactured armor types available (such as at the beginning of the campaign), your operatives will wear the standard XCOM Body Armor (page 230)."
+      },
+      "statChanges": [],
+      "will": 4,
+      "willPage": 206
+    },
+    {
+      "id": "heavy",
+      "name": "HEAVY",
+      "type": "standard",
+      "page": 35,
+      "versusSelectable": true,
+      "description": {
+        "page": 35,
+        "text": "The Heavy provides powerful firepower to pin down and eliminate enemy forces during the firefight. They may be allocated the following weapons as the squad gains access to them:"
+      },
+      "weaponText": [
+        {
+          "page": 35,
+          "text": "**Heavy Weapon:** Light Machine Gun*, Heavy Laser, or Heavy Plasma Gun; plus"
+        },
+        {
+          "page": 35,
+          "text": "**Launcher:** A single shot with a Rocket Launcher* or Blaster Launcher."
+        },
+        {
+          "page": 35,
+          "text": "**Pistol:** None."
+        }
+      ],
+      "squadAbilities": [
+        {
+          "name": "Suppression",
+          "page": 35,
+          "text": "**Squad Ability:** **Suppression**. Any Alien targeted by the Heavy suffers a **-2 hit** penalty when they are next activated. This ability does not apply if the Heavy is using an Explosive weapon.\nPlace a **Suppression token** next to the affected target(s) to avoid losing track, particularly if the ability is used in the Slow Actions Phase. Remove the Suppression token when the alien completes an activation.\nIf firing a weapon with 2 shots such as the light machine gun, both targets are Suppressed."
+        }
+      ],
+      "classAbilities": [
+        {
+          "name": "Slow",
+          "page": 35,
+          "text": "**Slow:** Upon promotion to this Class, reduce Movement by 1."
+        }
+      ],
+      "lockAndLoad": {
+        "page": 97,
+        "lines": [
+          "Choice of Light Machine Gun*, Heavy Laser, Heavy Plasma Gun",
+          "Choice of Rocket Launcher*, Blaster Launcher",
+          "1 grenade or Gear item"
+        ]
+      },
+      "loadout": {
+        "slots": [
+          {
+            "slot": "Heavy Weapon",
+            "choices": [
+              {
+                "name": "Light Machine Gun",
+                "standardIssue": true
+              },
+              {
+                "name": "Heavy Laser",
+                "standardIssue": false
+              },
+              {
+                "name": "Heavy Plasma Gun",
+                "standardIssue": false
+              }
+            ]
+          },
+          {
+            "slot": "Launcher",
+            "choices": [
+              {
+                "name": "Rocket Launcher",
+                "standardIssue": true
+              },
+              {
+                "name": "Blaster Launcher",
+                "standardIssue": false
+              }
+            ]
+          },
+          {
+            "slot": "Grenade or Gear",
+            "text": {
+              "page": 96,
+              "text": "1 grenade or Gear item"
+            }
+          }
+        ]
+      },
+      "armor": {
+        "page": 97,
+        "text": "Except for the MEC Trooper Class, operatives of any Class can wear any type of armor. If you do not have any manufactured armor types available (such as at the beginning of the campaign), your operatives will wear the standard XCOM Body Armor (page 230)."
+      },
+      "statChanges": [
+        {
+          "stat": "speedInches",
+          "change": -1,
+          "page": 35,
+          "source": "Slow"
+        }
+      ],
+      "derivation": "Slow (p35) reduces Movement by 1. The profile stat for movement is Speed (p21, ‘This is the movement range in tabletop inches’), so Speed 5” becomes 4” at every rank.",
+      "will": 4,
+      "willPage": 206
+    },
+    {
+      "id": "mec",
+      "name": "MEC TROOPER",
+      "type": "special",
+      "page": 36,
+      "versusSelectable": true,
+      "versusUpgradeCost": 10,
+      "versusUpgradeCostText": "+10 points",
+      "versusUpgradeCostPage": 205,
+      "versusStarred": false,
+      "description": {
+        "page": 36,
+        "text": "The MEC Trooper (Mechanized Exoskeletal Cybersuit) is a Special Class that can be developed in the campaign once the Cybernetics Lab facility has been developed and constructed (see page 196). When a character becomes a MEC Trooper, they no longer belong to their original Standard Class. This replaces all Class abilities they had previously. They may be allocated the following weapons as the squad gains access to them:"
+      },
+      "weaponText": [
+        {
+          "page": 36,
+          "text": "**Weapon 1:** Minigun, Railgun, or Particle Cannon; plus"
+        },
+        {
+          "page": 36,
+          "text": "**Weapon 2:** Kinetic Strike Module, Flamethrower, or Grenade Launcher."
+        }
+      ],
+      "squadAbilities": [
+        {
+          "name": "Collateral Damage",
+          "page": 36,
+          "text": "**Squad Ability:** **Collateral Damage**. The MEC Trooper destroys one piece of Cover the target is protected by. This must be the closest Cover to the target figure."
+        }
+      ],
+      "classAbilities": [],
+      "note": {
+        "page": 36,
+        "text": "**NOTE:** MEC Troopers are described in more detail on page 196."
+      },
+      "labText": [
+        {
+          "page": 196,
+          "text": "To become a MEC Trooper, the operative must have a Class other than Rookie. They cannot have the Psionic or Gene Modded operative Special Classes, and once an operative undergoes cybernetic modification, they can never undergo Psionic Training or Gene Modding."
+        },
+        {
+          "page": 196,
+          "text": "MEC Trooper is a Special Class that provides them with MEC Trooper benefits discussed below."
+        },
+        {
+          "page": 196,
+          "text": "The Cybernetics Lab can only modify a single operative per campaign turn, and you cannot deploy two MEC Troopers in the same mission."
+        },
+        {
+          "page": 196,
+          "heading": "THE BENEFITS OF BEING CYBERNETIC",
+          "text": "MEC Troopers receive the following enhancements to their existing profile:"
+        },
+        {
+          "page": 196,
+          "text": "**Toughness +2**"
+        },
+        {
+          "page": 196,
+          "text": "**Armor rating of 4**"
+        },
+        {
+          "page": 196,
+          "text": "**Will +1**"
+        },
+        {
+          "page": 196,
+          "text": "**Morale +1**"
+        },
+        {
+          "page": 196,
+          "text": "Their ability scores now cap out one higher than their rank normally allows (including a maximum of **9** if they are a Colonel)."
+        },
+        {
+          "page": 196,
+          "text": "However, they cannot wear any kind of armor and lose the ability to use any gear. They can use only **MEC weapons** going forward and cannot be turned back into a regular operative."
+        },
+        {
+          "page": 196,
+          "text": "MEC Troopers continue gaining experience and can gain promotions. However, due to their cybernetic nature, expectations are also high: MEC Troopers must apply a **-1 penalty** to all promotion rolls."
+        }
+      ],
+      "lockAndLoad": {
+        "page": 97,
+        "lines": [
+          "Choice of Minigun*, Railgun, Particle Cannon",
+          "Choice of Kinetic Strike Module, Flamethrower, Grenade Launcher",
+          "May not carry any Gear items"
+        ]
+      },
+      "loadout": {
+        "replacesStandardLoadout": true,
+        "slots": [
+          {
+            "slot": "Weapon 1",
+            "choices": [
+              {
+                "name": "Minigun",
+                "standardIssue": true,
+                "standardIssueSource": "p97 marks Minigun*; p36 does not"
+              },
+              {
+                "name": "Railgun",
+                "standardIssue": false
+              },
+              {
+                "name": "Particle Cannon",
+                "standardIssue": false
+              }
+            ]
+          },
+          {
+            "slot": "Weapon 2",
+            "choices": [
+              {
+                "name": "Kinetic Strike Module",
+                "standardIssue": false
+              },
+              {
+                "name": "Flamethrower",
+                "standardIssue": false
+              },
+              {
+                "name": "Grenade Launcher",
+                "standardIssue": false
+              }
+            ]
+          }
+        ],
+        "gear": {
+          "page": 97,
+          "text": "May not carry any Gear items"
+        }
+      },
+      "armor": {
+        "page": 97,
+        "text": "An operative can wear only a single suit of armor. MEC Troopers have their armor built into them and cannot be given a separate armor suit."
+      },
+      "abilityCapBonus": 1,
+      "abilityCapBonusPage": 179,
+      "statChanges": [
+        {
+          "stat": "toughness",
+          "change": 2,
+          "page": 196
+        },
+        {
+          "stat": "armor",
+          "set": 4,
+          "page": 196
+        },
+        {
+          "stat": "will",
+          "change": 1,
+          "page": 196,
+          "status": "see open questions (versus Will)"
+        },
+        {
+          "stat": "morale",
+          "change": 1,
+          "page": 196
+        }
+      ],
+      "derivation": "p196 lists the MEC enhancements to ‘their existing profile’: Toughness +2, Armor rating of 4, Will +1, Morale +1. Applied on top of the rank stats. Will: versus base Will 4 (p206) plus 1 = 5 is unconfirmed (open question).",
+      "will": 5,
+      "willPage": [
+        196,
+        206
+      ]
+    },
+    {
+      "id": "psi",
+      "name": "PSI OPERATIVE",
+      "type": "special",
+      "page": 37,
+      "versusSelectable": true,
+      "versusUpgradeCost": 10,
+      "versusUpgradeCostText": "+10 points",
+      "versusUpgradeCostPage": 205,
+      "versusStarred": true,
+      "versusStarFootnote": {
+        "page": 205,
+        "text": "*Maximum of one allowed."
+      },
+      "description": {
+        "page": 37,
+        "text": "An operative can become a Psionic in addition to their Standard Class. This option becomes available in the campaign game once the Psionics Lab facility has been constructed."
+      },
+      "note": {
+        "page": 37,
+        "text": "**NOTE:** This operative retains their original nickname."
+      },
+      "squadAbilities": [
+        {
+          "name": null,
+          "page": 37,
+          "text": "**Squad Ability:** Psi Operatives retain the Squad Ability of their original Class and gain **psionic abilities**. Psi Operatives using their Psionic abilities does not count as using a Squad Ability for the game turn, but you cannot use the Psi Operative’s Squad Ability and psionic ability during the same activation."
+        }
+      ],
+      "classAbilities": [
+        {
+          "name": "Psionic abilities",
+          "page": 68,
+          "text": "Psi Operatives have access to each of the following psionic abilities and can choose which one they want to use each activation. However, the same ability cannot be used in two consecutive battle rounds.",
+          "abilities": [
+            "PSI INSPIRATION",
+            "PSI PANIC",
+            "MIND CONTROL"
+          ]
+        }
+      ],
+      "labText": [
+        {
+          "page": 194,
+          "text": "Once a character’s Will has been established, the Psionics Lab can be used to train them as a **Psi Operative**. Note: Psionics cannot be MEC Troopers or Gene Modded, and receiving Psionic Training prevents the soldier from acquiring these Special Classes later."
+        },
+        {
+          "page": 194,
+          "text": "The figure’s **Will** score is raised by **+1 point** upon receiving Psionic Training. Add this to the existing score if the soldier already has a Will score. If you just generated the score, the **+1** is added to the score in the table above."
+        },
+        {
+          "page": 194,
+          "text": "The Psionic can now use psionic abilities in combat and has access to all three options immediately (see page 68)."
+        },
+        {
+          "page": 194,
+          "text": "Psi Operatives continue gaining experience and promotions normally. Their maximum Will score becomes **8** (as opposed to the normal maximum of 6 for non-psionic operatives), regardless of rank."
+        }
+      ],
+      "lockAndLoad": {
+        "page": 97,
+        "lines": [
+          "Psi Operatives have the same weapon and gear options as their original Standard Class."
+        ]
+      },
+      "loadout": {
+        "sameAsStandardClass": true
+      },
+      "armor": {
+        "page": 97,
+        "text": "Except for the MEC Trooper Class, operatives of any Class can wear any type of armor. If you do not have any manufactured armor types available (such as at the beginning of the campaign), your operatives will wear the standard XCOM Body Armor (page 230)."
+      },
+      "statChanges": [
+        {
+          "stat": "will",
+          "set": 5,
+          "page": 206
+        }
+      ],
+      "derivation": "Versus WILL Scores box (p206): ‘For Psi Operatives, 5.’ Used as the Psi Operative’s Will. The campaign +1 from Psionic Training (p194) is not added on top (open question).",
+      "will": 5,
+      "willPage": 206
+    },
+    {
+      "id": "geneModded",
+      "name": "GENE MODDED",
+      "type": "special",
+      "page": 37,
+      "versusSelectable": true,
+      "versusUpgradeCost": 2,
+      "versusUpgradeCostText": "+2 points",
+      "versusUpgradeCostPage": 205,
+      "versusStarred": false,
+      "description": {
+        "page": 37,
+        "text": "An operative can become Gene Modded in addition to their Standard Class. This option becomes available in the campaign game after the Genetics Lab has been developed. This provides an upgraded troop profile as explained on page 195."
+      },
+      "note": {
+        "page": 37,
+        "text": "**NOTE:** This operative retains their original nickname."
+      },
+      "squadAbilities": [
+        {
+          "name": null,
+          "page": 37,
+          "text": "**Squad Ability:** Gene Modded operatives retain their original Squad Ability."
+        }
+      ],
+      "classAbilities": [
+        {
+          "name": "Revive",
+          "page": 195,
+          "text": "If a Gene Modded operative goes Down, the die range to revive them is **increased by 1**, representing their improved physical conditioning and superior recovery features."
+        }
+      ],
+      "labText": [
+        {
+          "page": 195,
+          "text": "To be Gene Modded, the operative must have a Class other than Rookie. They cannot be a Psionic or MEC Trooper, and Gene Modding the operative prevents them from ever receiving Psionic Training or MEC modifications."
+        },
+        {
+          "page": 195,
+          "heading": "BENEFITS OF BEING GENE MODDED",
+          "text": "Once Gene Modded, increase the **Initiative**, **Speed**, **Toughness**, and **Morale** of the operative by **+1 point each**. Use your roster sheet to keep track of which soldiers have been modified. A soldier can only be modified once."
+        },
+        {
+          "page": 195,
+          "text": "Gene Modded operatives continue to gain promotions and improve their ability scores."
+        },
+        {
+          "page": 195,
+          "text": "Their ability scores now cap out one higher than their rank normally allows (including a maximum of 9 if they are a Colonel)."
+        }
+      ],
+      "lockAndLoad": {
+        "page": 97,
+        "lines": [
+          "Gene Modded operatives have the same weapon and gear options as their original Standard Class."
+        ]
+      },
+      "loadout": {
+        "sameAsStandardClass": true
+      },
+      "armor": {
+        "page": 97,
+        "text": "Except for the MEC Trooper Class, operatives of any Class can wear any type of armor. If you do not have any manufactured armor types available (such as at the beginning of the campaign), your operatives will wear the standard XCOM Body Armor (page 230)."
+      },
+      "abilityCapBonus": 1,
+      "abilityCapBonusPage": 179,
+      "statChanges": [
+        {
+          "stat": "initiative",
+          "change": 1,
+          "page": 195
+        },
+        {
+          "stat": "speedInches",
+          "change": 1,
+          "page": 195
+        },
+        {
+          "stat": "toughness",
+          "change": 1,
+          "page": 195
+        },
+        {
+          "stat": "morale",
+          "change": 1,
+          "page": 195
+        }
+      ],
+      "derivation": "p195: +1 point each to Initiative, Speed, Toughness and Morale, applied on top of the rank stats and the Standard Class changes (a Gene Modded Heavy goes 4” to 5”).",
+      "will": 4,
+      "willPage": 206
+    }
+  ],
+  "psionicAbilities": {
+    "page": 67,
+    "intro": [
+      {
+        "page": 67,
+        "text": "If an XCOM figure has psionic abilities, they are activated through the **Use Ability** action. Alien Psionics automatically **use their psionic ability as well as performing a normal action** during their activation. A Psionic can target any enemy they can see (even if there are intervening models) as well as any enemy visible to another member of the squad. There is otherwise no limit to the range of psionic attacks, and they are not affected by any intervening terrain, as long as the target is valid as per the above conditions."
+      },
+      {
+        "page": 67,
+        "heading": "Resisting Psionics",
+        "text": "Any figure struck by a psionic attack may attempt to resist it. This does not cost an action and does not affect or otherwise prevent the figure acting."
+      },
+      {
+        "page": 67,
+        "text": "Attacker and defender each roll a **D10**, adding their **Will** to their die roll. If the attacker’s score is **equal to or greater** than the defender’s, the psionic attack is effective. If the attacker’s score is lower than the defenders, the attack has failed with no effect."
+      },
+      {
+        "page": 67,
+        "text": "Targets that are Panicked must apply a **-1 penalty** to their roll, making them more susceptible to attacks. This penalty only applies if the target is Panicked at the time the psionic attack occurs, not if they were Panicked earlier in the battle round but currently have recovered. Wounds do not affect Will."
+      },
+      {
+        "page": 67,
+        "text": "Psionics cannot target an XCOM Operative that is Down and neither can Downed Operatives use psionics."
+      },
+      {
+        "page": 68,
+        "heading": "Psionic Abilities",
+        "text": "Psi Operatives have access to each of the following psionic abilities and can choose which one they want to use each activation. However, the same ability cannot be used in two consecutive battle rounds."
+      },
+      {
+        "page": 69,
+        "heading": "Psionics and Mechanical Targets",
+        "text": "Psionic abilities have no effect on purely mechanical targets, including the SHIV, Cyberdisc, Drone, Seeker, Sectopod, and Mechtoid."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "PSI INSPIRATION",
+        "page": 68,
+        "text": "This removes Panic from the target figure. For the rest of the current and all of the following battle round, the target figure has a **+1 modifier** to their **Will and Morale** scores. Place an **Inspiration token** by the figure to help remind you."
+      },
+      {
+        "name": "PSI PANIC",
+        "page": 68,
+        "text": "The target figure enters Panic. This has no effect on mechanical foes. This has no effect if the target is already Panicked.\nNote that this ability does affect figures with a Morale score of 10 or above. Such a figure normally passes all Morale tests automatically, but as this ability is not a Morale test, it applies normally."
+      },
+      {
+        "name": "MIND CONTROL",
+        "page": 68,
+        "text": "**This attack has a -1 difficulty modifier** to the effective Will score (XCOM only) when using the power.\nIf the target fails to resist, it falls under the mental control of the Psionic exactly as if the mind controlled figure is on the same side as the Psionic. The target can immediately activate as directed by the Psionic, moving and firing, but not using Squad and Alien Abilities. The target is then marked as Panicked."
+      }
+    ]
+  },
+  "squadAbilityRules": {
+    "page": 31,
+    "heading": "Squad Abilities",
+    "text": [
+      "Each Class has a unique **Squad Ability**. Once per battle round, you may select a single operative in your squad that uses a Squad Ability; this represents one of your operatives exercising their initiative and picking the vital moment to make an impact on the battle.",
+      "You are free to pick the same operative each round or pick different operatives depending on what is the most useful option at that moment, but only one operative can use their Squad Ability each round.",
+      "You can use the Squad Ability at any point during your battle round when the operative in question is active. **Squad Abilities do not require an action to be spent.** The operative can perform all their normal activities as part of the same activation."
+    ]
+  },
+  "weaponRules": {
+    "page": 30,
+    "text": [
+      "Each Class comes with certain weapon options. The specific weapons an operative can take with them on a mission will depend on the weapons available to the squad at the time; equipment is never ‘owned’ by an individual operative and can be assigned to new operatives between missions. However, each Class is trained to maximum efficiency in only some weapons and can only choose between those types, if available.",
+      "Weapons marked in this chapter with * are Standard-issue weapons available at the start of the campaign and can always be selected in any number.",
+      "The other weapons are in italics. These must be manufactured in the campaign game before they become available, and you only have as many available as you have manufactured."
+    ],
+    "lockAndLoad": [
+      {
+        "page": 96,
+        "text": "Remember that each Class can only use certain weapons and you must obey these rules. For example, a Support Operative cannot be given a Heavy Plasma Gun. The available weapon options are listed below. See page 54 for details of each weapon."
+      },
+      {
+        "page": 96,
+        "text": "Each operative can wear one suit of armor. At the beginning of the campaign, Body Armor (see page 230) is available to all operatives."
+      },
+      {
+        "page": 97,
+        "heading": "ARMOR",
+        "text": "Except for the MEC Trooper Class, operatives of any Class can wear any type of armor. If you do not have any manufactured armor types available (such as at the beginning of the campaign), your operatives will wear the standard XCOM Body Armor (page 230)."
+      },
+      {
+        "page": 97,
+        "text": "An operative can wear only a single suit of armor. MEC Troopers have their armor built into them and cannot be given a separate armor suit."
+      }
+    ]
+  },
+  "selectionRules": [
+    {
+      "page": 204,
+      "text": "When in PvP mode, players do not use any operatives from their regular campaign games. Instead, forces for both sides are selected using a points system."
+    },
+    {
+      "page": 204,
+      "text": "One player selects the models they would like to use, then tallies the total points value of each selected model and weapon, based on the following tables. The other player can then assemble a force using no more than this total number of points. You must assemble your force without knowing which specific units your opponent selected for their force."
+    },
+    {
+      "page": 206,
+      "heading": "XCOM Force Selection in PvP Mode",
+      "text": "All XCOM Operatives come with the basic starting troop profile. Operatives selected at a higher rank receive any ability score improvements that would be awarded by reaching this rank."
+    },
+    {
+      "page": 206,
+      "text": "You can select any Standard Class you like (Support, Heavy, Sniper, and Assault) but cannot take a second of any Class until you have selected one of each. For example, to have a second Heavy you must have one each of Support, Sniper, and Assault."
+    },
+    {
+      "page": 206,
+      "heading": "WILL Scores",
+      "text": "For XCOM Operatives, **Will** is **4**. For Psi Operatives, **5**."
+    },
+    {
+      "page": 205,
+      "heading": "XCOM OPERATIVE COSTS",
+      "text": "Lieutenant* 16 points; Captain* 20 points",
+      "footnote": "*Maximum of one allowed.",
+      "layoutNote": "The footnote is printed under the OPERATIVE UPGRADE COSTS table (right column), level with the Captain row of XCOM OPERATIVE COSTS. Starred entries: Lieutenant*, Captain*, Psi Operative*."
+    }
+  ],
+  "openQuestions": [
+    {
+      "id": "max-one-scope",
+      "pages": [
+        205
+      ],
+      "text": "*Maximum of one allowed.",
+      "question": "Starred entries are Lieutenant*, Captain* (XCOM OPERATIVE COSTS) and Psi Operative* (OPERATIVE UPGRADE COSTS); the footnote is printed once, under the upgrade table. Does it mean at most one of each starred entry (one Lieutenant, one Captain, one Psi Operative), or one starred entry in total (one officer of Lieutenant or Captain rank)? And does the one footnote cover both tables?"
+    },
+    {
+      "id": "rookies-in-versus",
+      "pages": [
+        31,
+        179,
+        205,
+        206
+      ],
+      "text": "p31 lists ROOKIE under Standard Classes. p206: “You can select any Standard Class you like (Support, Heavy, Sniper, and Assault)”. p205 costs start at Squaddie 10 points.",
+      "question": "Can Rookies be taken in versus? No Rookie cost exists and p206 names only four classes, but p31 calls Rookie a Standard Class. Built as not selectable."
+    },
+    {
+      "id": "rank-improvements",
+      "pages": [
+        179,
+        180,
+        206
+      ],
+      "text": "Operatives selected at a higher rank receive any ability score improvements that would be awarded by reaching this rank.",
+      "question": "Only the Initiative +1 lines on p179 (Corporal, Lieutenant) are tied to reaching a rank, so only those were applied. Step 8 Ability Score Increases (p180) are post-mission and were not applied. Is that the intent, and does the Ability Cap column have any use in versus?"
+    },
+    {
+      "id": "mec-will",
+      "pages": [
+        196,
+        206
+      ],
+      "text": "For XCOM Operatives, Will is 4. For Psi Operatives, 5. (p206); Will +1 (p196)",
+      "question": "Does a versus MEC Trooper get Will 5 (4 + the p196 Will +1) or the flat versus Will 4?",
+      "status": "settled",
+      "ruling": "MEC Will is 5: the versus Will of 4 plus the MEC Will +1 (p196).",
+      "settledBy": "Book re-read, see notes/RULINGS.md"
+    },
+    {
+      "id": "psi-will",
+      "pages": [
+        194,
+        206
+      ],
+      "text": "The figure’s Will score is raised by +1 point upon receiving Psionic Training. (p194); For Psi Operatives, 5. (p206)",
+      "question": "Is the versus Psi Will 5 final, or is the p194 +1 added on top? Built as 5 final."
+    },
+    {
+      "id": "mec-class-count",
+      "pages": [
+        36,
+        206
+      ],
+      "text": "When a character becomes a MEC Trooper, they no longer belong to their original Standard Class. This replaces all Class abilities they had previously.",
+      "question": "In versus, does a MEC Trooper still count as its original Standard Class for “cannot take a second of any Class until you have selected one of each”? Does a MEC built from a Heavy keep Slow (Speed -1)? Does the MEC still need a Standard Class bought under it at all?"
+    },
+    {
+      "id": "mec-limit",
+      "pages": [
+        196
+      ],
+      "text": "you cannot deploy two MEC Troopers in the same mission.",
+      "question": "Does this campaign limit apply to versus? p205 does not star MEC Trooper."
+    },
+    {
+      "id": "mec-weapon-2-cost",
+      "pages": [
+        36,
+        97,
+        205
+      ],
+      "text": "Weapon 2: Kinetic Strike Module, Flamethrower, or Grenade Launcher. (p36); MEC WEAPONS: Minigun +5 points, Railgun +8 points, Particle Cannon +12 points (p205)",
+      "question": "p205 gives no versus cost for any Weapon 2 option. Is Weapon 2 free, unavailable, or optional in versus?",
+      "status": "settled",
+      "ruling": "Weapon 2 has no versus cost, so it cannot be bought. A MEC fields Weapon 1 only (\"as the squad gains access to them\", p36).",
+      "settledBy": "Book re-read, see notes/RULINGS.md"
+    },
+    {
+      "id": "mec-minigun-star",
+      "pages": [
+        36,
+        97
+      ],
+      "text": "Weapon 1: Minigun, Railgun, or Particle Cannon (p36, no star); Choice of Minigun*, Railgun, Particle Cannon (p97, starred)",
+      "question": "The two lists disagree on whether the Minigun is Standard-issue. In versus it costs +5 points either way (p205).",
+      "status": "settled",
+      "ruling": "Standard-issue is not free in versus; the Minigun costs +5 (p205), like the other priced Standard-issue weapons.",
+      "settledBy": "Book re-read, see notes/RULINGS.md"
+    },
+    {
+      "id": "special-class-combos",
+      "pages": [
+        194,
+        195,
+        196
+      ],
+      "text": "Note: Psionics cannot be MEC Troopers or Gene Modded, and receiving Psionic Training prevents the soldier from acquiring these Special Classes later. (p194)",
+      "question": "Does this campaign exclusivity apply in versus (one Special Class per operative)? Built as exclusive."
+    },
+    {
+      "id": "heavy-slow-term",
+      "pages": [
+        21,
+        35
+      ],
+      "text": "Slow: Upon promotion to this Class, reduce Movement by 1.",
+      "question": "The profile stat is Speed, not Movement. Built as Speed 5” to 4”."
+    },
+    {
+      "id": "heavy-launcher",
+      "pages": [
+        35,
+        97,
+        205
+      ],
+      "text": "Launcher: A single shot with a Rocket Launcher* or Blaster Launcher. (p35); Choice of Rocket Launcher*, Blaster Launcher (p97)",
+      "question": "Is the launcher mandatory for a versus Heavy (Rocket Launcher +2 points), or optional? Is the Light Machine Gun (+5 points) mandatory? Versus Heavies cost more than other classes with no free weapon."
+    },
+    {
+      "id": "gear-slot-optional",
+      "pages": [
+        22,
+        96,
+        205
+      ],
+      "text": "1 grenade or Gear item",
+      "question": "Is the grenade or Gear item optional in versus (Frag Grenade +1 point), and is the Support’s extra Smoke Grenade or Medikit paid at its p205 cost?"
+    },
+    {
+      "id": "manufactured-availability",
+      "pages": [
+        30,
+        96,
+        204
+      ],
+      "text": "These must be manufactured in the campaign game before they become available, and you only have as many available as you have manufactured. (p30)",
+      "question": "p204 has players tally “each selected model and weapon, based on the following tables”, implying any listed weapon may be bought in any number in versus. The book does not say so outright.",
+      "status": "settled",
+      "ruling": "In versus, items are obtained by paying their points (p204). Items with no versus cost cannot be taken.",
+      "settledBy": "Book re-read, see notes/RULINGS.md"
+    },
+    {
+      "id": "squad-leader-versus",
+      "pages": [
+        95,
+        204,
+        205,
+        206
+      ],
+      "text": "This must be the highest-ranking operative you are bringing along on the mission (see page 179)",
+      "question": "The PvP section never mentions a Squad Leader. Built on the assumption that the p40, p66, p95 and p179 Squad Leader rules apply unchanged."
+    }
+  ],
+  "rankRules": [
+    {
+      "page": 206,
+      "text": "Operatives selected at a higher rank receive any ability score improvements that would be awarded by reaching this rank."
+    },
+    {
+      "page": 180,
+      "heading": "Step 8: Apply Ability Score Increases",
+      "text": "The maximum possible score in any ability is **6** without promotions. In the campaign game, the maximum ability score is capped according to the operative’s rank (see the Operative Promotion table on page 179), although Gene Modded operatives and MEC Troopers can always go one better than their rank’s ability cap!"
+    },
+    {
+      "page": 178,
+      "text": "Consult the **Operative Promotion table** and find the current rank of the soldier, then roll a **D10** and try to **roll equal or above** the listed **Promotion Score**. A success indicates that the soldier has been promoted to the next rank."
+    }
+  ],
+  "ranksNotInVersus": [
+    {
+      "name": "Major",
+      "page": 179,
+      "promotionScore": "10",
+      "squadLeaderRange": "10”",
+      "squadLeaderMoraleBonus": 2,
+      "abilityCap": 7,
+      "notes": [
+        "If a Major is acting as Squad Leader, you can roll **two additional Initiative dice** each battle round instead of the usual one additional die."
+      ]
+    },
+    {
+      "name": "Colonel",
+      "page": 179,
+      "promotionScore": "–",
+      "squadLeaderRange": "12”",
+      "squadLeaderMoraleBonus": 2,
+      "abilityCap": 8,
+      "notes": [
+        "Upon reaching this rank, the operative increases their **Initiative** by **+1**.",
+        "If a Colonel is acting as Squad Leader, you can roll **two additional Initiative dice** each battle round instead of the usual one additional die."
+      ]
+    }
+  ],
+  "specialClassIntro": {
+    "page": 36,
+    "text": "The Special Classes below become available through the campaign game and require special facilities, actions, and research to be performed."
+  },
+  "upgradeCosts": {
+    "page": 205,
+    "rows": [
+      {
+        "upgrade": "Gene Modded",
+        "cost": "+2 points",
+        "points": 2,
+        "starred": false
+      },
+      {
+        "upgrade": "MEC Trooper",
+        "cost": "+10 points",
+        "points": 10,
+        "starred": false
+      },
+      {
+        "upgrade": "Psi Operative*",
+        "cost": "+10 points",
+        "points": 10,
+        "starred": true
+      }
+    ],
+    "footnote": "*Maximum of one allowed."
+  }
+}
