@@ -8,7 +8,6 @@ import { Text } from "@astryxdesign/core/Text";
 import { Button } from "@astryxdesign/core/Button";
 import { ButtonGroup } from "@astryxdesign/core/ButtonGroup";
 import { IconButton } from "@astryxdesign/core/IconButton";
-import { Timestamp } from "@astryxdesign/core/Timestamp";
 import { ClickableCard } from "@astryxdesign/core/ClickableCard";
 import { Grid } from "@astryxdesign/core/Grid";
 import { HStack, VStack, StackItem } from "@astryxdesign/core/Stack";
@@ -52,7 +51,6 @@ export default function Home({ lists, onCreate }) {
                     <Heading level={2}>{listTitle(l)}</Heading>
                     <ForceStatus list={l} />
                     {l.units.length > 0 && <Text color="secondary">{l.units.map((u) => unitTitle(u, l.units)).join(", ")}</Text>}
-                    {l.updated && <Timestamp value={l.updated} format="relative" hasTooltip={false} />}
                   </VStack>
                 </ClickableCard>
               ))}
