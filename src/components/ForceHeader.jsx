@@ -9,6 +9,7 @@ import { Text } from "@astryxdesign/core/Text";
 import { Button } from "@astryxdesign/core/Button";
 import { Icon } from "@astryxdesign/core/Icon";
 import { Banner } from "@astryxdesign/core/Banner";
+import { ProgressBar } from "@astryxdesign/core/ProgressBar";
 import { IconButton } from "@astryxdesign/core/IconButton";
 import { TabList, Tab } from "@astryxdesign/core/TabList";
 import { HStack, VStack, StackItem } from "@astryxdesign/core/Stack";
@@ -22,14 +23,27 @@ import { validate } from "../rules/validate.js";
 // campaign notes are one info Banner.
 const Lines = ({ items }) => <VStack gap={1}>{items.map((m) => <Text key={m}>{m}</Text>)}</VStack>;
 
+// Points used against the limit, a check when the force is legal or an x when
+// it is not, and a bar filling toward the limit (red once over it).
+export function ForceStatus({ list }) {
+  const { issues, used } = validate(list);
+  const isLegal = issues.length === 0;
+  return (
+    <VStack gap={1}>
+      <HStack gap={1} vAlign="center">
+        <Text hasTabularNumbers weight="semibold">{used}/{list.budget} pts</Text>
+        <Icon icon={isLegal ? "check" : "close"} color={isLegal ? "success" : "error"} size="sm" label={isLegal ? "Legal" : "Not legal"} />
+      </HStack>
+      <ProgressBar label="Points used" isLabelHidden value={Math.min(used, list.budget)} max={list.budget} variant={used > list.budget ? "error" : "accent"} />
+    </VStack>
+  );
+}
+
 export function ForceMeta({ list }) {
-  const { issues, notes, used } = validate(list);
+  const { issues, notes } = validate(list);
   return (
     <VStack gap={2}>
-      <HStack gap={3} vAlign="center" wrap="wrap">
-        <Text hasTabularNumbers weight="semibold">{used}/{list.budget} pts</Text>
-        {issues.length === 0 && <Text color="secondary">Legal</Text>}
-      </HStack>
+      <ForceStatus list={list} />
       {issues.length > 0 && (
         <Banner status="error" title={issues.length === 1 ? "1 Issue" : `${issues.length} Issues`} collapsible={false}>
           <Lines items={issues} />

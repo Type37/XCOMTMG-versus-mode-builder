@@ -6,6 +6,9 @@ import { Layout, LayoutHeader, LayoutContent } from "@astryxdesign/core/Layout";
 import { Heading } from "@astryxdesign/core/Heading";
 import { Text } from "@astryxdesign/core/Text";
 import { Button } from "@astryxdesign/core/Button";
+import { ButtonGroup } from "@astryxdesign/core/ButtonGroup";
+import { IconButton } from "@astryxdesign/core/IconButton";
+import { Timestamp } from "@astryxdesign/core/Timestamp";
 import { ClickableCard } from "@astryxdesign/core/ClickableCard";
 import { Grid } from "@astryxdesign/core/Grid";
 import { HStack, VStack, StackItem } from "@astryxdesign/core/Stack";
@@ -14,7 +17,7 @@ import { listTitle } from "../lists.js";
 import { forceHref } from "../router.js";
 import { Icon } from "@astryxdesign/core/Icon";
 import Dice from "../icons/Dice.jsx";
-import { validate } from "../rules/validate.js";
+import { ForceStatus } from "../components/ForceHeader.jsx";
 import { unitTitle } from "../rules/units.js";
 
 export default function Home({ lists, onCreate }) {
@@ -27,10 +30,14 @@ export default function Home({ lists, onCreate }) {
           <HStack gap={4} vAlign="center" wrap="wrap">
             <StackItem size="fill"><Heading level={1}>XCOM Versus</Heading></StackItem>
             <HStack gap={2} wrap="wrap">
-              <Button label="New XCOM Squad" onClick={() => onCreate("xcom")} />
-              <Button label="New Alien Force" onClick={() => onCreate("alien")} />
-              <Button label="Random XCOM Squad" icon={<Icon icon={Dice} />} onClick={() => onCreate("xcom", true)} />
-              <Button label="Random Alien Force" icon={<Icon icon={Dice} />} onClick={() => onCreate("alien", true)} />
+              <ButtonGroup label="XCOM Squad">
+                <Button label="New XCOM Squad" onClick={() => onCreate("xcom")} />
+                <IconButton label="Random XCOM Squad" tooltip="Random XCOM Squad" icon={<Icon icon={Dice} />} onClick={() => onCreate("xcom", true)} />
+              </ButtonGroup>
+              <ButtonGroup label="Alien Force">
+                <Button label="New Alien Force" onClick={() => onCreate("alien")} />
+                <IconButton label="Random Alien Force" tooltip="Random Alien Force" icon={<Icon icon={Dice} />} onClick={() => onCreate("alien", true)} />
+              </ButtonGroup>
             </HStack>
           </HStack>
         </LayoutHeader>
@@ -43,8 +50,9 @@ export default function Home({ lists, onCreate }) {
                 <ClickableCard key={l.id} label={listTitle(l)} href={forceHref(l.id)} elevation="low" height="100%">
                   <VStack gap={2}>
                     <Heading level={2}>{listTitle(l)}</Heading>
-                    <Text hasTabularNumbers weight="semibold">{validate(l).used}/{l.budget} pts</Text>
+                    <ForceStatus list={l} />
                     {l.units.length > 0 && <Text color="secondary">{l.units.map((u) => unitTitle(u, l.units)).join(", ")}</Text>}
+                    {l.updated && <Timestamp value={l.updated} format="relative" hasTooltip={false} />}
                   </VStack>
                 </ClickableCard>
               ))}
